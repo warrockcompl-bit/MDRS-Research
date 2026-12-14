@@ -5,6 +5,7 @@ type: software
 authors:
   - name: "MDRS Research contributors"
 version: "0.1.0"
+date-released: 2026-12-14
 license: MIT
 repository-code: "https://github.com/warrockcompl-bit/MDRS-Research"
 abstract: "Independent research toolkit for metal detector firmware package metadata, VLF signal processing, ground tracking, target identification and reproducible measurements. No recovered X-Terra Pro detection firmware or hardware performance improvement is claimed."

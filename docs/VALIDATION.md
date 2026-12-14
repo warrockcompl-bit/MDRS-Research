@@ -17,3 +17,7 @@ Date: 14 December 2026. Source archive verified against its pinned SHA-256 manif
 Environment: Python 3.13.5, Linux x86-64, GCC 14.2.0; numpy 2.3.5, scipy 1.17.0, h5py 3.15.1, openpyxl 3.1.5, lz4 4.4.5, pytest 9.0.2. Run the exact five successful suites using `python tools/run_tests.py smoke`, `native`, `geometry`, `extended`, and `chronology`. Original three unchanged suites retain their prior evidence; the extended and chronology suites were run separately during the expansion. All selected suites together represent 708 test cases and 263 additional subtests. The additional dependency versions are cryptography 46.0.4, brotli 1.2.0.
 
 Results do not establish device compatibility, decoded proprietary firmware, or performance improvement. Historical research PASS values are retained in the historical reports, not added to the new test count. The public repository must be independently read back after publication.
+
+## Post-publication verification
+
+The original release qualification above is retained unchanged. The [14 December 2026 post-publication audit](PUBLICATION_AUDIT.md) records the verified public release commit/tree, additional independently completed test modules, worked examples and remaining limitations. The tag `v0.1.0` continues to refer to the original 545-file snapshot.

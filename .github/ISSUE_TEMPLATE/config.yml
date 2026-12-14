@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and collaboration
+    url: https://github.com/warrockcompl-bit/MDRS-Research/discussions
+    about: Ask questions, propose research directions or discuss independent replication.
+  - name: Sensitive information and security
+    url: https://github.com/warrockcompl-bit/MDRS-Research/blob/main/SECURITY.md
+    about: Read the private reporting guidance before sharing sensitive material.

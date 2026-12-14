@@ -1,6 +1,6 @@
 # MDRS Research — badania Minelab X-Terra Pro i DSP wykrywaczy metali
 
-[English](README.md) · [Wyniki badań](research/STATUS.md) · [Uruchomienie](docs/REPRODUCE.md)
+[English](README.md) · [Pobierz v0.1.0](https://github.com/warrockcompl-bit/MDRS-Research/releases/tag/v0.1.0) · [Wyniki badań](research/STATUS.md) · [Uruchomienie](docs/REPRODUCE.md)
 
 Niezależny projekt badawczy poświęcony wykrywaczom metali: formatom aktualizacji firmware, elektronice, algorytmom VLF/DSP, demodulacji I/Q, śledzeniu gruntu, identyfikacji i separacji celów. Głównym urządzeniem jest **Minelab X-Terra Pro**; pozostałe modele są materiałem porównawczym.
 
@@ -15,3 +15,9 @@ Niezależny projekt badawczy poświęcony wykrywaczom metali: formatom aktualiza
 Poszukujemy współpracy osób mających doświadczenie w STM32, analizie aktualizatorów, pasywnej diagnostyce USB/HID i cyfrowym przetwarzaniu sygnałów. Szczególnie cenne są nowe dowody odnoszące się do dokładnego modelu i rewizji, niezależne odtworzenia wyników oraz falsyfikacja hipotez. Bez obietnic modyfikacji urządzenia i bez publikacji poufnych materiałów producenta.
 
 Wybrane testy publikacyjne: **708 PASS + 263 podtesty** na Linux x86-64. Obejmuje to zachowane wyniki trzech wcześniejszych niezmienionych zestawów i dwa nowe zestawy. Pełna regresja, Windows i pomiary fizyczne nie zostały zakwalifikowane.
+
+## Pierwsze uruchomienie
+
+Pobierz kod z wydania v0.1.0 lub sklonuj repozytorium poleceniem `git clone --branch v0.1.0 --single-branch https://github.com/warrockcompl-bit/MDRS-Research.git`. W katalogu projektu uruchom `python lab/ground_tracking_model.py` (wystarczy standardowy Python). Otrzymasz dziewięć syntetycznych scenariuszy modelu śledzenia gruntu. Nie są to pomiary wykrywacza. [Dalsze przykłady i testy](docs/REPRODUCE.md#worked-examples).
+
+[Audyt po publikacji i dodatkowe testy](docs/PUBLICATION_AUDIT.md) rozdzielają oryginalną kwalifikację wydania od nowych kontroli. Zapraszamy do [zgłaszania wyników](https://github.com/warrockcompl-bit/MDRS-Research/issues/new/choose) i [dyskusji](https://github.com/warrockcompl-bit/MDRS-Research/discussions).

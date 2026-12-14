@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — post-publication documentation audit
+
+- Verified the original release tag, exact Git tree, public repository metadata and license; added independently completed offline test results with explicit limits.
+- Added verified offline examples, clearer release download and clone instructions, and corrected the documented scope of the historical test runner.
+- Added community guidelines, issue navigation and the release date in the citation metadata. No changes to the laboratory source, published release tag or device firmware.
+
 ## 0.1.0 — initial public research edition
 
 - Curated independent Python and C99 source and original tests from verified internal checkpoint v0.225.
