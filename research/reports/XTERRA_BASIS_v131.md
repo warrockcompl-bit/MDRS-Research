@@ -1,0 +1,22 @@
+> Historical MDRS research note. This is not a new hardware validation. External datasets and private inputs are not bundled.
+
+# MDRS v0.131 — immutable oscillator basis cache
+Base v0.130 ZIP CRC PASS. PROJECT_RULES retained; GLOBAL_PROJECT_STANDARD.md absent. Offline experimental DSP, not factory firmware.
+
+## Implementation
+`xr_init` already traverses the deterministic oscillator basis to reject ill-conditioned configurations. Reuse its centered Gram moments (`mc,ms,cc,ss,cs`) for every completed valid block instead of recalculating five moment sums per frame. Same recurrence and arithmetic order with a consistent floating-point environment, no new persistent storage: five previous accumulation fields replaced with five cached moments. `clear_block` retains the cache; successful init replaces it atomically after validation; pipeline explicitly transfers all cache fields before resetting history. No external library call introduced. API signatures and struct size/layout unchanged; internal field names and semantics changed, so do not restore raw saved state or mix object files across versions. Rebuild consumers. Fixed configuration and FP environment (including contraction disabled) required; caller must not mutate state configuration. Runtime determinant check remains, but cached moments no longer independently verify oscillator recurrence under a changed FP environment or corrupt state.
+
+Removes five FP additions and three multiplications per accepted untainted frame, plus repeated centering arithmetic at block finish. No changes to residual decision margin, thresholds, FIR, channel-role assumptions, frame/block latency or physical calibration. No benefit claimed for actual MCU timing or sensitivity.
+
+## Evidence
+- Existing affected suite: 83 tests + 134 subtests PASS on each GCC/Clang. Two new standalone cache tests and one added pipeline reinit test PASS on each; total unique 86 tests + 134 subtests per compiler (delta-based runs). Cache retained across valid/invalid block, gaps, stale frames and explicit reset; successful reinit matches fresh state. Existing atomic invalid-init tests pass.
+- Cortex-M7 freestanding relocatable build/link PASS; 5306 B text/rodata vs 5418 B (-112 B), no undefined symbols, no added persistent memory. Not an executable or hardware test.
+- Differential driver: 17,472,000 frames and 18,648 completed blocks per variant/compiler; 72 configurations, four runs totaling 69,888,000 frames. All named fields hash `73fc5996377ee6b9` on both GCC/Clang and both versions. Tight residual regression tests retain v130 behavior. Finite synthetic evidence, not universal equivalence proof.
+- Host benchmark: original long audit did not complete within execution limit; used shorter ABBA comparison (same 24 configurations, 600 blocks, 1 repeat per process). 26,880,000 frames per variant/compiler, 107,520,000 total. GCC 0.383724 -> 0.363919 CPU s, throughput ratio 1.054421; Clang 0.388431 -> 0.370355 s, ratio 1.048807. Non-timing rows equal. Host CPU scheduling/frequency uncontrolled, shorter measurement than v130; not an MCU result. Run `python -B xterra_basis_audit_v131.py /path/to/MDRS-v0.130 --output fresh.json`. Raw rows retained in `xterra_basis_v131.json`.
+- Prior MIS measured studies not rerun because detector kernels/data unchanged. Affected tests command from v130 report, plus `test_xterra_basis_v131.py` and updated `test_xterra_ref_pipeline.py`.
+
+## Public research delta (2026-11-30)
+Official https://usa.minelab.com/x-terra-pro-software-upgrade and https://www.minelab.com/security-vulnerability still list 1.79.0-3.3.4. Search for independent raw detector measurements yielded previously known MIS2019 and DRC dataset https://zenodo.org/records/19100554, not new qualified raw PCM. Newly surfaced https://github.com/MarkMakies/PIMD/blob/main/DESIGN.md describes an independent pulse-induction project (2026 revisions), different architecture; not evidence for X-Terra Pro or transferable calibration. No new corpus or stock executable acquired. No repeated package scanning.
+
+## Gate
+Physical ADC provenance, channel roles, MCU timing, executable stock firmware and independently verified restoration remain BLOCKED. No physical detector available. Existing passive inventory procedure unchanged. User need not do anything now. Pursue concrete defects/new public evidence, avoid speculative tuning or version-only iterations.

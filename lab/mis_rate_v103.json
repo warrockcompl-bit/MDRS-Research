@@ -1,0 +1,387 @@
+{
+  "sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "scope": "row subsampling without antialiasing; changes effective window width and startup; not physical sample-rate simulation; same threshold and axis; no tuning",
+  "results": {
+    "1": {
+      "groups": {
+        "coins": {
+          "sweeps": 225,
+          "all_offsets_alarm": 225,
+          "any_offset_alarm": 225,
+          "offset0_alarm": 225
+        },
+        "other_metal": {
+          "sweeps": 218,
+          "all_offsets_alarm": 218,
+          "any_offset_alarm": 218,
+          "offset0_alarm": 218
+        },
+        "empty": {
+          "sweeps": 174,
+          "all_offsets_alarm": 6,
+          "any_offset_alarm": 6,
+          "offset0_alarm": 6
+        },
+        "rock": {
+          "sweeps": 224,
+          "all_offsets_alarm": 10,
+          "any_offset_alarm": 10,
+          "offset0_alarm": 10
+        },
+        "wood": {
+          "sweeps": 248,
+          "all_offsets_alarm": 8,
+          "any_offset_alarm": 8,
+          "offset0_alarm": 8
+        }
+      },
+      "by_soil": {
+        "Coop/coins": {
+          "sweeps": 71,
+          "all_offsets_alarm": 71,
+          "any_offset_alarm": 71,
+          "offset0_alarm": 71
+        },
+        "Coop/other_metal": {
+          "sweeps": 74,
+          "all_offsets_alarm": 74,
+          "any_offset_alarm": 74,
+          "offset0_alarm": 74
+        },
+        "Coop/empty": {
+          "sweeps": 62,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Coop/rock": {
+          "sweeps": 80,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Coop/wood": {
+          "sweeps": 82,
+          "all_offsets_alarm": 1,
+          "any_offset_alarm": 1,
+          "offset0_alarm": 1
+        },
+        "Rocky/coins": {
+          "sweeps": 80,
+          "all_offsets_alarm": 80,
+          "any_offset_alarm": 80,
+          "offset0_alarm": 80
+        },
+        "Rocky/other_metal": {
+          "sweeps": 72,
+          "all_offsets_alarm": 72,
+          "any_offset_alarm": 72,
+          "offset0_alarm": 72
+        },
+        "Rocky/empty": {
+          "sweeps": 50,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Rocky/rock": {
+          "sweeps": 66,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Rocky/wood": {
+          "sweeps": 82,
+          "all_offsets_alarm": 1,
+          "any_offset_alarm": 1,
+          "offset0_alarm": 1
+        },
+        "UnCoop/coins": {
+          "sweeps": 74,
+          "all_offsets_alarm": 74,
+          "any_offset_alarm": 74,
+          "offset0_alarm": 74
+        },
+        "UnCoop/other_metal": {
+          "sweeps": 72,
+          "all_offsets_alarm": 72,
+          "any_offset_alarm": 72,
+          "offset0_alarm": 72
+        },
+        "UnCoop/rock": {
+          "sweeps": 78,
+          "all_offsets_alarm": 10,
+          "any_offset_alarm": 10,
+          "offset0_alarm": 10
+        },
+        "UnCoop/wood": {
+          "sweeps": 84,
+          "all_offsets_alarm": 6,
+          "any_offset_alarm": 6,
+          "offset0_alarm": 6
+        },
+        "UnCoop/empty": {
+          "sweeps": 62,
+          "all_offsets_alarm": 6,
+          "any_offset_alarm": 6,
+          "offset0_alarm": 6
+        }
+      },
+      "too_short_full_bank": 0
+    },
+    "2": {
+      "groups": {
+        "coins": {
+          "sweeps": 225,
+          "all_offsets_alarm": 225,
+          "any_offset_alarm": 225,
+          "offset0_alarm": 225
+        },
+        "other_metal": {
+          "sweeps": 218,
+          "all_offsets_alarm": 218,
+          "any_offset_alarm": 218,
+          "offset0_alarm": 218
+        },
+        "empty": {
+          "sweeps": 174,
+          "all_offsets_alarm": 2,
+          "any_offset_alarm": 21,
+          "offset0_alarm": 11
+        },
+        "rock": {
+          "sweeps": 224,
+          "all_offsets_alarm": 7,
+          "any_offset_alarm": 28,
+          "offset0_alarm": 15
+        },
+        "wood": {
+          "sweeps": 248,
+          "all_offsets_alarm": 2,
+          "any_offset_alarm": 25,
+          "offset0_alarm": 15
+        }
+      },
+      "by_soil": {
+        "Coop/coins": {
+          "sweeps": 71,
+          "all_offsets_alarm": 71,
+          "any_offset_alarm": 71,
+          "offset0_alarm": 71
+        },
+        "Coop/other_metal": {
+          "sweeps": 74,
+          "all_offsets_alarm": 74,
+          "any_offset_alarm": 74,
+          "offset0_alarm": 74
+        },
+        "Coop/empty": {
+          "sweeps": 62,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Coop/rock": {
+          "sweeps": 80,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Coop/wood": {
+          "sweeps": 82,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Rocky/coins": {
+          "sweeps": 80,
+          "all_offsets_alarm": 80,
+          "any_offset_alarm": 80,
+          "offset0_alarm": 80
+        },
+        "Rocky/other_metal": {
+          "sweeps": 72,
+          "all_offsets_alarm": 72,
+          "any_offset_alarm": 72,
+          "offset0_alarm": 72
+        },
+        "Rocky/empty": {
+          "sweeps": 50,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 1,
+          "offset0_alarm": 0
+        },
+        "Rocky/rock": {
+          "sweeps": 66,
+          "all_offsets_alarm": 1,
+          "any_offset_alarm": 4,
+          "offset0_alarm": 2
+        },
+        "Rocky/wood": {
+          "sweeps": 82,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 3,
+          "offset0_alarm": 2
+        },
+        "UnCoop/coins": {
+          "sweeps": 74,
+          "all_offsets_alarm": 74,
+          "any_offset_alarm": 74,
+          "offset0_alarm": 74
+        },
+        "UnCoop/other_metal": {
+          "sweeps": 72,
+          "all_offsets_alarm": 72,
+          "any_offset_alarm": 72,
+          "offset0_alarm": 72
+        },
+        "UnCoop/rock": {
+          "sweeps": 78,
+          "all_offsets_alarm": 6,
+          "any_offset_alarm": 24,
+          "offset0_alarm": 13
+        },
+        "UnCoop/wood": {
+          "sweeps": 84,
+          "all_offsets_alarm": 2,
+          "any_offset_alarm": 22,
+          "offset0_alarm": 13
+        },
+        "UnCoop/empty": {
+          "sweeps": 62,
+          "all_offsets_alarm": 2,
+          "any_offset_alarm": 20,
+          "offset0_alarm": 11
+        }
+      },
+      "too_short_full_bank": 0
+    },
+    "4": {
+      "groups": {
+        "coins": {
+          "sweeps": 225,
+          "all_offsets_alarm": 225,
+          "any_offset_alarm": 225,
+          "offset0_alarm": 225
+        },
+        "other_metal": {
+          "sweeps": 218,
+          "all_offsets_alarm": 218,
+          "any_offset_alarm": 218,
+          "offset0_alarm": 218
+        },
+        "empty": {
+          "sweeps": 174,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 11,
+          "offset0_alarm": 4
+        },
+        "rock": {
+          "sweeps": 224,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 12,
+          "offset0_alarm": 4
+        },
+        "wood": {
+          "sweeps": 248,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 14,
+          "offset0_alarm": 5
+        }
+      },
+      "by_soil": {
+        "Coop/coins": {
+          "sweeps": 71,
+          "all_offsets_alarm": 71,
+          "any_offset_alarm": 71,
+          "offset0_alarm": 71
+        },
+        "Coop/other_metal": {
+          "sweeps": 74,
+          "all_offsets_alarm": 74,
+          "any_offset_alarm": 74,
+          "offset0_alarm": 74
+        },
+        "Coop/empty": {
+          "sweeps": 62,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Coop/rock": {
+          "sweeps": 80,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Coop/wood": {
+          "sweeps": 82,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Rocky/coins": {
+          "sweeps": 80,
+          "all_offsets_alarm": 80,
+          "any_offset_alarm": 80,
+          "offset0_alarm": 80
+        },
+        "Rocky/other_metal": {
+          "sweeps": 72,
+          "all_offsets_alarm": 72,
+          "any_offset_alarm": 72,
+          "offset0_alarm": 72
+        },
+        "Rocky/empty": {
+          "sweeps": 50,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Rocky/rock": {
+          "sweeps": 66,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 0,
+          "offset0_alarm": 0
+        },
+        "Rocky/wood": {
+          "sweeps": 82,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 4,
+          "offset0_alarm": 3
+        },
+        "UnCoop/coins": {
+          "sweeps": 74,
+          "all_offsets_alarm": 74,
+          "any_offset_alarm": 74,
+          "offset0_alarm": 74
+        },
+        "UnCoop/other_metal": {
+          "sweeps": 72,
+          "all_offsets_alarm": 72,
+          "any_offset_alarm": 72,
+          "offset0_alarm": 72
+        },
+        "UnCoop/rock": {
+          "sweeps": 78,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 12,
+          "offset0_alarm": 4
+        },
+        "UnCoop/wood": {
+          "sweeps": 84,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 10,
+          "offset0_alarm": 2
+        },
+        "UnCoop/empty": {
+          "sweeps": 62,
+          "all_offsets_alarm": 0,
+          "any_offset_alarm": 11,
+          "offset0_alarm": 4
+        }
+      },
+      "too_short_full_bank": 101
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "captures": [
+    {
+      "capture_sha256": "8d53a8e4a5ccf4cf08afdba3fdebac2917df67137932c0f4d99815ddcea51e70",
+      "phases": [
+        {
+          "phase": "initial_pc",
+          "pid": "1320",
+          "device_configuration_count": 1,
+          "configuration_sha256": "dbe9fea50cd6cde0777828b68c48328fc88da63c13c45e00a0220ebe37f4c9cd",
+          "configuration_value": 1,
+          "interface_count": 1,
+          "interfaces": [
+            {
+              "number": 0,
+              "alternate": 0,
+              "declared_endpoints": 2,
+              "class": 3,
+              "subclass": 0,
+              "protocol": 0,
+              "endpoints": [
+                {
+                  "address": 129,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                },
+                {
+                  "address": 1,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                }
+              ],
+              "hid_report_length": 34
+            }
+          ],
+          "hid_report_descriptors": [],
+          "report_descriptor_observed": false
+        },
+        {
+          "phase": "update",
+          "pid": "1321",
+          "device_configuration_count": 1,
+          "configuration_sha256": "dbe9fea50cd6cde0777828b68c48328fc88da63c13c45e00a0220ebe37f4c9cd",
+          "configuration_value": 1,
+          "interface_count": 1,
+          "interfaces": [
+            {
+              "number": 0,
+              "alternate": 0,
+              "declared_endpoints": 2,
+              "class": 3,
+              "subclass": 0,
+              "protocol": 0,
+              "endpoints": [
+                {
+                  "address": 129,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                },
+                {
+                  "address": 1,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                }
+              ],
+              "hid_report_length": 34
+            }
+          ],
+          "hid_report_descriptors": [
+            {
+              "interface": 0,
+              "sha256": "164be808dcecb1639fdda91f33ac28593714bba168969e342af19a37bb7e4d4f",
+              "collection_usage_pages": [
+                65535
+              ],
+              "reports": [
+                {
+                  "kind": "input",
+                  "report_id": 0,
+                  "payload_bits": 512,
+                  "wire_bytes": 64
+                },
+                {
+                  "kind": "output",
+                  "report_id": 0,
+                  "payload_bits": 512,
+                  "wire_bytes": 64
+                }
+              ],
+              "feature_report_declared": false
+            }
+          ],
+          "report_descriptor_observed": true
+        },
+        {
+          "phase": "final_pc",
+          "pid": "1320",
+          "device_configuration_count": 1,
+          "configuration_sha256": "dbe9fea50cd6cde0777828b68c48328fc88da63c13c45e00a0220ebe37f4c9cd",
+          "configuration_value": 1,
+          "interface_count": 1,
+          "interfaces": [
+            {
+              "number": 0,
+              "alternate": 0,
+              "declared_endpoints": 2,
+              "class": 3,
+              "subclass": 0,
+              "protocol": 0,
+              "endpoints": [
+                {
+                  "address": 129,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                },
+                {
+                  "address": 1,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                }
+              ],
+              "hid_report_length": 34
+            }
+          ],
+          "hid_report_descriptors": [
+            {
+              "interface": 0,
+              "sha256": "164be808dcecb1639fdda91f33ac28593714bba168969e342af19a37bb7e4d4f",
+              "collection_usage_pages": [
+                65535
+              ],
+              "reports": [
+                {
+                  "kind": "input",
+                  "report_id": 0,
+                  "payload_bits": 512,
+                  "wire_bytes": 64
+                },
+                {
+                  "kind": "output",
+                  "report_id": 0,
+                  "payload_bits": 512,
+                  "wire_bytes": 64
+                }
+              ],
+              "feature_report_declared": false
+            }
+          ],
+          "report_descriptor_observed": true
+        }
+      ]
+    },
+    {
+      "capture_sha256": "6d8deb2aaa2bbc1392349058a246f9f6de8298bcf283df5dc2cbbfd1a096c3a0",
+      "phases": [
+        {
+          "phase": "initial_pc",
+          "pid": "1320",
+          "device_configuration_count": 1,
+          "configuration_sha256": "dbe9fea50cd6cde0777828b68c48328fc88da63c13c45e00a0220ebe37f4c9cd",
+          "configuration_value": 1,
+          "interface_count": 1,
+          "interfaces": [
+            {
+              "number": 0,
+              "alternate": 0,
+              "declared_endpoints": 2,
+              "class": 3,
+              "subclass": 0,
+              "protocol": 0,
+              "endpoints": [
+                {
+                  "address": 129,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                },
+                {
+                  "address": 1,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                }
+              ],
+              "hid_report_length": 34
+            }
+          ],
+          "hid_report_descriptors": [],
+          "report_descriptor_observed": false
+        },
+        {
+          "phase": "update",
+          "pid": "1321",
+          "device_configuration_count": 1,
+          "configuration_sha256": "dbe9fea50cd6cde0777828b68c48328fc88da63c13c45e00a0220ebe37f4c9cd",
+          "configuration_value": 1,
+          "interface_count": 1,
+          "interfaces": [
+            {
+              "number": 0,
+              "alternate": 0,
+              "declared_endpoints": 2,
+              "class": 3,
+              "subclass": 0,
+              "protocol": 0,
+              "endpoints": [
+                {
+                  "address": 129,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                },
+                {
+                  "address": 1,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                }
+              ],
+              "hid_report_length": 34
+            }
+          ],
+          "hid_report_descriptors": [
+            {
+              "interface": 0,
+              "sha256": "164be808dcecb1639fdda91f33ac28593714bba168969e342af19a37bb7e4d4f",
+              "collection_usage_pages": [
+                65535
+              ],
+              "reports": [
+                {
+                  "kind": "input",
+                  "report_id": 0,
+                  "payload_bits": 512,
+                  "wire_bytes": 64
+                },
+                {
+                  "kind": "output",
+                  "report_id": 0,
+                  "payload_bits": 512,
+                  "wire_bytes": 64
+                }
+              ],
+              "feature_report_declared": false
+            }
+          ],
+          "report_descriptor_observed": true
+        },
+        {
+          "phase": "final_pc",
+          "pid": "1320",
+          "device_configuration_count": 1,
+          "configuration_sha256": "dbe9fea50cd6cde0777828b68c48328fc88da63c13c45e00a0220ebe37f4c9cd",
+          "configuration_value": 1,
+          "interface_count": 1,
+          "interfaces": [
+            {
+              "number": 0,
+              "alternate": 0,
+              "declared_endpoints": 2,
+              "class": 3,
+              "subclass": 0,
+              "protocol": 0,
+              "endpoints": [
+                {
+                  "address": 129,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                },
+                {
+                  "address": 1,
+                  "transfer_type": 3,
+                  "max_packet_bytes": 64,
+                  "interval": 1
+                }
+              ],
+              "hid_report_length": 34
+            }
+          ],
+          "hid_report_descriptors": [
+            {
+              "interface": 0,
+              "sha256": "164be808dcecb1639fdda91f33ac28593714bba168969e342af19a37bb7e4d4f",
+              "collection_usage_pages": [
+                65535
+              ],
+              "reports": [
+                {
+                  "kind": "input",
+                  "report_id": 0,
+                  "payload_bits": 512,
+                  "wire_bytes": 64
+                },
+                {
+                  "kind": "output",
+                  "report_id": 0,
+                  "payload_bits": 512,
+                  "wire_bytes": 64
+                }
+              ],
+              "feature_report_declared": false
+            }
+          ],
+          "report_descriptor_observed": true
+        }
+      ]
+    }
+  ]
+}

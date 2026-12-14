@@ -1,0 +1,135 @@
+{
+  "exe_sha256": "6b4aa573cf85cd9387e84c8e0a9299c832e22d743a51ebc221fcf4b3b252907d",
+  "padding_reader": {
+    "pass": true,
+    "witnesses": [
+      {
+        "va": "0x121ca2d",
+        "instruction": "movzx edx,BYTE PTR [eax+0xcf]",
+        "expected": "movzx edx,BYTE PTR [eax+0xcf]"
+      },
+      {
+        "va": "0x121ca3a",
+        "instruction": "cmp dl,0x20",
+        "expected": "cmp dl,0x20"
+      },
+      {
+        "va": "0x121ca3d",
+        "instruction": "ja 0x121caf7",
+        "expected": "ja 0x121caf7"
+      },
+      {
+        "va": "0x121ca49",
+        "instruction": "add eax,0xd0",
+        "expected": "add eax,0xd0"
+      },
+      {
+        "va": "0x121ca4e",
+        "instruction": "sub eax,edx",
+        "expected": "sub eax,edx"
+      },
+      {
+        "va": "0x121ca50",
+        "instruction": "sub eax,DWORD PTR [ebp-0x100]",
+        "expected": "sub eax,DWORD PTR [ebp-0x100]"
+      },
+      {
+        "va": "0x121ca65",
+        "instruction": "mov BYTE PTR [edi+0xd0],al",
+        "expected": "mov BYTE PTR [edi+0xd0],al"
+      },
+      {
+        "va": "0x121ca91",
+        "instruction": "call 0xb5f8c0",
+        "expected": "call 0xb5f8c0"
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "TMTRCP01",
+      "label": "tormentor-tormentor_ble_rev1-1.69.0+680",
+      "package_offset": 36468312,
+      "padding_bytes": 11,
+      "metadata_bytes": 21,
+      "body_bytes": 787456,
+      "body_sha256": "073e755b817ce32e0e4e336820c6387e322a1f6d41d02a223ea89a25478fb14e",
+      "body_entropy": 7.99974580590977,
+      "multiple_of_16": true
+    },
+    {
+      "id": "TMTRGLA1",
+      "label": "tormentor-BT-CPUAPP-3.3.4",
+      "package_offset": 36468312,
+      "padding_bytes": 27,
+      "metadata_bytes": 53,
+      "body_bytes": 967696,
+      "body_sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+      "body_entropy": 7.99981157930054,
+      "multiple_of_16": true
+    },
+    {
+      "id": "TMTRGLN1",
+      "label": "tormentor-BT-CPUNET-3.3.4",
+      "package_offset": 36468312,
+      "padding_bytes": 8,
+      "metadata_bytes": 40,
+      "body_bytes": 263184,
+      "body_sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+      "body_entropy": 7.999358202447165,
+      "multiple_of_16": true
+    },
+    {
+      "id": "TMTRCP01",
+      "label": "tormentor-tormentor_ble_rev1-1.79.0+734",
+      "package_offset": 38487712,
+      "padding_bytes": 11,
+      "metadata_bytes": 21,
+      "body_bytes": 787456,
+      "body_sha256": "ff2814d0d145021706b169f9130c2104831775dbcbfc5b0d8a6425edde5f0015",
+      "body_entropy": 7.999792093250445,
+      "multiple_of_16": true
+    },
+    {
+      "id": "TMTRGLA1",
+      "label": "tormentor-BT-CPUAPP-3.3.4",
+      "package_offset": 38487712,
+      "padding_bytes": 27,
+      "metadata_bytes": 53,
+      "body_bytes": 967696,
+      "body_sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+      "body_entropy": 7.99981157930054,
+      "multiple_of_16": true
+    },
+    {
+      "id": "TMTRGLN1",
+      "label": "tormentor-BT-CPUNET-3.3.4",
+      "package_offset": 38487712,
+      "padding_bytes": 8,
+      "metadata_bytes": 40,
+      "body_bytes": 263184,
+      "body_sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+      "body_entropy": 7.999358202447165,
+      "multiple_of_16": true
+    }
+  ],
+  "package_digest_checks": [
+    {
+      "package_offset": 36468312,
+      "cpunet_header_sha256_match": true,
+      "cpuapp_header_cpunet_sha256_match": true
+    },
+    {
+      "package_offset": 38487712,
+      "cpunet_header_sha256_match": true,
+      "cpuapp_header_cpunet_sha256_match": true
+    }
+  ],
+  "exact_body_identity": {
+    "TMTRCP01": false,
+    "TMTRGLA1": true,
+    "TMTRGLN1": true
+  },
+  "pass": true,
+  "limitations": "SHA-256 matches the CPUNET opaque body, not CPUAPP or Control Pod. No proof of host verification of that digest, second-layer algorithm, executable content, signature or bootloader acceptance. No exported image or device contact."
+}

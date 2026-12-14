@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use MDRS Research, please cite this repository and the relevant original data sources."
+title: "MDRS Research: Minelab X-Terra Pro Firmware and Metal Detector DSP"
+type: software
+authors:
+  - name: "MDRS Research contributors"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/warrockcompl-bit/MDRS-Research"
+abstract: "Independent research toolkit for metal detector firmware package metadata, VLF signal processing, ground tracking, target identification and reproducible measurements. No recovered X-Terra Pro detection firmware or hardware performance improvement is claimed."
+keywords:
+  - metal detector
+  - Minelab X-Terra Pro
+  - firmware analysis
+  - digital signal processing
+  - magnetic induction spectroscopy
+  - I/Q demodulation
+  - ground balance
+  - STM32

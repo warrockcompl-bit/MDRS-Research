@@ -1,0 +1,5 @@
+# License scope and third-party acknowledgments
+
+The MIT license applies to original MDRS Research code, tests, documentation and original project-generated material to the extent the project owner holds the relevant rights. It does not grant rights to manufacturer trademarks, firmware, binaries, manuals, third-party datasets, or source material. Product names are used to identify the subjects of independent research. The project is unofficial and has no manufacturer affiliation.
+
+Historical research reports refer to external publications and datasets. The source authors are credited in the [data sources](docs/DATA_SOURCES.md) and report citations. The bundled original derived statistics include source attributions and are not raw third-party datasets. External source portions remain under their own terms; verify the publisher's terms for your use. Nothing here licenses third-party content under MIT by implication. If you believe material has been included in error, report the location privately.

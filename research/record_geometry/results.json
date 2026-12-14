@@ -1,0 +1,62 @@
+{
+  "difference": 704512,
+  "documented_erase_page_2048_max_overhead_if_net_full": 8,
+  "examples": [
+    {
+      "app_payload": 966656,
+      "app_tail": 0,
+      "fixed": 1040,
+      "net_payload": 262144,
+      "overhead": 0,
+      "page": 2048
+    },
+    {
+      "app_payload": 963912,
+      "app_tail": 1352,
+      "fixed": 16,
+      "net_payload": 262144,
+      "overhead": 8,
+      "page": 2048
+    },
+    {
+      "app_payload": 965280,
+      "app_tail": 2720,
+      "fixed": 528,
+      "net_payload": 262144,
+      "overhead": 8,
+      "page": 4096
+    },
+    {
+      "app_payload": 963904,
+      "app_tail": 1344,
+      "fixed": 16,
+      "net_payload": 262144,
+      "overhead": 16,
+      "page": 4096
+    }
+  ],
+  "full_record_pairs_checked": 576,
+  "full_record_positive_overhead_pairs": [],
+  "input_archive_sha256": "251c63742f6e505baebaf0df9c0d534de1c2f32703494aaef3ee1369ca92fc3d",
+  "lengths": {
+    "CPUAPP": 967696,
+    "CPUNET": 263184
+  },
+  "manifest_members_verified": 3,
+  "models_by_page": {
+    "1024": 5,
+    "16384": 65,
+    "2048": 9,
+    "256": 2,
+    "32768": 65,
+    "4096": 17,
+    "512": 3,
+    "65536": 65,
+    "8192": 33
+  },
+  "partial_inverse_crosschecks": 264,
+  "partial_models": 264,
+  "partial_positive_overhead_models": 255,
+  "positive_overhead_full_app_models": 0,
+  "scope": "Lengths only; assumptions do not establish actual record boundaries, encryption, or decoded firmware."
+}

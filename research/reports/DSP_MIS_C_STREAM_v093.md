@@ -1,0 +1,14 @@
+> Historical MDRS research note. This is not a new hardware validation. External datasets and private inputs are not bundled.
+
+# v0.93 — C99 streaming parity on MIS2019
+
+Scope: preserve the frozen v0.92 projected-bank operating point (.02 nominal). No training, threshold retuning, physical-device access or firmware changes. Replay every 4.77 kHz sweep in the exact source archive, verified against its recorded SHA-256. No dataset redistribution. All original groups and an additional 580 sweeps are evaluated descriptively; these are not a new independent acquisition. Labels are dataset labels only.
+
+## Implementation
+`mis_stream.h/.c`: caller-owned fixed state; projected real samples, symmetric FIRs (49/97/193 taps), strict threshold, no padding and no dynamic allocation. Outputs available after 49 samples, then additional filters after 97/193; output refers to current window end, not physical target position. Reset on discontinuities; invalid sample rejected without mutating state (a failed batch may have processed a prefix). Caller must initialize state and provide separate valid buffers. Float32 on host, 792 B state and 684 B read-only coefficients, 1476 B total excluding code, stack, ABI variation and output storage. 171 FIR MACs at full bank vs 339 direct (25+49+97), plus pair additions, projection (2 multiplications), abs/max, loop and ring overhead. MAC count is not measured CPU time. Symmetric windows have nominal center delay 24/48/96 samples, not a measured alarm latency. Physical sample rate unknown. No MCU benchmark or integration.
+
+## Results
+1669 sweeps, 1,980,347 sample decisions: zero C/Python mismatches at both sample and sweep level. Maximum absolute score error 5.71e-5, peak error 2.44e-5. Frozen v0.92 pooled group counts reproduced: coins 225/225, other-metal 218/218, empty 6/174, wood 8/248, rock 10/224. Difficult soil empty alarms remain 6/62; per-soil gate FAIL. Additional categories and per-soil counts in `mis_stream_v093.json`. These are threshold crossings, not verified target localization, classification or Minelab measurements. No new detection-improvement claim. HDF5 supplies coil coordinates and row indices but inspected schema has no explicit target-coordinate ground truth or timebase. Do not infer absolute localization or millisecond latency from them.
+
+## Reproduce
+Linux host: Python >=3.11, NumPy, h5py, C99 compiler (`CC=cc` or `CC=clang`). `python mis_stream_replay.py /path/MIS2019.zip --output new.json`; `python -m unittest -q test_mis_stream test_mis_sample_benchmark test_mis_coin_benchmark`. Host replay uses temporary shared library; no Windows runtime or STM32 deployment verified. Nine new unit tests GCC and Clang, 18 linked existing tests GCC. Prior unchanged tests preserved. Next gate: independent acquisition/target-position ground truth or physical detector, access to actual DSP and sample rate. No further tuning on identical data without separate validation.

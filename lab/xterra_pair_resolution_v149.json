@@ -1,0 +1,2274 @@
+{
+  "scope": "synthetic post-demodulation complex I/Q; not ADC or device",
+  "source_sha256": "6db3c47649fb7c67d0b0c8d70ff3f62e97a06fc2e83812dcac9d6bff97bb6da2",
+  "alpha": 0.05,
+  "counts": {
+    "calibration_per_condition": 2000,
+    "blank_per_condition": 2000,
+    "pair_per_case": 256
+  },
+  "conditions": {
+    "white": {
+      "blank": {
+        "bypass": {
+          "level": 0.48022787693812213,
+          "false_alarm_count": 113,
+          "false_split_count": 1
+        },
+        "fir41": {
+          "level": 0.1721424171918422,
+          "false_alarm_count": 80,
+          "false_split_count": 0
+        },
+        "fir49": {
+          "level": 0.17350197641418225,
+          "false_alarm_count": 80,
+          "false_split_count": 0
+        }
+      },
+      "single": [
+        {
+          "sigma_ms": 10.0,
+          "false_split_counts": {
+            "bypass": 8,
+            "fir41": 11,
+            "fir49": 12
+          }
+        },
+        {
+          "sigma_ms": 25.0,
+          "false_split_counts": {
+            "bypass": 33,
+            "fir41": 4,
+            "fir49": 4
+          }
+        }
+      ],
+      "pair": [
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 66,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 243,
+            "fir41": 249,
+            "fir49": 248
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 239,
+            "fir41": 245,
+            "fir49": 245
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 231,
+            "fir41": 245,
+            "fir49": 245
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 242,
+            "fir41": 248,
+            "fir49": 247
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 242,
+            "fir41": 251,
+            "fir49": 252
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 169,
+            "fir41": 144,
+            "fir49": 154
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 10
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 241,
+            "fir41": 249,
+            "fir49": 249
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 237,
+            "fir41": 247,
+            "fir49": 247
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 245,
+            "fir41": 249,
+            "fir49": 249
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 233,
+            "fir41": 254,
+            "fir49": 254
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 242,
+            "fir41": 246,
+            "fir49": 247
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 79,
+            "fir41": 7,
+            "fir49": 10
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 3
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 244,
+            "fir41": 252,
+            "fir49": 251
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 241,
+            "fir41": 247,
+            "fir49": 246
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 238,
+            "fir41": 248,
+            "fir49": 248
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 241,
+            "fir41": 250,
+            "fir49": 248
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 236,
+            "fir41": 248,
+            "fir49": 247
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 235,
+            "fir41": 247,
+            "fir49": 247
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 28,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 92,
+            "fir41": 128,
+            "fir49": 146
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 19
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 103,
+            "fir41": 242,
+            "fir49": 242
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 100,
+            "fir41": 242,
+            "fir49": 241
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 96,
+            "fir41": 249,
+            "fir49": 248
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 112,
+            "fir41": 250,
+            "fir49": 251
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 47,
+            "fir41": 3,
+            "fir49": 3
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 85,
+            "fir41": 237,
+            "fir49": 239
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 3
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 105,
+            "fir41": 247,
+            "fir49": 247
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 91,
+            "fir41": 248,
+            "fir49": 247
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 92,
+            "fir41": 248,
+            "fir49": 247
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 98,
+            "fir41": 251,
+            "fir49": 250
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 61,
+            "fir41": 243,
+            "fir49": 243
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 108,
+            "fir41": 246,
+            "fir49": 246
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 103,
+            "fir41": 251,
+            "fir49": 251
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 106,
+            "fir41": 249,
+            "fir49": 249
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 99,
+            "fir41": 252,
+            "fir49": 252
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 105,
+            "fir41": 247,
+            "fir49": 247
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 4,
+            "fir41": 1,
+            "fir49": 1
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 3,
+            "fir41": 246,
+            "fir49": 246
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 12,
+            "fir41": 240,
+            "fir49": 238
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 3,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 3,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 9,
+            "fir41": 4,
+            "fir49": 4
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 7,
+            "fir41": 243,
+            "fir49": 242
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 11,
+            "fir41": 242,
+            "fir49": 242
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 13,
+            "fir41": 246,
+            "fir49": 244
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 15,
+            "fir41": 98,
+            "fir49": 99
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 28,
+            "fir41": 229,
+            "fir49": 228
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 19,
+            "fir41": 245,
+            "fir49": 245
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 23,
+            "fir41": 249,
+            "fir49": 248
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 10,
+            "fir41": 246,
+            "fir49": 243
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 4,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 6,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 1,
+            "fir49": 1
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 7,
+            "fir41": 115,
+            "fir49": 114
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 3,
+            "fir41": 171,
+            "fir49": 164
+          },
+          "paired_41_only": 7,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 6,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 13,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 13,
+            "fir41": 39,
+            "fir49": 40
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 2
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 14,
+            "fir41": 179,
+            "fir49": 176
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 19,
+            "fir41": 166,
+            "fir49": 162
+          },
+          "paired_41_only": 4,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 17,
+            "fir49": 17
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 9,
+            "fir41": 117,
+            "fir49": 117
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 21,
+            "fir41": 186,
+            "fir49": 183
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 20,
+            "fir41": 202,
+            "fir49": 198
+          },
+          "paired_41_only": 4,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 22,
+            "fir41": 189,
+            "fir49": 184
+          },
+          "paired_41_only": 5,
+          "paired_49_only": 0
+        }
+      ]
+    },
+    "interference": {
+      "blank": {
+        "bypass": {
+          "level": 1.5445936687290256,
+          "false_alarm_count": 102,
+          "false_split_count": 5
+        },
+        "fir41": {
+          "level": 0.2955053571035902,
+          "false_alarm_count": 89,
+          "false_split_count": 2
+        },
+        "fir49": {
+          "level": 0.2988464665702068,
+          "false_alarm_count": 87,
+          "false_split_count": 2
+        }
+      },
+      "single": [
+        {
+          "sigma_ms": 10.0,
+          "false_split_counts": {
+            "bypass": 6,
+            "fir41": 9,
+            "fir49": 9
+          }
+        },
+        {
+          "sigma_ms": 25.0,
+          "false_split_counts": {
+            "bypass": 9,
+            "fir41": 14,
+            "fir49": 14
+          }
+        }
+      ],
+      "pair": [
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 6,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 19,
+            "fir41": 249,
+            "fir49": 250
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 20,
+            "fir41": 244,
+            "fir49": 243
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 17,
+            "fir41": 244,
+            "fir49": 243
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 6,
+            "fir41": 246,
+            "fir49": 246
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 246,
+            "fir49": 246
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 120,
+            "fir49": 127
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 7
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 248,
+            "fir49": 249
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 246,
+            "fir49": 246
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 247,
+            "fir49": 247
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 8,
+            "fir41": 249,
+            "fir49": 250
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 27,
+            "fir41": 242,
+            "fir49": 243
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 6,
+            "fir49": 10
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 4
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 8,
+            "fir41": 245,
+            "fir49": 244
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 9,
+            "fir41": 249,
+            "fir49": 250
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 19,
+            "fir41": 242,
+            "fir49": 243
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 32,
+            "fir41": 243,
+            "fir49": 243
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 45,
+            "fir41": 248,
+            "fir49": 248
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 50,
+            "fir41": 245,
+            "fir49": 245
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 122,
+            "fir49": 132
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 10
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 221,
+            "fir49": 222
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 4,
+            "fir41": 216,
+            "fir49": 214
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 217,
+            "fir49": 215
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 218,
+            "fir49": 218
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 15,
+            "fir49": 18
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 3
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 195,
+            "fir49": 197
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 2
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 226,
+            "fir49": 226
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 213,
+            "fir49": 211
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 210,
+            "fir49": 209
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 222,
+            "fir49": 219
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 189,
+            "fir49": 189
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 3
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 3,
+            "fir41": 220,
+            "fir49": 220
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 223,
+            "fir49": 221
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 231,
+            "fir49": 231
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 7,
+            "fir41": 217,
+            "fir49": 216
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 10.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 207,
+            "fir49": 206
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 4,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 3,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 3,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 16,
+            "fir49": 16
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 174,
+            "fir49": 173
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 0,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 205,
+            "fir49": 200
+          },
+          "paired_41_only": 5,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 3,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 11,
+            "fir49": 12
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 191,
+            "fir49": 191
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 2
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 207,
+            "fir49": 205
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 90,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 7,
+            "fir41": 214,
+            "fir49": 212
+          },
+          "paired_41_only": 4,
+          "paired_49_only": 2
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 2,
+            "fir49": 3
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 86,
+            "fir49": 84
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 4,
+            "fir41": 180,
+            "fir49": 178
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 8,
+            "fir41": 223,
+            "fir49": 222
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 6,
+            "fir41": 221,
+            "fir49": 221
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 1.0,
+          "phase_deg": 180,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 9,
+            "fir41": 206,
+            "fir49": 206
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 11,
+            "fir49": 12
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 108,
+            "fir49": 107
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 0,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 105,
+            "fir49": 101
+          },
+          "paired_41_only": 5,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 4,
+            "fir49": 4
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 1,
+            "fir41": 63,
+            "fir49": 63
+          },
+          "paired_41_only": 1,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 137,
+            "fir49": 135
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 90,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 2,
+            "fir41": 117,
+            "fir49": 115
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 15,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 25,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 0,
+            "fir49": 0
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 35,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 4,
+            "fir49": 4
+          },
+          "paired_41_only": 0,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 45,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 73,
+            "fir49": 67
+          },
+          "paired_41_only": 6,
+          "paired_49_only": 0
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 60,
+          "resolved_counts": {
+            "bypass": 0,
+            "fir41": 147,
+            "fir49": 145
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 80,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 145,
+            "fir49": 143
+          },
+          "paired_41_only": 3,
+          "paired_49_only": 1
+        },
+        {
+          "sigma_ms": 25.0,
+          "ratio": 0.4,
+          "phase_deg": 180,
+          "spacing_ms": 100,
+          "resolved_counts": {
+            "bypass": 5,
+            "fir41": 132,
+            "fir49": 131
+          },
+          "paired_41_only": 2,
+          "paired_49_only": 1
+        }
+      ]
+    }
+  }
+}

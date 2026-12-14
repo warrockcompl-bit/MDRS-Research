@@ -1,0 +1,3 @@
+# Radio record geometry — seq407
+
+Independent conditional mathematical analysis of two historical body lengths. `historical-result.json` retains selected numerical results and scope; the private input archive and its content are not included. `record_geometry.py` is the original analysis code, which may require an authorized input package for its full original CLI. `test_record_geometry.py` runs standalone synthetic and mathematical controls. The five tests passed in the public-edition check. The result does not identify a unique format or decoded firmware. See [research status](../STATUS.md).

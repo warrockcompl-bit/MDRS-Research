@@ -1,0 +1,352 @@
+{
+  "scope": "single contiguous deletion and reset; all positions on existing MIS2019, not independent trials, no physical fault rate, no sample timing or target localization",
+  "sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "sweeps": 1669,
+  "samples": 1980347,
+  "enumerated_positions": 5837563,
+  "direct_suffix_crosschecks": 15955,
+  "by_gap_length_and_target": {
+    "1": {
+      "10Cent": {
+        "sweeps": 111,
+        "baseline_alarm_sweeps": 111,
+        "vulnerable_sweeps": 0,
+        "positions": 126803,
+        "positions_on_alarm_sweeps": 126803,
+        "loss_positions": 0
+      },
+      "1Euro": {
+        "sweeps": 114,
+        "baseline_alarm_sweeps": 114,
+        "vulnerable_sweeps": 0,
+        "positions": 128567,
+        "positions_on_alarm_sweeps": 128567,
+        "loss_positions": 0
+      },
+      "BallBearing": {
+        "sweeps": 108,
+        "baseline_alarm_sweeps": 108,
+        "vulnerable_sweeps": 0,
+        "positions": 125068,
+        "positions_on_alarm_sweeps": 125068,
+        "loss_positions": 0
+      },
+      "BulletL": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 0,
+        "positions": 129697,
+        "positions_on_alarm_sweeps": 129697,
+        "loss_positions": 0
+      },
+      "BulletM": {
+        "sweeps": 105,
+        "baseline_alarm_sweeps": 105,
+        "vulnerable_sweeps": 0,
+        "positions": 123367,
+        "positions_on_alarm_sweeps": 123367,
+        "loss_positions": 0
+      },
+      "Empty": {
+        "sweeps": 174,
+        "baseline_alarm_sweeps": 6,
+        "vulnerable_sweeps": 5,
+        "positions": 191855,
+        "positions_on_alarm_sweeps": 7717,
+        "loss_positions": 625
+      },
+      "Mortar": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 0,
+        "positions": 137921,
+        "positions_on_alarm_sweeps": 137921,
+        "loss_positions": 0
+      },
+      "PMA2": {
+        "sweeps": 122,
+        "baseline_alarm_sweeps": 63,
+        "vulnerable_sweeps": 18,
+        "positions": 157061,
+        "positions_on_alarm_sweeps": 82224,
+        "loss_positions": 1831
+      },
+      "PMA3": {
+        "sweeps": 133,
+        "baseline_alarm_sweeps": 72,
+        "vulnerable_sweeps": 26,
+        "positions": 169050,
+        "positions_on_alarm_sweeps": 95819,
+        "loss_positions": 3761
+      },
+      "RingPull": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 8,
+        "positions": 125304,
+        "positions_on_alarm_sweeps": 125304,
+        "loss_positions": 566
+      },
+      "Rock1": {
+        "sweeps": 106,
+        "baseline_alarm_sweeps": 6,
+        "vulnerable_sweeps": 6,
+        "positions": 128990,
+        "positions_on_alarm_sweeps": 9227,
+        "loss_positions": 870
+      },
+      "Rock2": {
+        "sweeps": 118,
+        "baseline_alarm_sweeps": 4,
+        "vulnerable_sweeps": 3,
+        "positions": 140538,
+        "positions_on_alarm_sweeps": 5857,
+        "loss_positions": 543
+      },
+      "WoodM": {
+        "sweeps": 126,
+        "baseline_alarm_sweeps": 1,
+        "vulnerable_sweeps": 1,
+        "positions": 149766,
+        "positions_on_alarm_sweeps": 1397,
+        "loss_positions": 111
+      },
+      "WoodS": {
+        "sweeps": 122,
+        "baseline_alarm_sweeps": 7,
+        "vulnerable_sweeps": 6,
+        "positions": 146360,
+        "positions_on_alarm_sweeps": 9566,
+        "loss_positions": 344
+      }
+    },
+    "16": {
+      "10Cent": {
+        "sweeps": 111,
+        "baseline_alarm_sweeps": 111,
+        "vulnerable_sweeps": 0,
+        "positions": 125138,
+        "positions_on_alarm_sweeps": 125138,
+        "loss_positions": 0
+      },
+      "1Euro": {
+        "sweeps": 114,
+        "baseline_alarm_sweeps": 114,
+        "vulnerable_sweeps": 0,
+        "positions": 126857,
+        "positions_on_alarm_sweeps": 126857,
+        "loss_positions": 0
+      },
+      "BallBearing": {
+        "sweeps": 108,
+        "baseline_alarm_sweeps": 108,
+        "vulnerable_sweeps": 0,
+        "positions": 123448,
+        "positions_on_alarm_sweeps": 123448,
+        "loss_positions": 0
+      },
+      "BulletL": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 0,
+        "positions": 128047,
+        "positions_on_alarm_sweeps": 128047,
+        "loss_positions": 0
+      },
+      "BulletM": {
+        "sweeps": 105,
+        "baseline_alarm_sweeps": 105,
+        "vulnerable_sweeps": 0,
+        "positions": 121792,
+        "positions_on_alarm_sweeps": 121792,
+        "loss_positions": 0
+      },
+      "Empty": {
+        "sweeps": 174,
+        "baseline_alarm_sweeps": 6,
+        "vulnerable_sweeps": 5,
+        "positions": 189245,
+        "positions_on_alarm_sweeps": 7627,
+        "loss_positions": 700
+      },
+      "Mortar": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 0,
+        "positions": 136271,
+        "positions_on_alarm_sweeps": 136271,
+        "loss_positions": 0
+      },
+      "PMA2": {
+        "sweeps": 122,
+        "baseline_alarm_sweeps": 63,
+        "vulnerable_sweeps": 19,
+        "positions": 155231,
+        "positions_on_alarm_sweeps": 81279,
+        "loss_positions": 2107
+      },
+      "PMA3": {
+        "sweeps": 133,
+        "baseline_alarm_sweeps": 72,
+        "vulnerable_sweeps": 26,
+        "positions": 167055,
+        "positions_on_alarm_sweeps": 94739,
+        "loss_positions": 4151
+      },
+      "RingPull": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 12,
+        "positions": 123654,
+        "positions_on_alarm_sweeps": 123654,
+        "loss_positions": 720
+      },
+      "Rock1": {
+        "sweeps": 106,
+        "baseline_alarm_sweeps": 6,
+        "vulnerable_sweeps": 6,
+        "positions": 127400,
+        "positions_on_alarm_sweeps": 9137,
+        "loss_positions": 960
+      },
+      "Rock2": {
+        "sweeps": 118,
+        "baseline_alarm_sweeps": 4,
+        "vulnerable_sweeps": 3,
+        "positions": 138768,
+        "positions_on_alarm_sweeps": 5797,
+        "loss_positions": 588
+      },
+      "WoodM": {
+        "sweeps": 126,
+        "baseline_alarm_sweeps": 1,
+        "vulnerable_sweeps": 1,
+        "positions": 147876,
+        "positions_on_alarm_sweeps": 1382,
+        "loss_positions": 126
+      },
+      "WoodS": {
+        "sweeps": 122,
+        "baseline_alarm_sweeps": 7,
+        "vulnerable_sweeps": 6,
+        "positions": 144530,
+        "positions_on_alarm_sweeps": 9461,
+        "loss_positions": 434
+      }
+    },
+    "48": {
+      "10Cent": {
+        "sweeps": 111,
+        "baseline_alarm_sweeps": 111,
+        "vulnerable_sweeps": 0,
+        "positions": 121586,
+        "positions_on_alarm_sweeps": 121586,
+        "loss_positions": 0
+      },
+      "1Euro": {
+        "sweeps": 114,
+        "baseline_alarm_sweeps": 114,
+        "vulnerable_sweeps": 0,
+        "positions": 123209,
+        "positions_on_alarm_sweeps": 123209,
+        "loss_positions": 0
+      },
+      "BallBearing": {
+        "sweeps": 108,
+        "baseline_alarm_sweeps": 108,
+        "vulnerable_sweeps": 1,
+        "positions": 119992,
+        "positions_on_alarm_sweeps": 119992,
+        "loss_positions": 17
+      },
+      "BulletL": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 0,
+        "positions": 124527,
+        "positions_on_alarm_sweeps": 124527,
+        "loss_positions": 0
+      },
+      "BulletM": {
+        "sweeps": 105,
+        "baseline_alarm_sweeps": 105,
+        "vulnerable_sweeps": 0,
+        "positions": 118432,
+        "positions_on_alarm_sweeps": 118432,
+        "loss_positions": 0
+      },
+      "Empty": {
+        "sweeps": 174,
+        "baseline_alarm_sweeps": 6,
+        "vulnerable_sweeps": 5,
+        "positions": 183677,
+        "positions_on_alarm_sweeps": 7435,
+        "loss_positions": 860
+      },
+      "Mortar": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 0,
+        "positions": 132751,
+        "positions_on_alarm_sweeps": 132751,
+        "loss_positions": 0
+      },
+      "PMA2": {
+        "sweeps": 122,
+        "baseline_alarm_sweeps": 63,
+        "vulnerable_sweeps": 22,
+        "positions": 151327,
+        "positions_on_alarm_sweeps": 79263,
+        "loss_positions": 2751
+      },
+      "PMA3": {
+        "sweeps": 133,
+        "baseline_alarm_sweeps": 72,
+        "vulnerable_sweeps": 27,
+        "positions": 162799,
+        "positions_on_alarm_sweeps": 92435,
+        "loss_positions": 4995
+      },
+      "RingPull": {
+        "sweeps": 110,
+        "baseline_alarm_sweeps": 110,
+        "vulnerable_sweeps": 14,
+        "positions": 120134,
+        "positions_on_alarm_sweeps": 120134,
+        "loss_positions": 1132
+      },
+      "Rock1": {
+        "sweeps": 106,
+        "baseline_alarm_sweeps": 6,
+        "vulnerable_sweeps": 6,
+        "positions": 124008,
+        "positions_on_alarm_sweeps": 8945,
+        "loss_positions": 1109
+      },
+      "Rock2": {
+        "sweeps": 118,
+        "baseline_alarm_sweeps": 4,
+        "vulnerable_sweeps": 3,
+        "positions": 134992,
+        "positions_on_alarm_sweeps": 5669,
+        "loss_positions": 684
+      },
+      "WoodM": {
+        "sweeps": 126,
+        "baseline_alarm_sweeps": 1,
+        "vulnerable_sweeps": 1,
+        "positions": 143844,
+        "positions_on_alarm_sweeps": 1350,
+        "loss_positions": 158
+      },
+      "WoodS": {
+        "sweeps": 122,
+        "baseline_alarm_sweeps": 7,
+        "vulnerable_sweeps": 6,
+        "positions": 140626,
+        "positions_on_alarm_sweeps": 9237,
+        "loss_positions": 607
+      }
+    }
+  }
+}

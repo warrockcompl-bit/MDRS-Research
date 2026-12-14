@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "reference_sha256": "7d8990b9844d481b9fea9058a9778893a17a269197187509697ffe5203540f73",
+  "captures": [
+    {
+      "capture_sha256": "8d53a8e4a5ccf4cf08afdba3fdebac2917df67137932c0f4d99815ddcea51e70",
+      "capture_bytes": 10957004,
+      "packets": 128904,
+      "descriptor_phases": [
+        {
+          "packet": 8,
+          "pid": "1320"
+        },
+        {
+          "packet": 87254,
+          "pid": "1321"
+        },
+        {
+          "packet": 124018,
+          "pid": "1320"
+        }
+      ],
+      "phases": [
+        {
+          "pid": "1320",
+          "hid_out": 31435,
+          "hid_in": 2634,
+          "crc_valid_out": 2363,
+          "crc_valid_in": 2639,
+          "extended_out": 1817,
+          "extended_in": 0
+        },
+        {
+          "pid": "1321",
+          "hid_out": 13098,
+          "hid_in": 781,
+          "crc_valid_out": 794,
+          "crc_valid_in": 781,
+          "extended_out": 769,
+          "extended_in": 0
+        },
+        {
+          "pid": "1320",
+          "hid_out": 29,
+          "hid_in": 70,
+          "crc_valid_out": 29,
+          "crc_valid_in": 70,
+          "extended_out": 0,
+          "extended_in": 0
+        }
+      ],
+      "components": [
+        {
+          "phase": 0,
+          "component": "TMTRGLA1",
+          "file_id": "2b49",
+          "bytes": 967696,
+          "sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+          "reference_matches": [
+            "tormentor-BT-CPUAPP-3.3.4",
+            "tormentor-BT-CPUAPP-3.3.4"
+          ],
+          "unique_chunks": 946,
+          "duplicate_chunks": 615,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 946,
+          "all_chunk_ends_acknowledged": true
+        },
+        {
+          "phase": 0,
+          "component": "TMTRGLN1",
+          "file_id": "2b4a",
+          "bytes": 263184,
+          "sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+          "reference_matches": [
+            "tormentor-BT-CPUNET-3.3.4",
+            "tormentor-BT-CPUNET-3.3.4"
+          ],
+          "unique_chunks": 258,
+          "duplicate_chunks": 0,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 258,
+          "all_chunk_ends_acknowledged": true
+        },
+        {
+          "phase": 1,
+          "component": "TMTRCP01",
+          "file_id": "2af8",
+          "bytes": 787456,
+          "sha256": "073e755b817ce32e0e4e336820c6387e322a1f6d41d02a223ea89a25478fb14e",
+          "reference_matches": [
+            "tormentor-tormentor_ble_rev1-1.69.0+680"
+          ],
+          "unique_chunks": 769,
+          "duplicate_chunks": 0,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 769,
+          "all_chunk_ends_acknowledged": true
+        }
+      ],
+      "final_version_response_data": [
+        "01450002a8"
+      ],
+      "all_reference_matches": true,
+      "raw_payload_exported": false,
+      "settings_migration": [
+        {
+          "pid": "1320",
+          "pairs": [
+            {
+              "request_packet": 86769,
+              "response_packet": 86783,
+              "request_type": "02",
+              "target_version": "1.69.0",
+              "capability_byte": 1,
+              "status_byte": 0
+            },
+            {
+              "request_packet": 86793,
+              "response_packet": 86799,
+              "request_type": "42",
+              "target_version": "1.69.0",
+              "capability_byte": 1,
+              "status_byte": 1
+            },
+            {
+              "request_packet": 87177,
+              "response_packet": 87179,
+              "request_type": "02",
+              "target_version": "1.69.0",
+              "capability_byte": 1,
+              "status_byte": 2
+            }
+          ],
+          "settings_values_observed": false,
+          "persistence_independently_verified": false
+        },
+        {
+          "pid": "1321",
+          "pairs": [],
+          "settings_values_observed": false,
+          "persistence_independently_verified": false
+        },
+        {
+          "pid": "1320",
+          "pairs": [],
+          "settings_values_observed": false,
+          "persistence_independently_verified": false
+        }
+      ]
+    },
+    {
+      "capture_sha256": "6d8deb2aaa2bbc1392349058a246f9f6de8298bcf283df5dc2cbbfd1a096c3a0",
+      "capture_bytes": 9725272,
+      "packets": 107194,
+      "descriptor_phases": [
+        {
+          "packet": 8,
+          "pid": "1320"
+        },
+        {
+          "packet": 77378,
+          "pid": "1321"
+        },
+        {
+          "packet": 105260,
+          "pid": "1320"
+        }
+      ],
+      "phases": [
+        {
+          "pid": "1320",
+          "hid_out": 34083,
+          "hid_in": 2919,
+          "crc_valid_out": 2643,
+          "crc_valid_in": 2923,
+          "extended_out": 1965,
+          "extended_in": 0
+        },
+        {
+          "pid": "1321",
+          "hid_out": 13098,
+          "hid_in": 781,
+          "crc_valid_out": 794,
+          "crc_valid_in": 781,
+          "extended_out": 769,
+          "extended_in": 0
+        },
+        {
+          "pid": "1320",
+          "hid_out": 28,
+          "hid_in": 56,
+          "crc_valid_out": 28,
+          "crc_valid_in": 56,
+          "extended_out": 0,
+          "extended_in": 0
+        }
+      ],
+      "components": [
+        {
+          "phase": 0,
+          "component": "TMTRGLA1",
+          "file_id": "2b49",
+          "bytes": 967696,
+          "sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+          "reference_matches": [
+            "tormentor-BT-CPUAPP-3.3.4",
+            "tormentor-BT-CPUAPP-3.3.4"
+          ],
+          "unique_chunks": 946,
+          "duplicate_chunks": 442,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 946,
+          "all_chunk_ends_acknowledged": true
+        },
+        {
+          "phase": 0,
+          "component": "TMTRGLN1",
+          "file_id": "2b4a",
+          "bytes": 263184,
+          "sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+          "reference_matches": [
+            "tormentor-BT-CPUNET-3.3.4",
+            "tormentor-BT-CPUNET-3.3.4"
+          ],
+          "unique_chunks": 258,
+          "duplicate_chunks": 321,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 258,
+          "all_chunk_ends_acknowledged": true
+        },
+        {
+          "phase": 1,
+          "component": "TMTRCP01",
+          "file_id": "2af8",
+          "bytes": 787456,
+          "sha256": "ff2814d0d145021706b169f9130c2104831775dbcbfc5b0d8a6425edde5f0015",
+          "reference_matches": [
+            "tormentor-tormentor_ble_rev1-1.79.0+734"
+          ],
+          "unique_chunks": 769,
+          "duplicate_chunks": 0,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 769,
+          "all_chunk_ends_acknowledged": true
+        }
+      ],
+      "final_version_response_data": [
+        "014f0002de"
+      ],
+      "all_reference_matches": true,
+      "raw_payload_exported": false,
+      "settings_migration": [
+        {
+          "pid": "1320",
+          "pairs": [],
+          "settings_values_observed": false,
+          "persistence_independently_verified": false
+        },
+        {
+          "pid": "1321",
+          "pairs": [],
+          "settings_values_observed": false,
+          "persistence_independently_verified": false
+        },
+        {
+          "pid": "1320",
+          "pairs": [],
+          "settings_values_observed": false,
+          "persistence_independently_verified": false
+        }
+      ]
+    }
+  ]
+}

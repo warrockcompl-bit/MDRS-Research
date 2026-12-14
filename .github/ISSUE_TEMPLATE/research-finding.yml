@@ -1,0 +1,33 @@
+name: Research finding or replication
+description: Report reproducible evidence, corrections, or a negative result.
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Do not upload firmware binaries, private captures, credentials or confidential documents."
+  - type: textarea
+    id: finding
+    attributes:
+      label: Finding and evidence status
+      description: Exact model/revision; observed, simulated, external data, or hypothesis.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source and provenance
+      description: Public URL, authorized input fingerprint, version and scope.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction, controls and result
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations and next test
+    validations:
+      required: true

@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "status": "EXACT_OVERLAP_OBSERVATIONS_ONLY",
+  "reference_sha256": "7d8990b9844d481b9fea9058a9778893a17a269197187509697ffe5203540f73",
+  "captures": [
+    {
+      "sha256": "8d53a8e4a5ccf4cf08afdba3fdebac2917df67137932c0f4d99815ddcea51e70",
+      "packets": 128904,
+      "components": [
+        "tormentor-BT-CPUAPP-3.3.4",
+        "tormentor-BT-CPUNET-3.3.4",
+        "tormentor-tormentor_ble_rev1-1.69.0+680"
+      ]
+    },
+    {
+      "sha256": "6d8deb2aaa2bbc1392349058a246f9f6de8298bcf283df5dc2cbbfd1a096c3a0",
+      "packets": 107194,
+      "components": [
+        "tormentor-BT-CPUAPP-3.3.4",
+        "tormentor-BT-CPUNET-3.3.4",
+        "tormentor-tormentor_ble_rev1-1.79.0+734"
+      ]
+    }
+  ],
+  "images": {
+    "tormentor-BT-CPUAPP-3.3.4": {
+      "bytes": 967696,
+      "sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765"
+    },
+    "tormentor-BT-CPUNET-3.3.4": {
+      "bytes": 263184,
+      "sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835"
+    },
+    "tormentor-tormentor_ble_rev1-1.69.0+680": {
+      "bytes": 787456,
+      "sha256": "073e755b817ce32e0e4e336820c6387e322a1f6d41d02a223ea89a25478fb14e"
+    },
+    "tormentor-tormentor_ble_rev1-1.79.0+734": {
+      "bytes": 787456,
+      "sha256": "ff2814d0d145021706b169f9130c2104831775dbcbfc5b0d8a6425edde5f0015"
+    }
+  },
+  "control_comparison": {
+    "distinct_shared_windows": {
+      "4": 130,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "longest_match": {
+      "kind": "EXACT",
+      "bytes": 4
+    }
+  },
+  "radio_full_equality_positive_control": {
+    "tormentor-BT-CPUAPP-3.3.4": true,
+    "tormentor-BT-CPUNET-3.3.4": true
+  },
+  "limitations": [
+    "Counts are distinct windows at all byte offsets, including unaligned offsets.",
+    "Identical byte runs alone do not establish executable semantics.",
+    "No conclusion about cipher, compression, keys or underlying plaintext equivalence.",
+    "No original USB or firmware payload exported."
+  ]
+}

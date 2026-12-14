@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "status": "STRUCTURAL_OBSERVATIONS_ONLY",
+  "captures": [
+    "8d53a8e4a5ccf4cf08afdba3fdebac2917df67137932c0f4d99815ddcea51e70",
+    "6d8deb2aaa2bbc1392349058a246f9f6de8298bcf283df5dc2cbbfd1a096c3a0"
+  ],
+  "libmagic_version": "file-5.46",
+  "images": {
+    "tormentor-BT-CPUAPP-3.3.4": {
+      "bytes": 967696,
+      "sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+      "marker_counts": {
+        "ELF": 0,
+        "MCUboot": 0,
+        "gzip": 0,
+        "ZIP": 0,
+        "XZ": 0,
+        "LZ4_frame": 0,
+        "Zstandard": 0,
+        "MCUboot_BE": 0,
+        "SBSFU_SFU1": 0,
+        "SBSFU_SFU2": 0,
+        "SBSFU_SFU3": 0
+      },
+      "marker_offsets": {},
+      "marker_offsets_truncated": [],
+      "libmagic": "data"
+    },
+    "tormentor-BT-CPUNET-3.3.4": {
+      "bytes": 263184,
+      "sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+      "marker_counts": {
+        "ELF": 0,
+        "MCUboot": 0,
+        "gzip": 0,
+        "ZIP": 0,
+        "XZ": 0,
+        "LZ4_frame": 0,
+        "Zstandard": 0,
+        "MCUboot_BE": 0,
+        "SBSFU_SFU1": 0,
+        "SBSFU_SFU2": 0,
+        "SBSFU_SFU3": 0
+      },
+      "marker_offsets": {},
+      "marker_offsets_truncated": [],
+      "libmagic": "data"
+    },
+    "tormentor-tormentor_ble_rev1-1.69.0+680": {
+      "bytes": 787456,
+      "sha256": "073e755b817ce32e0e4e336820c6387e322a1f6d41d02a223ea89a25478fb14e",
+      "marker_counts": {
+        "ELF": 0,
+        "MCUboot": 0,
+        "gzip": 0,
+        "ZIP": 0,
+        "XZ": 0,
+        "LZ4_frame": 0,
+        "Zstandard": 0,
+        "MCUboot_BE": 0,
+        "SBSFU_SFU1": 0,
+        "SBSFU_SFU2": 0,
+        "SBSFU_SFU3": 0
+      },
+      "marker_offsets": {},
+      "marker_offsets_truncated": [],
+      "libmagic": "data"
+    },
+    "tormentor-tormentor_ble_rev1-1.79.0+734": {
+      "bytes": 787456,
+      "sha256": "ff2814d0d145021706b169f9130c2104831775dbcbfc5b0d8a6425edde5f0015",
+      "marker_counts": {
+        "ELF": 0,
+        "MCUboot": 0,
+        "gzip": 0,
+        "ZIP": 0,
+        "XZ": 0,
+        "LZ4_frame": 0,
+        "Zstandard": 0,
+        "MCUboot_BE": 0,
+        "SBSFU_SFU1": 0,
+        "SBSFU_SFU2": 0,
+        "SBSFU_SFU3": 0
+      },
+      "marker_offsets": {},
+      "marker_offsets_truncated": [],
+      "libmagic": "data"
+    }
+  },
+  "limitations": [
+    "Marker search covers every byte offset, not structural validation",
+    "Short signatures can occur by chance; file -k is heuristic and not an exhaustive scan",
+    "No conclusion about hidden headers, custom wrapping or encryption",
+    "No body or unrelated USB payload export"
+  ]
+}

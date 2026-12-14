@@ -1,0 +1,20 @@
+> Historical MDRS research note. External inputs, unpublished captures and manufacturer materials are not bundled. Historical findings are not new hardware validation.
+
+# Nokta Simplex compatibility audit — v0.25 (2026-11-29)
+
+## Primary sources and scope
+- Original user-supplied `enc-simplex-system-application-ultra-pro-v7-01.zip` was reopened; report `nokta_audit_v025.json` contains original ZIP/MSI hashes, all 28 CAB entry names/sizes/hashes and four CIL body fingerprints. No installer executed, device connected or firmware modified. CAB extracted in memory using libarchive; only report and source code distributed.
+- Official Ultra and Lite pages both point to exactly `https://www.noktadetectors.com/wp-content/file-download/simplex-new-generation/software-update/enc-simplex-system-application-ultra-pro-v7-01.zip` (link targets inspected; remote ZIP not fetched). Ultra: https://www.noktadetectors.com/metal-detector/simplex-ultra/ ; Lite: https://www.noktadetectors.com/metal-detector/simplex-lite/ . Official BT page now says Discontinued: https://www.noktadetectors.com/metal-detector/simplex-bt/ . No older separately downloadable new-generation binary located in targeted English, Russian and Turkish searches. Do not confuse Simplex+ images with new generation.
+
+## New CIL evidence
+Read ECMA-335 CLR metadata tables and disassembled selected method bodies in the extracted managed PE (181 MethodDef entries, 106 Field entries). Reproducibility module checks exact PE and method SHA-256 rather than claiming generic IL disassembly. Offsets below are within CIL method bodies, not physical file offsets.
+
+- CheckConfiguration, RVA 0x9eec4: IL 0x147–0x198 branches for model ID >12 and <16. Type 1 path compares SI_BrandModel with Header_BrandModel. A second pass at IL 0x31f–0x366 again compares them on the type 1 branch. At IL 0x1a9–0x1d3 a mismatch triggers an error when the update candidate is selected. There are additional target-type branches and state conditions; this is not a full runtime acceptance model. Same archive and shared service PCB therefore do not establish cross-model update acceptance. CheckSimplexConfiguration is called on the old model 11 path, not the new-generation path in this method.
+- Check_Headers, RVA 0x9ff94: verifies descriptor 0x9221 and bounds, advances by Header_DevDataSize + 32, increments NumberofDevs and refuses to parse a 101st record. Original file has one record. Ability to represent multiple records is not evidence that the delivered record is model-independent. Official link targets remain an unresolved apparent discrepancy with the model-specific header; do not infer that official Lite updating fails in practice.
+- ButtonProceed_Click, RVA 0xa0114: selected source starts at record offset +32; loop uses SI_DataBlockSize, with a remaining-data branch. SendData, RVA 0x9fe24: sends a separate transport header and writes a slice of FileContent directly to the serial port. The 7840-byte payload excess relative to photographed STM32 internal flash cannot be explained by the separately generated serial transport header alone. File-internal overhead/other memory or revision possibilities remain. No plaintext, target addresses, signing checks or decoding algorithm established.
+
+## Decision
+Focus on actual device identification and board revision evidence, not cross-flashing. Shared service PCB remains an interesting hypothesis; BT is discontinued. For a purchase now, Ultra offers its native features without needing conversion. No change in Minelab evidence this stage. No hardware test, dynamic Windows run, or complete bootloader analysis performed. No custom firmware recovered.
+
+## Reproduction
+`python nokta_audit.py ../enc-simplex-system-application-ultra-pro-v7-01.zip -o nokta_audit_v025.json` (libarchive required for in-memory CAB extraction). Alternatively supply the exact extracted managed updater via `--updater PATH`; no installer needs to be run. `python -m unittest -v test_nokta_audit` runs seven new tests. Input-specific evidence, not universal MSI or CIL parser. No previous modules changed.

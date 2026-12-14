@@ -1,0 +1,93 @@
+{
+  "schema": 2,
+  "baseline": "A_RS2",
+  "candidate": "B_RS3",
+  "strata": [
+    {
+      "scenario": "blank_control",
+      "truth": "blank",
+      "trial_ids": [
+        "blank_control-001",
+        "blank_control-002",
+        "blank_control-003",
+        "blank_control-004",
+        "blank_control-005",
+        "blank_control-006",
+        "blank_control-007",
+        "blank_control-008",
+        "blank_control-009",
+        "blank_control-010",
+        "blank_control-011",
+        "blank_control-012",
+        "blank_control-013",
+        "blank_control-014",
+        "blank_control-015",
+        "blank_control-016",
+        "blank_control-017",
+        "blank_control-018",
+        "blank_control-019",
+        "blank_control-020"
+      ],
+      "limit": 0.05
+    },
+    {
+      "scenario": "iron_only",
+      "truth": "ferrous",
+      "trial_ids": [
+        "iron_only-001",
+        "iron_only-002",
+        "iron_only-003",
+        "iron_only-004",
+        "iron_only-005",
+        "iron_only-006",
+        "iron_only-007",
+        "iron_only-008",
+        "iron_only-009",
+        "iron_only-010",
+        "iron_only-011",
+        "iron_only-012",
+        "iron_only-013",
+        "iron_only-014",
+        "iron_only-015",
+        "iron_only-016",
+        "iron_only-017",
+        "iron_only-018",
+        "iron_only-019",
+        "iron_only-020"
+      ],
+      "limit": 0.05
+    },
+    {
+      "scenario": "coin_near_iron",
+      "truth": "nonferrous",
+      "trial_ids": [
+        "coin_near_iron-001",
+        "coin_near_iron-002",
+        "coin_near_iron-003",
+        "coin_near_iron-004",
+        "coin_near_iron-005",
+        "coin_near_iron-006",
+        "coin_near_iron-007",
+        "coin_near_iron-008",
+        "coin_near_iron-009",
+        "coin_near_iron-010",
+        "coin_near_iron-011",
+        "coin_near_iron-012",
+        "coin_near_iron-013",
+        "coin_near_iron-014",
+        "coin_near_iron-015",
+        "coin_near_iron-016",
+        "coin_near_iron-017",
+        "coin_near_iron-018",
+        "coin_near_iron-019",
+        "coin_near_iron-020"
+      ],
+      "limit": 0.05,
+      "min_signal": 0.9,
+      "min_dig_candidate": 0.8,
+      "improvement": {
+        "dig_candidate": 0.05
+      }
+    }
+  ]
+}

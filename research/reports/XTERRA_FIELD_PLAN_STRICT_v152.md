@@ -1,0 +1,17 @@
+> Historical MDRS research note. This is not a new hardware validation. External datasets and private inputs are not bundled.
+
+# MDRS v0.152 — fail-closed field qualification plan
+Base v0.151, 525 files, source ZIP CRC PASS. No device, firmware executable, native ADC or new measurement supplied. Keep separation model family frozen per v0.151; no DSP changes.
+
+## Reproduced defect
+`validate_plan` checked the recognized values but ignored unknown top-level and per-stratum fields. A schema-2 synthetic plan with a genuine blank-control improvement and a second coin signal improvement misspelled `improvment` yielded PASS with 20 simultaneous bounds. Correcting the spelling on identical synthetic observations yielded FAIL with 24 bounds because coin signal did not improve. A pinned SHA-256 confirms the bytes of the plan, not that every intended criterion is interpreted. This is a report-integrity defect, not a detector performance result.
+
+## Fix
+`field_validation.py` now requires exactly the documented top-level fields (`schema`, `baseline`, `candidate`, `strata`), checks required and allowed stratum keys according to truth and schema, and rejects nonfinite JSON constants globally. The shared validator is used by both qualification and preflight. In schema 1 `improvement` remains forbidden; in schema 2 it remains optional per stratum and at least one endpoint must be present overall. Existing valid plans and statistical formulas are unchanged. Arbitrary metadata and notes in plan JSON are now rejected rather than silently ignored; keep settings/geometry and contextual notes in a separate record as already specified in v0.113. No inference of physical independence, correct geometry or actual settings from this validation. This is not a new plan schema and is an intentional tightening of acceptance for previously tolerated undocumented fields.
+
+## Verification
+- New tests alone against v0.151 before changes: 11 FAIL / 2 PASS. Direct old typo case PASS (20 bounds), correctly spelled case FAIL (24 bounds).
+- After fix: `OPENBLAS_NUM_THREADS=1 python -m pytest -q test_field_plan_strict_v152.py test_field_preflight_v121.py test_field_improvement_v120.py test_field_validation.py test_classification_bench.py test_audit_v118.py`: 95 passed, 8 subtests passed. Includes 13 new tests, both preflight and final qualification reject ignored fields, correct second criterion evaluated, prior example v0.121 output unchanged. No Windows/MCU hardware test, no full unrelated regression.
+
+## External search and gates
+Bounded public searches for X-Terra Pro exact-model ADC, firmware, board and independent measured I/Q returned the official support/upgrade pages (https://support.minelab.eu/en-GB/kb/articles/guides-2 and https://usa.minelab.com/x-terra-pro-software-upgrade), known MIS2019 and Zenodo 19100554, and previously referenced soil-aware modelling article (https://www.cambridge.org/core/journals/european-journal-of-applied-mathematics/article/characterising-buried-objects-in-metal-detection/F86CC13A74105F958205B5EECEB8EB44). No new executable or verified native capture interface acquired; no repeat scans of existing updater/measurements. Physical/native/recovery gates stay BLOCKED. First action only after detector delivery: existing START_XTERRA_INVENTORY.cmd, share generated JSON; no update/reset/disassembly. User action now: none. No GLOBAL_PROJECT_STANDARD.md in base; PROJECT_RULES.md unchanged. Do not inflate versions on repeat searches or re-tuning exhausted synthetic datasets.

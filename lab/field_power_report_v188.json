@@ -1,0 +1,243 @@
+{
+  "plan_sha256": "63be78fc9b4f250a24e83346a746d5f19b22d584499464180060c0bbc1573829",
+  "pairs": {
+    "blank": 400,
+    "ferrous": 550,
+    "nonferrous": 650
+  },
+  "one_sided_alpha": 0.0025,
+  "scenarios": {
+    "favorable": {
+      "target_assumptions": {
+        "signal": {
+          "favorable": 0.047,
+          "unfavorable": 0.007,
+          "candidate_rate": 0.99,
+          "difference": 0.04
+        },
+        "dig_candidate": {
+          "favorable": 0.19,
+          "unfavorable": 0.02,
+          "candidate_rate": 0.9199999999999999,
+          "difference": 0.17
+        }
+      },
+      "endpoint_pass_probabilities": {
+        "blank_candidate_false_call": 0.9997752240900581,
+        "ferrous_candidate_false_call": 0.9984168920121913,
+        "signal_absolute": 1.0,
+        "signal_noninferiority": 0.9999999999961805,
+        "dig_candidate_absolute": 0.9999999999315793,
+        "dig_candidate_improvement": 0.9998740735819148
+      },
+      "joint_pass_lower": 0.9980661896119241,
+      "joint_pass_upper": 0.9984168920121913
+    },
+    "design": {
+      "target_assumptions": {
+        "signal": {
+          "favorable": 0.045,
+          "unfavorable": 0.015,
+          "candidate_rate": 0.98,
+          "difference": 0.03
+        },
+        "dig_candidate": {
+          "favorable": 0.18,
+          "unfavorable": 0.03,
+          "candidate_rate": 0.8999999999999999,
+          "difference": 0.15
+        }
+      },
+      "endpoint_pass_probabilities": {
+        "blank_candidate_false_call": 0.9792314403415632,
+        "ferrous_candidate_false_call": 0.9590516309291757,
+        "signal_absolute": 0.9999999999984196,
+        "signal_noninferiority": 0.9999969856849522,
+        "dig_candidate_absolute": 0.9999960003240528,
+        "dig_candidate_improvement": 0.985402213183872
+      },
+      "joint_pass_lower": 0.9236782704620354,
+      "joint_pass_upper": 0.9590516309291757
+    },
+    "smaller_gain": {
+      "target_assumptions": {
+        "signal": {
+          "favorable": 0.045,
+          "unfavorable": 0.015,
+          "candidate_rate": 0.98,
+          "difference": 0.03
+        },
+        "dig_candidate": {
+          "favorable": 0.13,
+          "unfavorable": 0.03,
+          "candidate_rate": 0.9,
+          "difference": 0.1
+        }
+      },
+      "endpoint_pass_probabilities": {
+        "blank_candidate_false_call": 0.9792314403415632,
+        "ferrous_candidate_false_call": 0.9590516309291757,
+        "signal_absolute": 0.9999999999984196,
+        "signal_noninferiority": 0.9999969856849522,
+        "dig_candidate_absolute": 0.9999960003240528,
+        "dig_candidate_improvement": 0.2853108742932386
+      },
+      "joint_pass_lower": 0.22358693157140208,
+      "joint_pass_upper": 0.2853108742932386
+    },
+    "more_false_calls": {
+      "target_assumptions": {
+        "signal": {
+          "favorable": 0.045,
+          "unfavorable": 0.015,
+          "candidate_rate": 0.98,
+          "difference": 0.03
+        },
+        "dig_candidate": {
+          "favorable": 0.18,
+          "unfavorable": 0.03,
+          "candidate_rate": 0.8999999999999999,
+          "difference": 0.15
+        }
+      },
+      "endpoint_pass_probabilities": {
+        "blank_candidate_false_call": 0.32996411909577344,
+        "ferrous_candidate_false_call": 0.23181789504085334,
+        "signal_absolute": 0.9999999999984196,
+        "signal_noninferiority": 0.9999969856849522,
+        "dig_candidate_absolute": 0.9999960003240528,
+        "dig_candidate_improvement": 0.985402213183872
+      },
+      "joint_pass_lower": 0.0,
+      "joint_pass_upper": 0.23181789504085334
+    },
+    "gain_at_margin": {
+      "target_assumptions": {
+        "signal": {
+          "favorable": 0.045,
+          "unfavorable": 0.015,
+          "candidate_rate": 0.98,
+          "difference": 0.03
+        },
+        "dig_candidate": {
+          "favorable": 0.08,
+          "unfavorable": 0.03,
+          "candidate_rate": 0.8999999999999999,
+          "difference": 0.05
+        }
+      },
+      "endpoint_pass_probabilities": {
+        "blank_candidate_false_call": 0.9792314403415632,
+        "ferrous_candidate_false_call": 0.9590516309291757,
+        "signal_absolute": 0.9999999999984196,
+        "signal_noninferiority": 0.9999969856849522,
+        "dig_candidate_absolute": 0.9999960003240528,
+        "dig_candidate_improvement": 3.645924943676266e-05
+      },
+      "joint_pass_lower": 0.0,
+      "joint_pass_upper": 3.645924943676266e-05
+    }
+  },
+  "scenarios_sha256": "71f07c2b18fb6e6f97013fba7beb1206691c11eedbfdea7383b30942f3020558",
+  "ideal_preflight": {
+    "plan_sha256": "63be78fc9b4f250a24e83346a746d5f19b22d584499464180060c0bbc1573829",
+    "confidence_bound_count": 20,
+    "one_sided_alpha": 0.0025,
+    "status": "POSSIBLE_IN_IDEAL_CASE",
+    "planned_pairs": 1600,
+    "minimum_total_pairs_ideal": 291,
+    "strata": [
+      {
+        "scenario": "blank_control",
+        "truth": "blank",
+        "planned_pairs": 400,
+        "minimum_pairs_ideal": 117,
+        "possible_at_planned_n": true,
+        "endpoints": [
+          {
+            "metric": "signal",
+            "direction": "max",
+            "boundary": 0.05,
+            "optimistic_bound": 0.01486703923127206,
+            "minimum_pairs_ideal": 117,
+            "possible_at_planned_n": true
+          }
+        ]
+      },
+      {
+        "scenario": "iron_only",
+        "truth": "ferrous",
+        "planned_pairs": 550,
+        "minimum_pairs_ideal": 117,
+        "possible_at_planned_n": true,
+        "endpoints": [
+          {
+            "metric": "dig_candidate",
+            "direction": "max",
+            "boundary": 0.05,
+            "optimistic_bound": 0.010834451820454765,
+            "minimum_pairs_ideal": 117,
+            "possible_at_planned_n": true
+          }
+        ]
+      },
+      {
+        "scenario": "coin_near_iron",
+        "truth": "nonferrous",
+        "planned_pairs": 650,
+        "minimum_pairs_ideal": 57,
+        "possible_at_planned_n": true,
+        "endpoints": [
+          {
+            "metric": "signal",
+            "direction": "min",
+            "boundary": -0.05,
+            "optimistic_bound": 0.9816494288584869,
+            "minimum_pairs_ideal": 9,
+            "possible_at_planned_n": true,
+            "bound_if_no_discordance": -0.009175285570756577,
+            "minimum_pairs_if_no_discordance": 117
+          },
+          {
+            "metric": "signal_absolute",
+            "direction": "min",
+            "boundary": 0.9,
+            "optimistic_bound": 0.9908247144292435,
+            "minimum_pairs_ideal": 57,
+            "possible_at_planned_n": true
+          },
+          {
+            "metric": "dig_candidate",
+            "direction": "min",
+            "boundary": -0.05,
+            "optimistic_bound": 0.9816494288584869,
+            "minimum_pairs_ideal": 9,
+            "possible_at_planned_n": true,
+            "bound_if_no_discordance": -0.009175285570756577,
+            "minimum_pairs_if_no_discordance": 117
+          },
+          {
+            "metric": "dig_candidate_absolute",
+            "direction": "min",
+            "boundary": 0.8,
+            "optimistic_bound": 0.9908247144292435,
+            "minimum_pairs_ideal": 27,
+            "possible_at_planned_n": true
+          },
+          {
+            "metric": "dig_candidate_improvement",
+            "direction": "min",
+            "boundary": 0.05,
+            "optimistic_bound": 0.9816494288584869,
+            "minimum_pairs_ideal": 10,
+            "possible_at_planned_n": true,
+            "bound_if_no_discordance": -0.009175285570756577,
+            "minimum_pairs_if_no_discordance": null
+          }
+        ]
+      }
+    ],
+    "limitations": "Optimistic lower limit only, not a power or sample-size recommendation. Null means unattainable within the permitted 10000 pairs per stratum. Assumes same endpoints and confidence allocation, independent paired placements; no physical observations, no evidence of improvement."
+  },
+  "evidence": "MODEL_ONLY_NO_PHYSICAL_OBSERVATIONS"
+}

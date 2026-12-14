@@ -1,0 +1,12 @@
+{
+  "score": {
+    "url": "https://source.noktadetectors.com/_score_customer_softwares/available_softwares_SCORE.txt",
+    "text": "no;\nv1.01;\nv1.02;",
+    "provenance": "2026-11-29: extracted public response via TinyFish; Markdown code fence removed. Not original byte-for-byte HTTP body; no ETag or raw file hash."
+  },
+  "legend": {
+    "url": "https://source.noktadetectors.com/_the_legend_customer_softwares/available_softwares_THE_LEGEND.txt",
+    "text": "no; v1.09; v1.11; v1.13; v1.15; v1.17;",
+    "provenance": "2026-11-29: extracted public response via TinyFish. Not original byte-for-byte HTTP body; no ETag or raw file hash."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "synthetic_only": true,
+  "reference_floor": 0.05,
+  "reference_residual_ceiling": 0.1,
+  "rows": [
+    {
+      "drift_hz": 0,
+      "cases": 120,
+      "rejected": 0,
+      "max_absolute_phase_error_deg": 4.632689844668981e-06,
+      "max_relative_phase_error_deg": 4.414447800354814e-06,
+      "max_relative_amplitude_error_pct": 5.723979890071007e-06
+    },
+    {
+      "drift_hz": 0.1,
+      "cases": 120,
+      "rejected": 0,
+      "max_absolute_phase_error_deg": 36.15005296826198,
+      "max_relative_phase_error_deg": 0.0007330587973940259,
+      "max_relative_amplitude_error_pct": 0.0012801254076322266
+    },
+    {
+      "drift_hz": 1,
+      "cases": 120,
+      "rejected": 0,
+      "max_absolute_phase_error_deg": 178.50679763940803,
+      "max_relative_phase_error_deg": 0.007284661632150906,
+      "max_relative_amplitude_error_pct": 0.011996387771673334
+    },
+    {
+      "drift_hz": 5,
+      "cases": 120,
+      "rejected": 0,
+      "max_absolute_phase_error_deg": 172.53417010794251,
+      "max_relative_phase_error_deg": 0.02951757338617362,
+      "max_relative_amplitude_error_pct": 0.06359131447788435
+    },
+    {
+      "drift_hz": 20,
+      "cases": 120,
+      "rejected": 120,
+      "max_absolute_phase_error_deg": 30.001757965709846,
+      "max_relative_phase_error_deg": null,
+      "max_relative_amplitude_error_pct": null
+    }
+  ],
+  "skew_one_sample_deg": {
+    "5000": 37.5,
+    "8000": 60.0,
+    "10000": 75.0,
+    "15000": 112.5
+  }
+}

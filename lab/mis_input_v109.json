@@ -1,0 +1,112 @@
+{
+  "sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "sweeps": 1669,
+  "samples": 1980347,
+  "score_bit_mismatches": 0,
+  "alarm_mismatches": 0,
+  "nominal_status_mismatches": 0,
+  "gap_trials": 1669,
+  "gap_contract_failures": 0,
+  "by_target": {
+    "10Cent": {
+      "n": 111,
+      "nominal_alarm": 111,
+      "gap_alarm": 111,
+      "lost": 0,
+      "gained": 0
+    },
+    "1Euro": {
+      "n": 114,
+      "nominal_alarm": 114,
+      "gap_alarm": 114,
+      "lost": 0,
+      "gained": 0
+    },
+    "BallBearing": {
+      "n": 108,
+      "nominal_alarm": 108,
+      "gap_alarm": 108,
+      "lost": 0,
+      "gained": 0
+    },
+    "BulletL": {
+      "n": 110,
+      "nominal_alarm": 110,
+      "gap_alarm": 110,
+      "lost": 0,
+      "gained": 0
+    },
+    "BulletM": {
+      "n": 105,
+      "nominal_alarm": 105,
+      "gap_alarm": 105,
+      "lost": 0,
+      "gained": 0
+    },
+    "Empty": {
+      "n": 174,
+      "nominal_alarm": 6,
+      "gap_alarm": 3,
+      "lost": 3,
+      "gained": 0
+    },
+    "Mortar": {
+      "n": 110,
+      "nominal_alarm": 110,
+      "gap_alarm": 110,
+      "lost": 0,
+      "gained": 0
+    },
+    "PMA2": {
+      "n": 122,
+      "nominal_alarm": 63,
+      "gap_alarm": 57,
+      "lost": 6,
+      "gained": 0
+    },
+    "PMA3": {
+      "n": 133,
+      "nominal_alarm": 72,
+      "gap_alarm": 54,
+      "lost": 18,
+      "gained": 0
+    },
+    "RingPull": {
+      "n": 110,
+      "nominal_alarm": 110,
+      "gap_alarm": 107,
+      "lost": 3,
+      "gained": 0
+    },
+    "Rock1": {
+      "n": 106,
+      "nominal_alarm": 6,
+      "gap_alarm": 5,
+      "lost": 1,
+      "gained": 0
+    },
+    "Rock2": {
+      "n": 118,
+      "nominal_alarm": 4,
+      "gap_alarm": 3,
+      "lost": 1,
+      "gained": 0
+    },
+    "WoodM": {
+      "n": 126,
+      "nominal_alarm": 1,
+      "gap_alarm": 1,
+      "lost": 0,
+      "gained": 0
+    },
+    "WoodS": {
+      "n": 122,
+      "nominal_alarm": 7,
+      "gap_alarm": 7,
+      "lost": 0,
+      "gained": 0
+    }
+  },
+  "host_state_bytes": 804,
+  "result_bytes": 16
+}

@@ -1,0 +1,104 @@
+{
+  "arm": {
+    "compiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)",
+    "variants": {
+      "cortex-m7-O2": {
+        "text_bytes": 1606,
+        "rodata_bytes": 684,
+        "unwind_bytes": 40,
+        "undefined_symbols": [],
+        "stack_frames_bytes": {
+          "mis_init": 0,
+          "mis_reset": 0,
+          "mis_push": 72,
+          "fir": 56,
+          "mis_block": 48
+        },
+        "static_fp_instructions": 57,
+        "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m7\"\n  Tag_CPU_arch: v7E-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-2\n  Tag_FP_arch: FPv5/FP-D16 for ARMv8\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_HardFP_use: SP only\n  Tag_ABI_VFP_args: VFP registers\n  Tag_ABI_optimization_goals: Prefer Speed\n  Tag_CPU_unaligned_access: v6\n  Tag_FP_HP_extension: Allowed\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      },
+      "cortex-m7-Os": {
+        "text_bytes": 874,
+        "rodata_bytes": 684,
+        "unwind_bytes": 40,
+        "undefined_symbols": [],
+        "stack_frames_bytes": {
+          "mis_init": 0,
+          "mis_reset": 0,
+          "mis_push": 32,
+          "fir": 36,
+          "mis_block": 48
+        },
+        "static_fp_instructions": 30,
+        "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m7\"\n  Tag_CPU_arch: v7E-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-2\n  Tag_FP_arch: FPv5/FP-D16 for ARMv8\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_HardFP_use: SP only\n  Tag_ABI_VFP_args: VFP registers\n  Tag_ABI_optimization_goals: Prefer Size\n  Tag_CPU_unaligned_access: v6\n  Tag_FP_HP_extension: Allowed\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      },
+      "cortex-m4-O2": {
+        "text_bytes": 1694,
+        "rodata_bytes": 684,
+        "unwind_bytes": 40,
+        "undefined_symbols": [],
+        "stack_frames_bytes": {
+          "mis_init": 0,
+          "mis_reset": 0,
+          "mis_push": 80,
+          "fir": 56,
+          "mis_block": 48
+        },
+        "static_fp_instructions": 75,
+        "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m4\"\n  Tag_CPU_arch: v7E-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-2\n  Tag_FP_arch: VFPv4-D16\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_HardFP_use: SP only\n  Tag_ABI_VFP_args: VFP registers\n  Tag_ABI_optimization_goals: Prefer Speed\n  Tag_CPU_unaligned_access: v6\n  Tag_FP_HP_extension: Allowed\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      },
+      "cortex-m4-Os": {
+        "text_bytes": 896,
+        "rodata_bytes": 684,
+        "unwind_bytes": 40,
+        "undefined_symbols": [],
+        "stack_frames_bytes": {
+          "mis_init": 0,
+          "mis_reset": 0,
+          "mis_push": 40,
+          "fir": 36,
+          "mis_block": 48
+        },
+        "static_fp_instructions": 34,
+        "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m4\"\n  Tag_CPU_arch: v7E-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-2\n  Tag_FP_arch: VFPv4-D16\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_HardFP_use: SP only\n  Tag_ABI_VFP_args: VFP registers\n  Tag_ABI_optimization_goals: Prefer Size\n  Tag_CPU_unaligned_access: v6\n  Tag_FP_HP_extension: Allowed\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      }
+    }
+  },
+  "host_compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "parity": {
+    "sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+    "sweeps": 1669,
+    "samples": 1980347,
+    "alarm_mismatches": 0,
+    "bitwise_score_mismatches": 0,
+    "max_score_difference": 0.0,
+    "min_sample_threshold_margin": 3.948807716369629e-07
+  },
+  "host_benchmark": {
+    "scope": "host only, includes array conversion and allocations; not MCU cycles",
+    "samples_per_run": 250000,
+    "runs": 8,
+    "baseline_median_s": 0.036618964500121365,
+    "candidate_median_s": 0.03629617350088665,
+    "baseline_s": [
+      0.03534299399871088,
+      0.03714605800087156,
+      0.03701220699986152,
+      0.04011514000012539,
+      0.03797278300044127,
+      0.03573223000057624,
+      0.03546254299908469,
+      0.03622572200038121
+    ],
+    "candidate_s": [
+      0.036594057999536744,
+      0.036555249000230106,
+      0.03623928200067894,
+      0.03466608400049154,
+      0.03502365199892665,
+      0.036353065001094365,
+      0.03641859299932548,
+      0.035678928999914206
+    ]
+  }
+}

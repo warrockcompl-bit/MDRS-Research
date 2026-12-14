@@ -1,0 +1,81 @@
+{
+  "seed": 126,
+  "trials_per_noise": 100,
+  "fit_samples": 64,
+  "held_samples": 32,
+  "scope": "Static affine synthetic distortion; independent simulated noise, known references, no detector evidence.",
+  "results": {
+    "0.0": {
+      "raw_max_phase_deg": {
+        "median": 18.144656790755544,
+        "maximum": 57.73440181361041
+      },
+      "corrected_max_phase_deg": {
+        "median": 2.361885785993833e-14,
+        "maximum": 5.4066332575645075e-14
+      },
+      "corrected_rms_phase_deg": {
+        "median": 1.0489837846475594e-14,
+        "maximum": 3.2176964890146265e-14
+      },
+      "post_calibration_drift_max_phase_deg": {
+        "median": 5.000000000000018,
+        "maximum": 5.000000000000056
+      }
+    },
+    "0.0001": {
+      "raw_max_phase_deg": {
+        "median": 16.079348064005124,
+        "maximum": 52.022928203797655
+      },
+      "corrected_max_phase_deg": {
+        "median": 0.05975688141138748,
+        "maximum": 0.19877861021437915
+      },
+      "corrected_rms_phase_deg": {
+        "median": 0.018727481148802058,
+        "maximum": 0.03943125811055729
+      },
+      "post_calibration_drift_max_phase_deg": {
+        "median": 5.041078425855493,
+        "maximum": 5.21492536120447
+      }
+    },
+    "0.001": {
+      "raw_max_phase_deg": {
+        "median": 18.104914067256352,
+        "maximum": 40.50025978974852
+      },
+      "corrected_max_phase_deg": {
+        "median": 0.6436934299402136,
+        "maximum": 1.5036552495543942
+      },
+      "corrected_rms_phase_deg": {
+        "median": 0.1887399608695723,
+        "maximum": 0.4384820607532983
+      },
+      "post_calibration_drift_max_phase_deg": {
+        "median": 5.414524166014157,
+        "maximum": 6.833359969942824
+      }
+    },
+    "0.01": {
+      "raw_max_phase_deg": {
+        "median": 19.586354852010132,
+        "maximum": 46.7890351037276
+      },
+      "corrected_max_phase_deg": {
+        "median": 6.1972159652746726,
+        "maximum": 17.690005089388773
+      },
+      "corrected_rms_phase_deg": {
+        "median": 1.8820606555132948,
+        "maximum": 4.032867955087867
+      },
+      "post_calibration_drift_max_phase_deg": {
+        "median": 9.478761285274475,
+        "maximum": 17.376499522290302
+      }
+    }
+  }
+}

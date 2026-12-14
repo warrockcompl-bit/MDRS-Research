@@ -1,0 +1,19 @@
+> Historical MDRS research note. This is not a new hardware validation. External datasets and private inputs are not bundled.
+
+# MDRS v0.115 — synchronous reference channel feasibility
+Base v0.114. Scope: offline, no detector I/O, no firmware changes. PROJECT_RULES.md retained.
+
+## New evidence and assumption
+TI PCM1860 product documentation (https://www.ti.com/product/PCM1860) specifies two ADC channels and master/slave digital audio interface. ST STM32H725VG documentation (https://www.st.com/en/microcontrollers-microprocessors/stm32h725vg.html) lists two SAI interfaces. These are part capabilities, not proof of routing on the filmed PCB. The full marking is uncertain on review (historical reference not included in this edition). The second ADC channel might carry a transmit reference, another RX signal, or something else; no role is verified. No assumption of actual sample rate, slot format, channel timing, or support for reading these data over USB. v0.114 photo identification unchanged. Firmware inner format remains BLOCKED; no new image or key material.
+
+## Implementation
+`xterra_adc_reference.py`: use the existing least-squares carrier fit for both channels, then form the complex ratio Zsignal/Zreference. This removes a shared complex gain/rotation in the ideal case. It also normalizes amplitude, so units differ from v0.114 and from MIS2019. Do NOT reuse the MIS detector threshold or phase calibration. The CLI accepts only explicitly exported interleaved stereo signed packed little-endian PCM24, not native I2S slots; caller chooses channel roles, reference amplitude floor, residual ceiling, rate and carrier. Complete disjoint blocks; no future data; invalid block has no I/Q result. Reject exact rail hits on either channel, weak reference and excess reference fit residual; these are necessary checks only, not proof of valid physical data. Does not detect all analog clipping, interference, dropped whole frames, channel skew or signal-channel contamination. Output path must be new; no device access. Hard-link publication requires filesystem support; Windows runtime untested.
+
+Example on hypothetical exported data, not an acquisition command:
+`python xterra_adc_reference.py capture.raw ratio.csv --fs 48000 --carrier 5000 --block 400 --signal-channel 0 --min-reference .05 --max-reference-residual .1`
+
+## Synthetic benchmark
+`python xterra_adc_reference_bench.py` regenerates `xterra_adc_reference_v115.json`. 600 combinations of common frequency mismatch (0, 0.1, 1, 5, 20 Hz), sign, time, nominal carrier and sample rate. Fixed clean sinusoidal reference and signal with DC and 24-bit rounding. The reference threshold .05 full-scale and residual ceiling .1 are experimental, not physical device specifications. At ±1 Hz max wrapped single-channel phase error 178.507 degrees vs 0.007285 degrees relative (120/120 accepted); ±5 Hz 172.534 vs 0.029518 (120/120 accepted). At ±20 Hz 120/120 rejected; no valid relative phase estimates. Gain mismatch between channels, analog phase offsets and independent clock errors do not cancel. At 48 kHz a one-sample signal delay corresponds to 37.5 degrees at 5 kHz and 112.5 degrees at 15 kHz. The benchmark is not a detection experiment or evidence of improved X-Terra Pro depth. All prior MIS2019 results are unchanged.
+
+## Verification and gate
+`python -m unittest -q test_mis_stream test_mis_arm test_xterra_adc_bridge test_xterra_adc_integration test_xterra_adc_reference`: 43 tests PASS (11 new, 32 affected existing). Existing C99 unchanged. No hardware execution, no new decoder, no native capture. The next useful evidence is the device's actual interfaces, capture provenance and channel roles. Preserve first connection procedure START_XTERRA_INVENTORY.cmd. Do not open, reset or update the new detector for this offline experiment.

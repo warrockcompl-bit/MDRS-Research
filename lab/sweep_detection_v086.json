@@ -1,0 +1,522 @@
+{
+  "pooled_calibration": {
+    "synthetic": true,
+    "rate_hz": 200,
+    "cal_seed": 86001,
+    "test_seed": 86002,
+    "regime_oracle": false,
+    "cal_per_regime": 300,
+    "test_per_regime": 300,
+    "amplitudes": [
+      0.06,
+      0.12,
+      0.24
+    ],
+    "threshold": {
+      "white": {
+        "peak_ema": 0.5670978546917723,
+        "matched_ema": 2.4563165645598612,
+        "matched_detrended": 3.1259566196437825
+      },
+      "colored": {
+        "peak_ema": 0.5670978546917723,
+        "matched_ema": 2.4563165645598612,
+        "matched_detrended": 3.1259566196437825
+      },
+      "ground_wave": {
+        "peak_ema": 0.5670978546917723,
+        "matched_ema": 2.4563165645598612,
+        "matched_detrended": 3.1259566196437825
+      },
+      "ground_step": {
+        "peak_ema": 0.5670978546917723,
+        "matched_ema": 2.4563165645598612,
+        "matched_detrended": 3.1259566196437825
+      }
+    },
+    "regimes": {
+      "white": {
+        "peak_ema": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            0
+          ],
+          "any_alarm": [
+            0,
+            0,
+            0
+          ]
+        },
+        "matched_ema": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            0
+          ],
+          "any_alarm": [
+            0,
+            0,
+            0
+          ]
+        },
+        "matched_detrended": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            0
+          ],
+          "any_alarm": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "colored": {
+        "peak_ema": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            0
+          ],
+          "any_alarm": [
+            0,
+            0,
+            0
+          ]
+        },
+        "matched_ema": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            0
+          ],
+          "any_alarm": [
+            0,
+            0,
+            0
+          ]
+        },
+        "matched_detrended": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            0
+          ],
+          "any_alarm": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "ground_wave": {
+        "peak_ema": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            0
+          ],
+          "any_alarm": [
+            0,
+            0,
+            0
+          ]
+        },
+        "matched_ema": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            0
+          ],
+          "any_alarm": [
+            0,
+            0,
+            0
+          ]
+        },
+        "matched_detrended": {
+          "false": 0,
+          "near_blank": 0,
+          "hits": [
+            0,
+            0,
+            19
+          ],
+          "any_alarm": [
+            0,
+            0,
+            19
+          ]
+        }
+      },
+      "ground_step": {
+        "peak_ema": {
+          "false": 71,
+          "near_blank": 13,
+          "hits": [
+            14,
+            14,
+            13
+          ],
+          "any_alarm": [
+            72,
+            70,
+            68
+          ]
+        },
+        "matched_ema": {
+          "false": 69,
+          "near_blank": 25,
+          "hits": [
+            26,
+            29,
+            29
+          ],
+          "any_alarm": [
+            68,
+            70,
+            75
+          ]
+        },
+        "matched_detrended": {
+          "false": 67,
+          "near_blank": 34,
+          "hits": [
+            38,
+            42,
+            51
+          ],
+          "any_alarm": [
+            69,
+            71,
+            81
+          ]
+        }
+      }
+    },
+    "pooled": {
+      "peak_ema": {
+        "false": 71,
+        "near_blank": 13,
+        "hits": [
+          14,
+          14,
+          13
+        ],
+        "any_alarm": [
+          72,
+          70,
+          68
+        ]
+      },
+      "matched_ema": {
+        "false": 69,
+        "near_blank": 25,
+        "hits": [
+          26,
+          29,
+          29
+        ],
+        "any_alarm": [
+          68,
+          70,
+          75
+        ]
+      },
+      "matched_detrended": {
+        "false": 67,
+        "near_blank": 34,
+        "hits": [
+          38,
+          42,
+          70
+        ],
+        "any_alarm": [
+          69,
+          71,
+          100
+        ]
+      }
+    },
+    "max_fir_delay_samples": 108,
+    "limits": "Synthetic arbitrary units; no Minelab data. Paired amplitudes share noise. Local hit = any threshold crossing within \u00b10.20s, not proof of causality or target classification. Pooled calibration does not enforce 5% per regime or held-out; oracle calibration assumes regime is known, not a deployable classifier. Centered FIR requires delay; no embedded benchmark."
+  },
+  "oracle_calibration": {
+    "synthetic": true,
+    "rate_hz": 200,
+    "cal_seed": 86001,
+    "test_seed": 86003,
+    "regime_oracle": true,
+    "cal_per_regime": 300,
+    "test_per_regime": 300,
+    "amplitudes": [
+      0.06,
+      0.12,
+      0.24
+    ],
+    "threshold": {
+      "white": {
+        "peak_ema": 0.2170365151583707,
+        "matched_ema": 0.3618623993038471,
+        "matched_detrended": 0.20097718284234295
+      },
+      "colored": {
+        "peak_ema": 0.20030290570417472,
+        "matched_ema": 0.4962184440770035,
+        "matched_detrended": 0.5412212327577848
+      },
+      "ground_wave": {
+        "peak_ema": 0.33426865897798264,
+        "matched_ema": 1.5419814401182206,
+        "matched_detrended": 2.565983731950531
+      },
+      "ground_step": {
+        "peak_ema": 0.6717636548078955,
+        "matched_ema": 3.0147804488133816,
+        "matched_detrended": 3.709283001988988
+      }
+    },
+    "regimes": {
+      "white": {
+        "peak_ema": {
+          "false": 14,
+          "near_blank": 5,
+          "hits": [
+            10,
+            38,
+            229
+          ],
+          "any_alarm": [
+            23,
+            54,
+            248
+          ]
+        },
+        "matched_ema": {
+          "false": 19,
+          "near_blank": 7,
+          "hits": [
+            56,
+            209,
+            300
+          ],
+          "any_alarm": [
+            83,
+            259,
+            300
+          ]
+        },
+        "matched_detrended": {
+          "false": 13,
+          "near_blank": 3,
+          "hits": [
+            286,
+            300,
+            300
+          ],
+          "any_alarm": [
+            287,
+            300,
+            300
+          ]
+        }
+      },
+      "colored": {
+        "peak_ema": {
+          "false": 15,
+          "near_blank": 5,
+          "hits": [
+            8,
+            35,
+            205
+          ],
+          "any_alarm": [
+            26,
+            57,
+            235
+          ]
+        },
+        "matched_ema": {
+          "false": 18,
+          "near_blank": 8,
+          "hits": [
+            32,
+            121,
+            293
+          ],
+          "any_alarm": [
+            53,
+            156,
+            297
+          ]
+        },
+        "matched_detrended": {
+          "false": 12,
+          "near_blank": 2,
+          "hits": [
+            37,
+            207,
+            299
+          ],
+          "any_alarm": [
+            47,
+            209,
+            300
+          ]
+        }
+      },
+      "ground_wave": {
+        "peak_ema": {
+          "false": 16,
+          "near_blank": 6,
+          "hits": [
+            8,
+            17,
+            55
+          ],
+          "any_alarm": [
+            20,
+            31,
+            78
+          ]
+        },
+        "matched_ema": {
+          "false": 20,
+          "near_blank": 4,
+          "hits": [
+            16,
+            34,
+            82
+          ],
+          "any_alarm": [
+            36,
+            66,
+            123
+          ]
+        },
+        "matched_detrended": {
+          "false": 29,
+          "near_blank": 13,
+          "hits": [
+            21,
+            43,
+            93
+          ],
+          "any_alarm": [
+            35,
+            54,
+            106
+          ]
+        }
+      },
+      "ground_step": {
+        "peak_ema": {
+          "false": 17,
+          "near_blank": 5,
+          "hits": [
+            5,
+            5,
+            6
+          ],
+          "any_alarm": [
+            17,
+            16,
+            16
+          ]
+        },
+        "matched_ema": {
+          "false": 17,
+          "near_blank": 8,
+          "hits": [
+            7,
+            7,
+            9
+          ],
+          "any_alarm": [
+            15,
+            16,
+            19
+          ]
+        },
+        "matched_detrended": {
+          "false": 12,
+          "near_blank": 8,
+          "hits": [
+            10,
+            10,
+            25
+          ],
+          "any_alarm": [
+            13,
+            13,
+            29
+          ]
+        }
+      }
+    },
+    "pooled": {
+      "peak_ema": {
+        "false": 62,
+        "near_blank": 21,
+        "hits": [
+          31,
+          95,
+          495
+        ],
+        "any_alarm": [
+          86,
+          158,
+          577
+        ]
+      },
+      "matched_ema": {
+        "false": 74,
+        "near_blank": 27,
+        "hits": [
+          111,
+          371,
+          684
+        ],
+        "any_alarm": [
+          187,
+          497,
+          739
+        ]
+      },
+      "matched_detrended": {
+        "false": 66,
+        "near_blank": 26,
+        "hits": [
+          354,
+          560,
+          717
+        ],
+        "any_alarm": [
+          382,
+          576,
+          735
+        ]
+      }
+    },
+    "max_fir_delay_samples": 108,
+    "limits": "Synthetic arbitrary units; no Minelab data. Paired amplitudes share noise. Local hit = any threshold crossing within \u00b10.20s, not proof of causality or target classification. Pooled calibration does not enforce 5% per regime or held-out; oracle calibration assumes regime is known, not a deployable classifier. Centered FIR requires delay; no embedded benchmark."
+  }
+}

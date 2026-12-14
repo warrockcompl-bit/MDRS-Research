@@ -1,0 +1,45 @@
+{
+  "source": {
+    "file": "enc-simplex-system-application-ultra-pro-v7-01.zip",
+    "file_stats": {
+      "bytes": 7846799,
+      "sha256": "61de661b4ae9b2ab28577bc3f983475b3447337d6f7a8980cfebec798a6dddd8",
+      "entropy": 7.9991209
+    },
+    "images": [
+      {
+        "name": "ENC_Simplex_System_Application_Ultra_Pro_7_01.bin",
+        "records": [
+          {
+            "offset": 0,
+            "descriptor": "0x9221",
+            "model_id": 13,
+            "model": "Simplex Ultra",
+            "device_type": 1,
+            "revision": 3,
+            "version": "7.01",
+            "crop_size": 0,
+            "uninterpreted_header_tail": "0100ffffffffffffffffffff",
+            "payload": {
+              "bytes": 138912,
+              "sha256": "4dc342a8c02d86f08cccb00eaa09c1db594f174885855c193ebddf846672b82d",
+              "entropy": 7.9984884
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "hardware_reference": {
+    "part": "STM32F401VBT6",
+    "flash_bytes": 131072,
+    "ram_bytes": 65536,
+    "source": "https://estore.st.com/en/stm32f401vbt6-cpn.html",
+    "photo": "https://device.report/m/38a8d5382bc71b53a79197793276c20e1edf8cc837fb2fd0bf94ed6e9eb5ed30.pdf#page=4"
+  },
+  "payload_minus_flash_bytes": 7840,
+  "image_minus_flash_bytes": 7872,
+  "payload_over_flash_percent": 5.9814453125,
+  "matches_prior_report": true,
+  "interpretation": "Payload exceeds specified internal flash of pictured MCU; not a direct complete raw flash dump for this MCU. Format overhead, transformed data or other destinations/revisions remain possible. No inferred load address or plaintext."
+}

@@ -1,0 +1,542 @@
+{
+  "schema": 1,
+  "sessions": [
+    {
+      "capture_sha256": "8d53a8e4a5ccf4cf08afdba3fdebac2917df67137932c0f4d99815ddcea51e70",
+      "components": [
+        {
+          "body_bytes": 967696,
+          "body_sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+          "component": "CPUAPP",
+          "duplicate_distinct_offsets": 493,
+          "duplicate_runs": 493,
+          "independent_checks": {
+            "repeat_intervals": 615,
+            "response_intervals": 1562,
+            "structural_predicates": 7
+          },
+          "intervening_short_exchange_shapes": {
+            "no_preceding_same_end_response:query=0:reply=0": 7,
+            "no_preceding_same_end_response:query=1:reply=0": 122,
+            "no_preceding_same_end_response:query=1:reply=1": 1,
+            "same_end_response_after_previous_put:query=0:reply=0": 118,
+            "same_end_response_after_previous_put:query=1:reply=0": 367
+          },
+          "last_six_component_events": [
+            {
+              "kind": "put",
+              "length": 1024,
+              "offset": 966656,
+              "relative_ordinal": 4353
+            },
+            {
+              "kind": "put",
+              "length": 16,
+              "offset": 967680,
+              "relative_ordinal": 4354
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 967696,
+              "relative_ordinal": 4356
+            },
+            {
+              "kind": "put",
+              "length": 0,
+              "offset": 967696,
+              "relative_ordinal": 4358
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 967696,
+              "relative_ordinal": 4359
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 0,
+              "relative_ordinal": 4360
+            }
+          ],
+          "max_duplicate_run": 2,
+          "max_repeats_per_offset": 2,
+          "nonempty_puts": 1561,
+          "offset_transitions": {
+            "contiguous": 945,
+            "same_offset": 615
+          },
+          "repeat_categories": {
+            "no_preceding_same_end_response": 130,
+            "same_end_response_after_previous_put": 485
+          },
+          "repeat_offset_runs_with_query": 490,
+          "repeat_offset_runs_with_reply": 1,
+          "repeat_previous_put_relation": {
+            "same_offset_as_last_put": 615
+          },
+          "response_candidate_counts": {
+            "first_response_after_terminal_put": 1,
+            "multiple_since_previous_same_end_response": 125,
+            "none_since_previous_same_end_response": 132,
+            "one_since_previous_same_end_response": 1303,
+            "other_zero_offset": 1
+          },
+          "responses": 1562,
+          "terminal": [
+            {
+              "following_response_offset": 967696,
+              "following_response_ordinal": 4359,
+              "offset": 967696,
+              "put_ordinal": 4358
+            }
+          ],
+          "unanswered_since_last_same_end_response": 3,
+          "unique_chunks": 946
+        },
+        {
+          "body_bytes": 263184,
+          "body_sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+          "component": "CPUNET",
+          "duplicate_distinct_offsets": 0,
+          "duplicate_runs": 0,
+          "independent_checks": {
+            "repeat_intervals": 0,
+            "response_intervals": 259,
+            "structural_predicates": 7
+          },
+          "intervening_short_exchange_shapes": {},
+          "last_six_component_events": [
+            {
+              "kind": "put",
+              "length": 1024,
+              "offset": 262144,
+              "relative_ordinal": 4919
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 263168,
+              "relative_ordinal": 4920
+            },
+            {
+              "kind": "put",
+              "length": 16,
+              "offset": 263168,
+              "relative_ordinal": 4921
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 263184,
+              "relative_ordinal": 4922
+            },
+            {
+              "kind": "put",
+              "length": 0,
+              "offset": 263184,
+              "relative_ordinal": 4923
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 0,
+              "relative_ordinal": 4924
+            }
+          ],
+          "max_duplicate_run": 0,
+          "max_repeats_per_offset": 0,
+          "nonempty_puts": 258,
+          "offset_transitions": {
+            "contiguous": 257
+          },
+          "repeat_categories": {},
+          "repeat_offset_runs_with_query": 0,
+          "repeat_offset_runs_with_reply": 0,
+          "repeat_previous_put_relation": {},
+          "response_candidate_counts": {
+            "first_response_after_terminal_put": 1,
+            "one_since_previous_same_end_response": 258
+          },
+          "responses": 259,
+          "terminal": [
+            {
+              "following_response_offset": 0,
+              "following_response_ordinal": 4924,
+              "offset": 263184,
+              "put_ordinal": 4923
+            }
+          ],
+          "unanswered_since_last_same_end_response": 0,
+          "unique_chunks": 258
+        },
+        {
+          "body_bytes": 787456,
+          "body_sha256": "073e755b817ce32e0e4e336820c6387e322a1f6d41d02a223ea89a25478fb14e",
+          "component": "Control Pod",
+          "duplicate_distinct_offsets": 0,
+          "duplicate_runs": 0,
+          "independent_checks": {
+            "repeat_intervals": 0,
+            "response_intervals": 770,
+            "structural_predicates": 7
+          },
+          "intervening_short_exchange_shapes": {},
+          "last_six_component_events": [
+            {
+              "kind": "put",
+              "length": 1024,
+              "offset": 785408,
+              "relative_ordinal": 6571
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 786432,
+              "relative_ordinal": 6572
+            },
+            {
+              "kind": "put",
+              "length": 1024,
+              "offset": 786432,
+              "relative_ordinal": 6573
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 787456,
+              "relative_ordinal": 6574
+            },
+            {
+              "kind": "put",
+              "length": 0,
+              "offset": 787456,
+              "relative_ordinal": 6575
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 787456,
+              "relative_ordinal": 6576
+            }
+          ],
+          "max_duplicate_run": 0,
+          "max_repeats_per_offset": 0,
+          "nonempty_puts": 769,
+          "offset_transitions": {
+            "contiguous": 768
+          },
+          "repeat_categories": {},
+          "repeat_offset_runs_with_query": 0,
+          "repeat_offset_runs_with_reply": 0,
+          "repeat_previous_put_relation": {},
+          "response_candidate_counts": {
+            "first_response_after_terminal_put": 1,
+            "one_since_previous_same_end_response": 769
+          },
+          "responses": 770,
+          "terminal": [
+            {
+              "following_response_offset": 787456,
+              "following_response_ordinal": 6576,
+              "offset": 787456,
+              "put_ordinal": 6575
+            }
+          ],
+          "unanswered_since_last_same_end_response": 0,
+          "unique_chunks": 769
+        }
+      ],
+      "logical_messages": 6676,
+      "name": "downgrade",
+      "packets": 128904,
+      "short_exchange_counts": [
+        {
+          "phase": 0,
+          "requests": 493,
+          "responses": 493
+        },
+        {
+          "phase": 1,
+          "requests": 0,
+          "responses": 0
+        }
+      ]
+    },
+    {
+      "capture_sha256": "6d8deb2aaa2bbc1392349058a246f9f6de8298bcf283df5dc2cbbfd1a096c3a0",
+      "components": [
+        {
+          "body_bytes": 967696,
+          "body_sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+          "component": "CPUAPP",
+          "duplicate_distinct_offsets": 355,
+          "duplicate_runs": 355,
+          "independent_checks": {
+            "repeat_intervals": 442,
+            "response_intervals": 1389,
+            "structural_predicates": 7
+          },
+          "intervening_short_exchange_shapes": {
+            "no_preceding_same_end_response:query=0:reply=0": 3,
+            "no_preceding_same_end_response:query=1:reply=0": 87,
+            "same_end_response_after_previous_put:query=0:reply=0": 85,
+            "same_end_response_after_previous_put:query=1:reply=0": 267
+          },
+          "last_six_component_events": [
+            {
+              "kind": "put",
+              "length": 1024,
+              "offset": 966656,
+              "relative_ordinal": 3765
+            },
+            {
+              "kind": "put",
+              "length": 16,
+              "offset": 967680,
+              "relative_ordinal": 3766
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 967696,
+              "relative_ordinal": 3768
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 967696,
+              "relative_ordinal": 3770
+            },
+            {
+              "kind": "put",
+              "length": 0,
+              "offset": 967696,
+              "relative_ordinal": 3771
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 0,
+              "relative_ordinal": 3772
+            }
+          ],
+          "max_duplicate_run": 2,
+          "max_repeats_per_offset": 2,
+          "nonempty_puts": 1388,
+          "offset_transitions": {
+            "contiguous": 945,
+            "same_offset": 442
+          },
+          "repeat_categories": {
+            "no_preceding_same_end_response": 90,
+            "same_end_response_after_previous_put": 352
+          },
+          "repeat_offset_runs_with_query": 354,
+          "repeat_offset_runs_with_reply": 0,
+          "repeat_previous_put_relation": {
+            "same_offset_as_last_put": 442
+          },
+          "response_candidate_counts": {
+            "first_response_after_terminal_put": 1,
+            "multiple_since_previous_same_end_response": 88,
+            "none_since_previous_same_end_response": 91,
+            "one_since_previous_same_end_response": 1209
+          },
+          "responses": 1389,
+          "terminal": [
+            {
+              "following_response_offset": 0,
+              "following_response_ordinal": 3772,
+              "offset": 967696,
+              "put_ordinal": 3771
+            }
+          ],
+          "unanswered_since_last_same_end_response": 1,
+          "unique_chunks": 946
+        },
+        {
+          "body_bytes": 263184,
+          "body_sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+          "component": "CPUNET",
+          "duplicate_distinct_offsets": 257,
+          "duplicate_runs": 257,
+          "independent_checks": {
+            "repeat_intervals": 321,
+            "response_intervals": 580,
+            "structural_predicates": 7
+          },
+          "intervening_short_exchange_shapes": {
+            "no_preceding_same_end_response:query=0:reply=0": 5,
+            "no_preceding_same_end_response:query=1:reply=0": 63,
+            "same_end_response_after_previous_put:query=0:reply=0": 61,
+            "same_end_response_after_previous_put:query=1:reply=0": 192
+          },
+          "last_six_component_events": [
+            {
+              "kind": "put",
+              "length": 1024,
+              "offset": 262144,
+              "relative_ordinal": 5491
+            },
+            {
+              "kind": "put",
+              "length": 16,
+              "offset": 263168,
+              "relative_ordinal": 5492
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 263184,
+              "relative_ordinal": 5494
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 263184,
+              "relative_ordinal": 5496
+            },
+            {
+              "kind": "put",
+              "length": 0,
+              "offset": 263184,
+              "relative_ordinal": 5497
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 0,
+              "relative_ordinal": 5498
+            }
+          ],
+          "max_duplicate_run": 2,
+          "max_repeats_per_offset": 2,
+          "nonempty_puts": 579,
+          "offset_transitions": {
+            "contiguous": 257,
+            "same_offset": 321
+          },
+          "repeat_categories": {
+            "no_preceding_same_end_response": 68,
+            "same_end_response_after_previous_put": 253
+          },
+          "repeat_offset_runs_with_query": 255,
+          "repeat_offset_runs_with_reply": 0,
+          "repeat_previous_put_relation": {
+            "same_offset_as_last_put": 321
+          },
+          "response_candidate_counts": {
+            "first_response_after_terminal_put": 1,
+            "multiple_since_previous_same_end_response": 64,
+            "none_since_previous_same_end_response": 69,
+            "one_since_previous_same_end_response": 446
+          },
+          "responses": 580,
+          "terminal": [
+            {
+              "following_response_offset": 0,
+              "following_response_ordinal": 5498,
+              "offset": 263184,
+              "put_ordinal": 5497
+            }
+          ],
+          "unanswered_since_last_same_end_response": 1,
+          "unique_chunks": 258
+        },
+        {
+          "body_bytes": 787456,
+          "body_sha256": "ff2814d0d145021706b169f9130c2104831775dbcbfc5b0d8a6425edde5f0015",
+          "component": "Control Pod",
+          "duplicate_distinct_offsets": 0,
+          "duplicate_runs": 0,
+          "independent_checks": {
+            "repeat_intervals": 0,
+            "response_intervals": 770,
+            "structural_predicates": 7
+          },
+          "intervening_short_exchange_shapes": {},
+          "last_six_component_events": [
+            {
+              "kind": "put",
+              "length": 1024,
+              "offset": 785408,
+              "relative_ordinal": 7135
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 786432,
+              "relative_ordinal": 7136
+            },
+            {
+              "kind": "put",
+              "length": 1024,
+              "offset": 786432,
+              "relative_ordinal": 7137
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 787456,
+              "relative_ordinal": 7138
+            },
+            {
+              "kind": "put",
+              "length": 0,
+              "offset": 787456,
+              "relative_ordinal": 7139
+            },
+            {
+              "kind": "ack",
+              "length": 0,
+              "offset": 787456,
+              "relative_ordinal": 7140
+            }
+          ],
+          "max_duplicate_run": 0,
+          "max_repeats_per_offset": 0,
+          "nonempty_puts": 769,
+          "offset_transitions": {
+            "contiguous": 768
+          },
+          "repeat_categories": {},
+          "repeat_offset_runs_with_query": 0,
+          "repeat_offset_runs_with_reply": 0,
+          "repeat_previous_put_relation": {},
+          "response_candidate_counts": {
+            "first_response_after_terminal_put": 1,
+            "one_since_previous_same_end_response": 769
+          },
+          "responses": 770,
+          "terminal": [
+            {
+              "following_response_offset": 787456,
+              "following_response_ordinal": 7140,
+              "offset": 787456,
+              "put_ordinal": 7139
+            }
+          ],
+          "unanswered_since_last_same_end_response": 0,
+          "unique_chunks": 769
+        }
+      ],
+      "logical_messages": 7225,
+      "name": "upgrade",
+      "packets": 107194,
+      "short_exchange_counts": [
+        {
+          "phase": 0,
+          "requests": 611,
+          "responses": 611
+        },
+        {
+          "phase": 1,
+          "requests": 0,
+          "responses": 0
+        }
+      ]
+    }
+  ]
+}

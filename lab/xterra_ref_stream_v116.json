@@ -1,0 +1,47 @@
+{
+  "synthetic_only": true,
+  "device_compatible": false,
+  "host_demod_state_bytes": 200,
+  "rows": [
+    {
+      "drift_hz": 0,
+      "cases": 120,
+      "accepted": 120,
+      "rejected": 0,
+      "status_mismatches": 0,
+      "max_complex_ratio_error": 3.0652009135941955e-15
+    },
+    {
+      "drift_hz": 0.1,
+      "cases": 120,
+      "accepted": 120,
+      "rejected": 0,
+      "status_mismatches": 0,
+      "max_complex_ratio_error": 2.3314683517128287e-15
+    },
+    {
+      "drift_hz": 1,
+      "cases": 120,
+      "accepted": 120,
+      "rejected": 0,
+      "status_mismatches": 0,
+      "max_complex_ratio_error": 2.7336071744532854e-15
+    },
+    {
+      "drift_hz": 5,
+      "cases": 120,
+      "accepted": 120,
+      "rejected": 0,
+      "status_mismatches": 0,
+      "max_complex_ratio_error": 2.248030287623391e-15
+    },
+    {
+      "drift_hz": 20,
+      "cases": 120,
+      "accepted": 0,
+      "rejected": 120,
+      "status_mismatches": 0,
+      "max_complex_ratio_error": null
+    }
+  ]
+}

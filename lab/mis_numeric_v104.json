@@ -1,0 +1,2940 @@
+{
+  "archive_sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "sweeps": 1089,
+  "samples": 1263251,
+  "scenarios": 14,
+  "training_blank_full_scale": {
+    "Coop": 4.90595007,
+    "Rocky": 4.90595007,
+    "UnCoop": 2.94757342
+  },
+  "scope": "Frozen v0.92 axes and thresholds; symmetric midtread quantizer after recording; independent I/Q clipping; artificial common DC offsets; fixed 16-row gap at midpoint; not hardware ADC or physical gap measurement. No tuning.",
+  "metrics": {
+    "baseline": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 8,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 77387
+      }
+    },
+    "q8_range1": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 74,
+        "clipped_rows": 83582,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 26,
+        "clipped_rows": 35991,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 96,
+        "clipped_rows": 86430,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 12,
+        "clipped_rows": 1742,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 61,
+        "added": 55,
+        "lost": 0,
+        "clipped_sweeps": 62,
+        "clipped_rows": 73005,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 77,
+        "added": 67,
+        "lost": 0,
+        "clipped_sweeps": 78,
+        "clipped_rows": 88766,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 86,
+        "added": 78,
+        "lost": 0,
+        "clipped_sweeps": 84,
+        "clipped_rows": 104636,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 24,
+        "clipped_rows": 34602,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 24,
+        "clipped_rows": 12989,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 12,
+        "clipped_rows": 2531,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 2,
+        "added": 2,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 5,
+        "added": 5,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 4,
+        "added": 3,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 74,
+        "clipped_rows": 83582,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 72,
+        "clipped_rows": 82157,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 72,
+        "added": 62,
+        "lost": 0,
+        "clipped_sweeps": 78,
+        "clipped_rows": 88766,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 81,
+        "added": 75,
+        "lost": 0,
+        "clipped_sweeps": 84,
+        "clipped_rows": 104636,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 59,
+        "added": 53,
+        "lost": 0,
+        "clipped_sweeps": 62,
+        "clipped_rows": 73005,
+        "rows": 77387
+      }
+    },
+    "q12_range1": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 74,
+        "clipped_rows": 83582,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 26,
+        "clipped_rows": 35991,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 96,
+        "clipped_rows": 86430,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 12,
+        "clipped_rows": 1742,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 59,
+        "added": 53,
+        "lost": 0,
+        "clipped_sweeps": 62,
+        "clipped_rows": 73005,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 72,
+        "added": 62,
+        "lost": 0,
+        "clipped_sweeps": 78,
+        "clipped_rows": 88766,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 83,
+        "added": 75,
+        "lost": 0,
+        "clipped_sweeps": 84,
+        "clipped_rows": 104636,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 24,
+        "clipped_rows": 34602,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 24,
+        "clipped_rows": 12989,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 12,
+        "clipped_rows": 2531,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 74,
+        "clipped_rows": 83582,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 72,
+        "clipped_rows": 82157,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 72,
+        "added": 62,
+        "lost": 0,
+        "clipped_sweeps": 78,
+        "clipped_rows": 88766,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 81,
+        "added": 75,
+        "lost": 0,
+        "clipped_sweeps": 84,
+        "clipped_rows": 104636,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 59,
+        "added": 53,
+        "lost": 0,
+        "clipped_sweeps": 62,
+        "clipped_rows": 73005,
+        "rows": 77387
+      }
+    },
+    "q16_range1": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 74,
+        "clipped_rows": 83582,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 26,
+        "clipped_rows": 35991,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 96,
+        "clipped_rows": 86430,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 12,
+        "clipped_rows": 1742,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 59,
+        "added": 53,
+        "lost": 0,
+        "clipped_sweeps": 62,
+        "clipped_rows": 73005,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 72,
+        "added": 62,
+        "lost": 0,
+        "clipped_sweeps": 78,
+        "clipped_rows": 88766,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 83,
+        "added": 75,
+        "lost": 0,
+        "clipped_sweeps": 84,
+        "clipped_rows": 104636,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 24,
+        "clipped_rows": 34602,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 24,
+        "clipped_rows": 12989,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 12,
+        "clipped_rows": 2531,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 74,
+        "clipped_rows": 83582,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 72,
+        "clipped_rows": 82157,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 72,
+        "added": 62,
+        "lost": 0,
+        "clipped_sweeps": 78,
+        "clipped_rows": 88766,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 81,
+        "added": 75,
+        "lost": 0,
+        "clipped_sweeps": 84,
+        "clipped_rows": 104636,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 59,
+        "added": 53,
+        "lost": 0,
+        "clipped_sweeps": 62,
+        "clipped_rows": 73005,
+        "rows": 77387
+      }
+    },
+    "q24_range1": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 74,
+        "clipped_rows": 83582,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 26,
+        "clipped_rows": 35991,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 96,
+        "clipped_rows": 86430,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 12,
+        "clipped_rows": 1742,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 59,
+        "added": 53,
+        "lost": 0,
+        "clipped_sweeps": 62,
+        "clipped_rows": 73005,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 72,
+        "added": 62,
+        "lost": 0,
+        "clipped_sweeps": 78,
+        "clipped_rows": 88766,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 83,
+        "added": 75,
+        "lost": 0,
+        "clipped_sweeps": 84,
+        "clipped_rows": 104636,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 24,
+        "clipped_rows": 34602,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 24,
+        "clipped_rows": 12989,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 12,
+        "clipped_rows": 2531,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 74,
+        "clipped_rows": 83582,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 72,
+        "clipped_rows": 82157,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 72,
+        "added": 62,
+        "lost": 0,
+        "clipped_sweeps": 78,
+        "clipped_rows": 88766,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 81,
+        "added": 75,
+        "lost": 0,
+        "clipped_sweeps": 84,
+        "clipped_rows": 104636,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 59,
+        "added": 53,
+        "lost": 0,
+        "clipped_sweeps": 62,
+        "clipped_rows": 73005,
+        "rows": 77387
+      }
+    },
+    "q8_range4": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 120,
+        "added": 114,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 9,
+        "added": 9,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 150,
+        "added": 140,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 8,
+        "added": 8,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 176,
+        "added": 168,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 14,
+        "added": 13,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 50,
+        "added": 50,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 66,
+        "added": 66,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 79,
+        "added": 78,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 76,
+        "added": 66,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 83,
+        "added": 77,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 61,
+        "added": 55,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 77387
+      }
+    },
+    "q12_range4": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 7,
+        "added": 1,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 9,
+        "added": 0,
+        "lost": 1,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 8,
+        "added": 1,
+        "lost": 1,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 9,
+        "added": 0,
+        "lost": 1,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 6,
+        "added": 1,
+        "lost": 1,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 7,
+        "added": 1,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 77387
+      }
+    },
+    "q16_range4": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 8,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 77387
+      }
+    },
+    "q24_range4": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 8,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 77387
+      }
+    },
+    "dc1": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 8,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 77387
+      }
+    },
+    "dc100": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 8,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 10,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 77387
+      }
+    },
+    "dc10000": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 255370
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 69959
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90008
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 250372
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 74365
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 169,
+        "added": 163,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 191855
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 62,
+        "added": 62,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 58816
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 217,
+        "added": 207,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 269528
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 80,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 87692
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 246,
+        "added": 238,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 296126
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 82,
+        "added": 81,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85607
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 91447
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73915
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92158
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 85099
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 50,
+        "added": 50,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 55652
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 66,
+        "added": 66,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 80428
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 82,
+        "added": 81,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 98859
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 93253
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90908
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 71,
+        "added": 61,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 101408
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 82,
+        "added": 76,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 111660
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 57,
+        "added": 51,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 77387
+      }
+    },
+    "gap16_bridge": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 251770
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 68823
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 88792
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 218,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 246884
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73181
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 5,
+        "added": 1,
+        "lost": 2,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 189071
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 57824
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 10,
+        "added": 1,
+        "lost": 1,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 265944
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 86412
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 9,
+        "added": 1,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 292158
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 84295
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90279
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 72699
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90878
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 83947
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 54852
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 79372
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 97547
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92069
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 89756
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 10,
+        "added": 1,
+        "lost": 1,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 100160
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 7,
+        "added": 1,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 110316
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 5,
+        "added": 1,
+        "lost": 2,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 76395
+      }
+    },
+    "gap16_reset": {
+      "coins": {
+        "sweeps": 225,
+        "alarms": 225,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 251770
+      },
+      "Coop/coins": {
+        "sweeps": 71,
+        "alarms": 71,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 68823
+      },
+      "10cm": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 88792
+      },
+      "other_metal": {
+        "sweeps": 218,
+        "alarms": 215,
+        "added": 0,
+        "lost": 3,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 246884
+      },
+      "Coop/other_metal": {
+        "sweeps": 74,
+        "alarms": 73,
+        "added": 0,
+        "lost": 1,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 73181
+      },
+      "empty": {
+        "sweeps": 174,
+        "alarms": 3,
+        "added": 0,
+        "lost": 3,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 189071
+      },
+      "Coop/empty": {
+        "sweeps": 62,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 57824
+      },
+      "rock": {
+        "sweeps": 224,
+        "alarms": 8,
+        "added": 0,
+        "lost": 2,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 265944
+      },
+      "Coop/rock": {
+        "sweeps": 80,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 86412
+      },
+      "wood": {
+        "sweeps": 248,
+        "alarms": 8,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 292158
+      },
+      "Coop/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 84295
+      },
+      "5cm": {
+        "sweeps": 73,
+        "alarms": 73,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90279
+      },
+      "Flush": {
+        "sweeps": 76,
+        "alarms": 76,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 72699
+      },
+      "Rocky/coins": {
+        "sweeps": 80,
+        "alarms": 80,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 90878
+      },
+      "Rocky/other_metal": {
+        "sweeps": 72,
+        "alarms": 72,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 83947
+      },
+      "Rocky/empty": {
+        "sweeps": 50,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 54852
+      },
+      "Rocky/rock": {
+        "sweeps": 66,
+        "alarms": 0,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 79372
+      },
+      "Rocky/wood": {
+        "sweeps": 82,
+        "alarms": 1,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 97547
+      },
+      "UnCoop/coins": {
+        "sweeps": 74,
+        "alarms": 74,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 92069
+      },
+      "UnCoop/other_metal": {
+        "sweeps": 72,
+        "alarms": 70,
+        "added": 0,
+        "lost": 2,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 89756
+      },
+      "UnCoop/rock": {
+        "sweeps": 78,
+        "alarms": 8,
+        "added": 0,
+        "lost": 2,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 100160
+      },
+      "UnCoop/wood": {
+        "sweeps": 84,
+        "alarms": 6,
+        "added": 0,
+        "lost": 0,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 110316
+      },
+      "UnCoop/empty": {
+        "sweeps": 62,
+        "alarms": 3,
+        "added": 0,
+        "lost": 3,
+        "clipped_sweeps": 0,
+        "clipped_rows": 0,
+        "rows": 76395
+      }
+    }
+  }
+}

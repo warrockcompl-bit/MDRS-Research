@@ -1,0 +1,152 @@
+{
+  "seed": 127,
+  "trials_per_rate": 40,
+  "target_observation_hz": 4,
+  "scope": "Synthetic rotation ramp and random walk; simultaneous ideal reference acquisitions at each refresh, no reference acquisition time cost; no device evidence.",
+  "results": {
+    "0.05": {
+      "static": {
+        "max_deg": 3.6778995385986772,
+        "p95_deg": 3.0204466731936472
+      },
+      "refresh": {
+        "1": {
+          "accepted": 2440,
+          "attempts": 2440,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 0.32688662046911643,
+            "p95_deg": 0.1821520783574795
+          }
+        },
+        "5": {
+          "accepted": 520,
+          "attempts": 520,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 0.5411720022671221,
+            "p95_deg": 0.3683152077529694
+          }
+        },
+        "10": {
+          "accepted": 280,
+          "attempts": 280,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 0.9113495754516123,
+            "p95_deg": 0.6163654628354741
+          }
+        },
+        "30": {
+          "accepted": 120,
+          "attempts": 120,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 2.021091177827054,
+            "p95_deg": 1.582844470253754
+          }
+        }
+      }
+    },
+    "0.5": {
+      "static": {
+        "max_deg": 30.464740931309162,
+        "p95_deg": 28.566283781565225
+      },
+      "refresh": {
+        "1": {
+          "accepted": 2440,
+          "attempts": 2440,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 0.6708593455563661,
+            "p95_deg": 0.4961489283649215
+          }
+        },
+        "5": {
+          "accepted": 520,
+          "attempts": 520,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 2.702116487780744,
+            "p95_deg": 2.3904918207823203
+          }
+        },
+        "10": {
+          "accepted": 280,
+          "attempts": 280,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 5.180482113133625,
+            "p95_deg": 4.761875556099889
+          }
+        },
+        "30": {
+          "accepted": 120,
+          "attempts": 120,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 15.256575908370369,
+            "p95_deg": 14.248321766150225
+          }
+        }
+      }
+    },
+    "2.0": {
+      "static": {
+        "max_deg": 120.53526605082281,
+        "p95_deg": 114.35008562514508
+      },
+      "refresh": {
+        "1": {
+          "accepted": 2440,
+          "attempts": 2440,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 1.7616399586053926,
+            "p95_deg": 1.6210703221826923
+          }
+        },
+        "5": {
+          "accepted": 520,
+          "attempts": 520,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 9.838989149104664,
+            "p95_deg": 9.319394499230347
+          }
+        },
+        "10": {
+          "accepted": 280,
+          "attempts": 280,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 19.913608671153035,
+            "p95_deg": 18.79408905697128
+          }
+        },
+        "30": {
+          "accepted": 120,
+          "attempts": 120,
+          "available": 9640,
+          "total": 9640,
+          "phase": {
+            "max_deg": 59.980172855506325,
+            "p95_deg": 56.81613395002503
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+> Historical MDRS research note. External inputs, unpublished captures and manufacturer materials are not bundled. Historical findings are not new hardware validation.
+
+# MDRS v0.10 — hardware evidence and pre-purchase decision
+Date: 2026-11-28. Read-only research. No hardware connected.
+
+## New public evidence
+1. Minelab compliance guide 4901-0298-10, page 1, tables 1 and 2 (visually inspected): https://www.minelab.com/static/version1781201822/frontend/Magento/base/default/GlobalWebsite_Compliance/assets/4901-0298-10%20Compliance%20Guide%20Minelab_WEB.pdf . PRO/ELITE share KC R-R-Tej-0054 and ISED 24927-0054 in this edition; EQUINOX 700/900 use suffix A. The combined row gives emission frequency ranges 2.5–20 / 2.5–50 kHz respectively. Regulatory emission ranges are not selectable search frequencies and are not proof of a common board or an unlock. This edition leaves the ELITE FCC ID blank. Do not equate radio compliance with the detection electronics.
+2. Geotech, September 2026, secondary analysis of Czech oscilloscope video: https://www.geotech1.com/forums/forum/technology/tech-forum/453141-minelab-multi-iq-vs-multi-iq-or-why-x-terra-elite-and-equinox-coils-don-t-work-on-the-manticore ; original video https://youtu.be/bJMA0DrmV04 . Reported TX flat levels: Elite approximately ±9 V, Equinox 700 12.2 V with the same Equinox coil; Manticore approximately ±22 V with its own coil. No PRO measurement. Secondary measurements not independently reproduced. Neither voltage differences nor coil compatibility distinguish hardware design from firmware configuration.
+3. Public service catalog https://parts.minelab.com/category-s/303.htm (PRO), https://parts.minelab.com/category-s/309.htm (ELITE) list the same eight visible part numbers: 4005-0006, 4001-0025, 0703-0348, 31-24010-987, 8005-0040, 31-24012-980, 8008-0089, 3011-0472. No main PCB listed. EQUINOX control box https://parts.minelab.com/category-s/296.htm shows three of those numbers. This is mechanical evidence only; no inference about board identity.
+4. Battery SKU 3011-0456: manufacturer lists EQUINOX 700/900 at https://usa.minelab.com/rechargeable-li-ion-battery-pack-equinox-700-900 ; Polish and German retailer listings also specify PRO/ELITE: https://grosiktv.pl/produkt/akumulator-minelab-5100mah-do-equinox-700-900-i-x-terra-pro-elite/ and https://www.minelab-metaldetectors.de/minelab-ersatz-akku-fuer-equinox-700-900-x-terra-pro-elite/SW10817 . Compatibility evidence is weaker than manufacturer confirmation for all models.
+5. Official PRO upgrade FAQ https://usa.minelab.com/x-terra-pro-software-upgrade explicitly excludes ELITE. No standalone ELITE package found. No PCB photo content recovered. Service battery guide links for PRO and ELITE return 404 via retrieval. Brazil certification mirrors list no downloadable documents: https://fccid.io/ANATEL/10544-24-11695 and https://fccid.io/ANATEL/21925-22-11695 .
+
+## Decision gate
+- Shared updater architecture and radio/mechanical similarities are supported; same MCU, same AFE, and software-only Multi-IQ restrictions are unresolved.
+- Next highest-value evidence: labelled PCB images for PRO and ELITE (both sides, revision, MCU, AFE, TX driver); or non-invasive same-coil TX waveform comparisons between PRO and ELITE using a suitable instrument and identical documented conditions. Neither test alone proves firmware compatibility.
+- If a detector becomes available, establish baseline USB enumeration and observe official utility in read-only identification mode first; preserve untouched factory state. No cross-model flash is a validated option.
+- Purchasing decision: judge factory performance; research potential is a secondary criterion. Do not assign a probability to unlocking Multi-IQ without evidence.
+
+## Validation scope
+Original input SHA-256 values rechecked against v0.9 results; see input_verification_v010.json. All executable Python source modules and historical reports retained unchanged. No new code tests or firmware decryption performed. No vendor binaries included.

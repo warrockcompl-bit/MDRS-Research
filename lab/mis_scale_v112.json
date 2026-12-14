@@ -1,0 +1,1111 @@
+{
+  "archive_sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "sweeps": 1089,
+  "folds": {
+    "Coop": {
+      "fit": 56,
+      "cal": 56,
+      "scale": [
+        0.0790320273279663,
+        0.07623377801963724,
+        0.06871346206100809
+      ],
+      "reference_limit": 0.11920624012497269,
+      "normalized_limit": 1.7348309421396053,
+      "counts": {
+        "frozen_x0.8": {
+          "coins": [
+            71,
+            71
+          ],
+          "coins/10cm": [
+            24,
+            24
+          ],
+          "other_metal": [
+            74,
+            74
+          ],
+          "empty": [
+            2,
+            62
+          ],
+          "rock": [
+            1,
+            80
+          ],
+          "wood": [
+            2,
+            82
+          ],
+          "coins/5cm": [
+            23,
+            23
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "frozen_x1": {
+          "coins": [
+            71,
+            71
+          ],
+          "coins/10cm": [
+            24,
+            24
+          ],
+          "other_metal": [
+            74,
+            74
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "rock": [
+            0,
+            80
+          ],
+          "wood": [
+            1,
+            82
+          ],
+          "coins/5cm": [
+            23,
+            23
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "frozen_x1.2": {
+          "coins": [
+            71,
+            71
+          ],
+          "coins/10cm": [
+            24,
+            24
+          ],
+          "other_metal": [
+            73,
+            74
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "rock": [
+            0,
+            80
+          ],
+          "wood": [
+            0,
+            82
+          ],
+          "coins/5cm": [
+            23,
+            23
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "frozen_x1.5": {
+          "coins": [
+            71,
+            71
+          ],
+          "coins/10cm": [
+            24,
+            24
+          ],
+          "other_metal": [
+            70,
+            74
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "rock": [
+            0,
+            80
+          ],
+          "wood": [
+            0,
+            82
+          ],
+          "coins/5cm": [
+            23,
+            23
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "normalized": {
+          "coins": [
+            71,
+            71
+          ],
+          "coins/10cm": [
+            24,
+            24
+          ],
+          "other_metal": [
+            74,
+            74
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "rock": [
+            0,
+            80
+          ],
+          "wood": [
+            0,
+            82
+          ],
+          "coins/5cm": [
+            23,
+            23
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        }
+      }
+    },
+    "Rocky": {
+      "fit": 62,
+      "cal": 62,
+      "scale": [
+        0.0708695312672317,
+        0.06721095025395647,
+        0.06503376296573476
+      ],
+      "reference_limit": 0.11910186635642085,
+      "normalized_limit": 1.831385128662687,
+      "counts": {
+        "frozen_x0.8": {
+          "coins": [
+            80,
+            80
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "empty": [
+            5,
+            50
+          ],
+          "rock": [
+            16,
+            66
+          ],
+          "wood": [
+            13,
+            82
+          ],
+          "coins/5cm": [
+            26,
+            26
+          ],
+          "coins/Flush": [
+            28,
+            28
+          ]
+        },
+        "frozen_x1": {
+          "coins": [
+            80,
+            80
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "empty": [
+            0,
+            50
+          ],
+          "rock": [
+            0,
+            66
+          ],
+          "wood": [
+            1,
+            82
+          ],
+          "coins/5cm": [
+            26,
+            26
+          ],
+          "coins/Flush": [
+            28,
+            28
+          ]
+        },
+        "frozen_x1.2": {
+          "coins": [
+            80,
+            80
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "empty": [
+            0,
+            50
+          ],
+          "rock": [
+            0,
+            66
+          ],
+          "wood": [
+            0,
+            82
+          ],
+          "coins/5cm": [
+            26,
+            26
+          ],
+          "coins/Flush": [
+            28,
+            28
+          ]
+        },
+        "frozen_x1.5": {
+          "coins": [
+            80,
+            80
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "empty": [
+            0,
+            50
+          ],
+          "rock": [
+            0,
+            66
+          ],
+          "wood": [
+            0,
+            82
+          ],
+          "coins/5cm": [
+            26,
+            26
+          ],
+          "coins/Flush": [
+            28,
+            28
+          ]
+        },
+        "normalized": {
+          "coins": [
+            80,
+            80
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "empty": [
+            0,
+            50
+          ],
+          "rock": [
+            0,
+            66
+          ],
+          "wood": [
+            0,
+            82
+          ],
+          "coins/5cm": [
+            26,
+            26
+          ],
+          "coins/Flush": [
+            28,
+            28
+          ]
+        }
+      }
+    },
+    "UnCoop": {
+      "fit": 56,
+      "cal": 56,
+      "scale": [
+        0.06980745943296168,
+        0.06540262927541217,
+        0.059472839661671544
+      ],
+      "reference_limit": 0.10911156508161253,
+      "normalized_limit": 1.718215768089944,
+      "counts": {
+        "frozen_x0.8": {
+          "coins": [
+            74,
+            74
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "rock": [
+            44,
+            78
+          ],
+          "wood": [
+            39,
+            84
+          ],
+          "coins/5cm": [
+            24,
+            24
+          ],
+          "empty": [
+            33,
+            62
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "frozen_x1": {
+          "coins": [
+            74,
+            74
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "rock": [
+            10,
+            78
+          ],
+          "wood": [
+            6,
+            84
+          ],
+          "coins/5cm": [
+            24,
+            24
+          ],
+          "empty": [
+            6,
+            62
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "frozen_x1.2": {
+          "coins": [
+            74,
+            74
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "rock": [
+            2,
+            78
+          ],
+          "wood": [
+            0,
+            84
+          ],
+          "coins/5cm": [
+            24,
+            24
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "frozen_x1.5": {
+          "coins": [
+            74,
+            74
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            68,
+            72
+          ],
+          "rock": [
+            0,
+            78
+          ],
+          "wood": [
+            0,
+            84
+          ],
+          "coins/5cm": [
+            24,
+            24
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "normalized": {
+          "coins": [
+            74,
+            74
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "rock": [
+            16,
+            78
+          ],
+          "wood": [
+            9,
+            84
+          ],
+          "coins/5cm": [
+            24,
+            24
+          ],
+          "empty": [
+            10,
+            62
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        }
+      }
+    }
+  },
+  "pooled": {
+    "frozen_x0.8": {
+      "coins": [
+        225,
+        225
+      ],
+      "coins/10cm": [
+        76,
+        76
+      ],
+      "other_metal": [
+        218,
+        218
+      ],
+      "empty": [
+        40,
+        174
+      ],
+      "rock": [
+        61,
+        224
+      ],
+      "wood": [
+        54,
+        248
+      ],
+      "coins/5cm": [
+        73,
+        73
+      ],
+      "coins/Flush": [
+        76,
+        76
+      ]
+    },
+    "frozen_x1": {
+      "coins": [
+        225,
+        225
+      ],
+      "coins/10cm": [
+        76,
+        76
+      ],
+      "other_metal": [
+        218,
+        218
+      ],
+      "empty": [
+        6,
+        174
+      ],
+      "rock": [
+        10,
+        224
+      ],
+      "wood": [
+        8,
+        248
+      ],
+      "coins/5cm": [
+        73,
+        73
+      ],
+      "coins/Flush": [
+        76,
+        76
+      ]
+    },
+    "frozen_x1.2": {
+      "coins": [
+        225,
+        225
+      ],
+      "coins/10cm": [
+        76,
+        76
+      ],
+      "other_metal": [
+        217,
+        218
+      ],
+      "empty": [
+        0,
+        174
+      ],
+      "rock": [
+        2,
+        224
+      ],
+      "wood": [
+        0,
+        248
+      ],
+      "coins/5cm": [
+        73,
+        73
+      ],
+      "coins/Flush": [
+        76,
+        76
+      ]
+    },
+    "frozen_x1.5": {
+      "coins": [
+        225,
+        225
+      ],
+      "coins/10cm": [
+        76,
+        76
+      ],
+      "other_metal": [
+        210,
+        218
+      ],
+      "empty": [
+        0,
+        174
+      ],
+      "rock": [
+        0,
+        224
+      ],
+      "wood": [
+        0,
+        248
+      ],
+      "coins/5cm": [
+        73,
+        73
+      ],
+      "coins/Flush": [
+        76,
+        76
+      ]
+    },
+    "normalized": {
+      "coins": [
+        225,
+        225
+      ],
+      "coins/10cm": [
+        76,
+        76
+      ],
+      "other_metal": [
+        218,
+        218
+      ],
+      "empty": [
+        10,
+        174
+      ],
+      "rock": [
+        16,
+        224
+      ],
+      "wood": [
+        9,
+        248
+      ],
+      "coins/5cm": [
+        73,
+        73
+      ],
+      "coins/Flush": [
+        76,
+        76
+      ]
+    }
+  },
+  "paired": {
+    "frozen_x0.8": {
+      "coins": {
+        "gained": 0,
+        "lost": 0,
+        "both": 225,
+        "neither": 0
+      },
+      "coins/10cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      },
+      "other_metal": {
+        "gained": 0,
+        "lost": 0,
+        "both": 218,
+        "neither": 0
+      },
+      "empty": {
+        "gained": 34,
+        "lost": 0,
+        "both": 6,
+        "neither": 134
+      },
+      "rock": {
+        "gained": 51,
+        "lost": 0,
+        "both": 10,
+        "neither": 163
+      },
+      "wood": {
+        "gained": 46,
+        "lost": 0,
+        "both": 8,
+        "neither": 194
+      },
+      "coins/5cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 73,
+        "neither": 0
+      },
+      "coins/Flush": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      }
+    },
+    "frozen_x1": {
+      "coins": {
+        "gained": 0,
+        "lost": 0,
+        "both": 225,
+        "neither": 0
+      },
+      "coins/10cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      },
+      "other_metal": {
+        "gained": 0,
+        "lost": 0,
+        "both": 218,
+        "neither": 0
+      },
+      "empty": {
+        "gained": 0,
+        "lost": 0,
+        "both": 6,
+        "neither": 168
+      },
+      "rock": {
+        "gained": 0,
+        "lost": 0,
+        "both": 10,
+        "neither": 214
+      },
+      "wood": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 240
+      },
+      "coins/5cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 73,
+        "neither": 0
+      },
+      "coins/Flush": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      }
+    },
+    "frozen_x1.2": {
+      "coins": {
+        "gained": 0,
+        "lost": 0,
+        "both": 225,
+        "neither": 0
+      },
+      "coins/10cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      },
+      "other_metal": {
+        "gained": 0,
+        "lost": 1,
+        "both": 217,
+        "neither": 0
+      },
+      "empty": {
+        "gained": 0,
+        "lost": 6,
+        "both": 0,
+        "neither": 168
+      },
+      "rock": {
+        "gained": 0,
+        "lost": 8,
+        "both": 2,
+        "neither": 214
+      },
+      "wood": {
+        "gained": 0,
+        "lost": 8,
+        "both": 0,
+        "neither": 240
+      },
+      "coins/5cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 73,
+        "neither": 0
+      },
+      "coins/Flush": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      }
+    },
+    "frozen_x1.5": {
+      "coins": {
+        "gained": 0,
+        "lost": 0,
+        "both": 225,
+        "neither": 0
+      },
+      "coins/10cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      },
+      "other_metal": {
+        "gained": 0,
+        "lost": 8,
+        "both": 210,
+        "neither": 0
+      },
+      "empty": {
+        "gained": 0,
+        "lost": 6,
+        "both": 0,
+        "neither": 168
+      },
+      "rock": {
+        "gained": 0,
+        "lost": 10,
+        "both": 0,
+        "neither": 214
+      },
+      "wood": {
+        "gained": 0,
+        "lost": 8,
+        "both": 0,
+        "neither": 240
+      },
+      "coins/5cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 73,
+        "neither": 0
+      },
+      "coins/Flush": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      }
+    },
+    "normalized": {
+      "coins": {
+        "gained": 0,
+        "lost": 0,
+        "both": 225,
+        "neither": 0
+      },
+      "coins/10cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      },
+      "other_metal": {
+        "gained": 0,
+        "lost": 0,
+        "both": 218,
+        "neither": 0
+      },
+      "empty": {
+        "gained": 6,
+        "lost": 2,
+        "both": 4,
+        "neither": 162
+      },
+      "rock": {
+        "gained": 7,
+        "lost": 1,
+        "both": 9,
+        "neither": 207
+      },
+      "wood": {
+        "gained": 3,
+        "lost": 2,
+        "both": 6,
+        "neither": 237
+      },
+      "coins/5cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 73,
+        "neither": 0
+      },
+      "coins/Flush": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      }
+    }
+  },
+  "paired_blank_p_nominal": {
+    "frozen_x0.8": 1.1641532182693481e-10,
+    "frozen_x1": 1.0,
+    "frozen_x1.2": 0.03125,
+    "frozen_x1.5": 0.03125,
+    "normalized": 0.2890625
+  },
+  "blank_bounds_nominal_iid": {
+    "frozen_x0.8": {
+      "Coop": {
+        "lower95_one_sided": 0.005761786415468855,
+        "upper95_one_sided": 0.09808368159210062
+      },
+      "Rocky": {
+        "lower95_one_sided": 0.040236590402114567,
+        "upper95_one_sided": 0.19883300251641847
+      },
+      "UnCoop": {
+        "lower95_one_sided": 0.4205838088263362,
+        "upper95_one_sided": 0.6415416654561176
+      },
+      "pooled": {
+        "lower95_one_sided": 0.17831450656346723,
+        "upper95_one_sided": 0.2884958560967309
+      }
+    },
+    "frozen_x1": {
+      "Coop": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.04716951137535681
+      },
+      "Rocky": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.05815507911697225
+      },
+      "UnCoop": {
+        "lower95_one_sided": 0.042989661674345515,
+        "upper95_one_sided": 0.1820918694643961
+      },
+      "pooled": {
+        "lower95_one_sided": 0.015121775265425647,
+        "upper95_one_sided": 0.0669211109375771
+      }
+    },
+    "frozen_x1.2": {
+      "Coop": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.04716951137535681
+      },
+      "Rocky": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.05815507911697225
+      },
+      "UnCoop": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.04716951137535681
+      },
+      "pooled": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.01706948906935419
+      }
+    },
+    "frozen_x1.5": {
+      "Coop": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.04716951137535681
+      },
+      "Rocky": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.05815507911697225
+      },
+      "UnCoop": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.04716951137535681
+      },
+      "pooled": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.01706948906935419
+      }
+    },
+    "normalized": {
+      "Coop": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.04716951137535681
+      },
+      "Rocky": {
+        "lower95_one_sided": 0.0,
+        "upper95_one_sided": 0.05815507911697225
+      },
+      "UnCoop": {
+        "lower95_one_sided": 0.09020073844101399,
+        "upper95_one_sided": 0.2582143484505436
+      },
+      "pooled": {
+        "lower95_one_sided": 0.03150809875672714,
+        "upper95_one_sided": 0.09553403057818732
+      }
+    }
+  },
+  "coin_delay_samples": {
+    "frozen_x0.8": {
+      "n": 225,
+      "median": -5.0,
+      "max": 0,
+      "later": 0
+    },
+    "frozen_x1": {
+      "n": 225,
+      "median": 0.0,
+      "max": 0,
+      "later": 0
+    },
+    "frozen_x1.2": {
+      "n": 225,
+      "median": 4.0,
+      "max": 516,
+      "later": 223
+    },
+    "frozen_x1.5": {
+      "n": 225,
+      "median": 10.0,
+      "max": 530,
+      "later": 225
+    },
+    "normalized": {
+      "n": 225,
+      "median": 0.0,
+      "max": 504,
+      "later": 72
+    }
+  },
+  "scope": "Reused MIS2019. Fit source-only scales, source-only joint calibration, held-soil evaluation. Fixed factors are sensitivity diagnostics, not a tuning rule. Binomial bounds and paired p-values descriptive under iid assumption only; repeated physical objects and shared folds preclude independent confirmation. No promotion."
+}

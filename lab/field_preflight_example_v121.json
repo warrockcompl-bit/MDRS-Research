@@ -1,0 +1,100 @@
+{
+  "plan_sha256": "090dcf89fed64a32dc5d56cc35932c361ac57fc7b51cf2f618b0b418626c63da",
+  "confidence_bound_count": 20,
+  "one_sided_alpha": 0.0025,
+  "status": "IMPOSSIBLE_AT_PLANNED_N",
+  "planned_pairs": 60,
+  "minimum_total_pairs_ideal": 291,
+  "strata": [
+    {
+      "scenario": "blank_control",
+      "truth": "blank",
+      "planned_pairs": 20,
+      "minimum_pairs_ideal": 117,
+      "possible_at_planned_n": false,
+      "endpoints": [
+        {
+          "metric": "signal",
+          "direction": "max",
+          "boundary": 0.05,
+          "optimistic_bound": 0.25886555089305235,
+          "minimum_pairs_ideal": 117,
+          "possible_at_planned_n": false
+        }
+      ]
+    },
+    {
+      "scenario": "iron_only",
+      "truth": "ferrous",
+      "planned_pairs": 20,
+      "minimum_pairs_ideal": 117,
+      "possible_at_planned_n": false,
+      "endpoints": [
+        {
+          "metric": "dig_candidate",
+          "direction": "max",
+          "boundary": 0.05,
+          "optimistic_bound": 0.25886555089305235,
+          "minimum_pairs_ideal": 117,
+          "possible_at_planned_n": false
+        }
+      ]
+    },
+    {
+      "scenario": "coin_near_iron",
+      "truth": "nonferrous",
+      "planned_pairs": 20,
+      "minimum_pairs_ideal": 57,
+      "possible_at_planned_n": false,
+      "endpoints": [
+        {
+          "metric": "signal",
+          "direction": "min",
+          "boundary": -0.05,
+          "optimistic_bound": 0.48226889821389524,
+          "minimum_pairs_ideal": 9,
+          "possible_at_planned_n": true,
+          "bound_if_no_discordance": -0.25886555089305235,
+          "minimum_pairs_if_no_discordance": 117
+        },
+        {
+          "metric": "signal_absolute",
+          "direction": "min",
+          "boundary": 0.9,
+          "optimistic_bound": 0.7411344491069476,
+          "minimum_pairs_ideal": 57,
+          "possible_at_planned_n": false
+        },
+        {
+          "metric": "dig_candidate",
+          "direction": "min",
+          "boundary": -0.05,
+          "optimistic_bound": 0.48226889821389524,
+          "minimum_pairs_ideal": 9,
+          "possible_at_planned_n": true,
+          "bound_if_no_discordance": -0.25886555089305235,
+          "minimum_pairs_if_no_discordance": 117
+        },
+        {
+          "metric": "dig_candidate_absolute",
+          "direction": "min",
+          "boundary": 0.8,
+          "optimistic_bound": 0.7411344491069476,
+          "minimum_pairs_ideal": 27,
+          "possible_at_planned_n": false
+        },
+        {
+          "metric": "dig_candidate_improvement",
+          "direction": "min",
+          "boundary": 0.05,
+          "optimistic_bound": 0.48226889821389524,
+          "minimum_pairs_ideal": 10,
+          "possible_at_planned_n": true,
+          "bound_if_no_discordance": -0.25886555089305235,
+          "minimum_pairs_if_no_discordance": null
+        }
+      ]
+    }
+  ],
+  "limitations": "Optimistic lower limit only, not a power or sample-size recommendation. Null means unattainable within the permitted 10000 pairs per stratum. Assumes same endpoints and confidence allocation, independent paired placements; no physical observations, no evidence of improvement."
+}

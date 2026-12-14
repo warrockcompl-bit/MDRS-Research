@@ -1,0 +1,267 @@
+{
+  "archive_sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "sweeps": 1669,
+  "samples": 1980347,
+  "host_state_bytes": 792,
+  "coefficients": 171,
+  "coefficient_bytes": 684,
+  "fir_mac_per_full_sample": 171,
+  "projection_multiplications": 2,
+  "peak_decision_mismatches": 0,
+  "sample_decision_mismatches": 0,
+  "max_absolute_sample_error": 5.705498898800343e-05,
+  "max_absolute_peak_error": 2.4433302797888246e-05,
+  "min_peak_threshold_margin": 0.00015338456620773988,
+  "old_groups": {
+    "coins": [
+      225,
+      225
+    ],
+    "other_metal": [
+      218,
+      218
+    ],
+    "empty": [
+      6,
+      174
+    ],
+    "rock": [
+      10,
+      224
+    ],
+    "wood": [
+      8,
+      248
+    ]
+  },
+  "v092_group_counts_match": true,
+  "by_label": {
+    "10Cent": [
+      111,
+      111
+    ],
+    "1Euro": [
+      114,
+      114
+    ],
+    "BallBearing": [
+      108,
+      108
+    ],
+    "BulletL": [
+      110,
+      110
+    ],
+    "BulletM": [
+      105,
+      105
+    ],
+    "Empty": [
+      6,
+      174
+    ],
+    "Mortar": [
+      110,
+      110
+    ],
+    "PMA2": [
+      63,
+      122
+    ],
+    "PMA3": [
+      72,
+      133
+    ],
+    "RingPull": [
+      110,
+      110
+    ],
+    "Rock1": [
+      6,
+      106
+    ],
+    "Rock2": [
+      4,
+      118
+    ],
+    "WoodM": [
+      1,
+      126
+    ],
+    "WoodS": [
+      7,
+      122
+    ]
+  },
+  "by_soil_label": {
+    "Coop/10Cent": [
+      35,
+      35
+    ],
+    "Coop/1Euro": [
+      36,
+      36
+    ],
+    "Coop/BallBearing": [
+      36,
+      36
+    ],
+    "Coop/BulletL": [
+      36,
+      36
+    ],
+    "Coop/BulletM": [
+      40,
+      40
+    ],
+    "Coop/Empty": [
+      0,
+      62
+    ],
+    "Coop/Mortar": [
+      38,
+      38
+    ],
+    "Coop/PMA2": [
+      12,
+      40
+    ],
+    "Coop/PMA3": [
+      15,
+      45
+    ],
+    "Coop/RingPull": [
+      38,
+      38
+    ],
+    "Coop/Rock1": [
+      0,
+      40
+    ],
+    "Coop/Rock2": [
+      0,
+      40
+    ],
+    "Coop/WoodM": [
+      0,
+      42
+    ],
+    "Coop/WoodS": [
+      1,
+      40
+    ],
+    "Rocky/10Cent": [
+      40,
+      40
+    ],
+    "Rocky/1Euro": [
+      40,
+      40
+    ],
+    "Rocky/BallBearing": [
+      36,
+      36
+    ],
+    "Rocky/BulletL": [
+      38,
+      38
+    ],
+    "Rocky/BulletM": [
+      31,
+      31
+    ],
+    "Rocky/Empty": [
+      0,
+      50
+    ],
+    "Rocky/Mortar": [
+      36,
+      36
+    ],
+    "Rocky/PMA2": [
+      22,
+      42
+    ],
+    "Rocky/PMA3": [
+      24,
+      46
+    ],
+    "Rocky/RingPull": [
+      36,
+      36
+    ],
+    "Rocky/Rock2": [
+      0,
+      40
+    ],
+    "Rocky/WoodM": [
+      0,
+      40
+    ],
+    "Rocky/WoodS": [
+      1,
+      42
+    ],
+    "Rocky/Rock1": [
+      0,
+      26
+    ],
+    "UnCoop/10Cent": [
+      36,
+      36
+    ],
+    "UnCoop/1Euro": [
+      38,
+      38
+    ],
+    "UnCoop/BallBearing": [
+      36,
+      36
+    ],
+    "UnCoop/BulletL": [
+      36,
+      36
+    ],
+    "UnCoop/BulletM": [
+      34,
+      34
+    ],
+    "UnCoop/Mortar": [
+      36,
+      36
+    ],
+    "UnCoop/PMA2": [
+      29,
+      40
+    ],
+    "UnCoop/PMA3": [
+      33,
+      42
+    ],
+    "UnCoop/RingPull": [
+      36,
+      36
+    ],
+    "UnCoop/Rock1": [
+      6,
+      40
+    ],
+    "UnCoop/Rock2": [
+      4,
+      38
+    ],
+    "UnCoop/WoodM": [
+      1,
+      44
+    ],
+    "UnCoop/WoodS": [
+      5,
+      40
+    ],
+    "UnCoop/Empty": [
+      6,
+      62
+    ]
+  },
+  "compiler": "cc"
+}

@@ -1,0 +1,11 @@
+> Historical MDRS research note. This is not a new hardware validation. External datasets and private inputs are not bundled.
+
+# MDRS v0.225 — quality of repeated pilot evidence
+
+The v224 comparison only flagged identical `(schedule SHA, observation CSV SHA)` pairs. It could not identify reused schedules with different results or identical keyed observations in different randomized orders. The v225 comparison fingerprints recorded `(scenario, trial ID, configuration, response)` tuples in a canonical sorted order, retains the separate schedule fingerprint, and reports matching records independently. No fingerprint for a session with no observations. Incomplete sessions are explicitly identified; no pooling or inference of improvement. Exact identical setup metadata (baseline, candidate and common conditions) is grouped; different recorded settings get a comparison warning. Equal metadata or equal observation fingerprints do not establish equal physical conditions, independence, copying, or authenticity. No change to plan, schedule, export format, recorder, or physical detector. The `--compare` interface remains unchanged.
+
+## Evidence acquisition
+A bounded check for newly published exact-model update material on 2026-12-04 surfaced the known official upgrade page and version register (https://usa.minelab.com/x-terra-pro-software-upgrade and https://www.minelab.com/security-vulnerability, indexed version 1.79.0–3.3.4). A newer retailer article dated 2026-09-30 (https://seriousdetecting.com/blogs/detecting-prospecting/minelab-x-terra-pro-software-update) was indexed, but full access failed. No new executable, inner-format documentation, or verified native diagnostic interface was obtained. No re-download or repeat static scan of known bodies; no new support requests. Firmware recovery remains BLOCKED.
+
+## Verification
+185 tests plus 17 subtests passed across two completed focused groups. Seven new tests cover cross-order equality, schedule-only equality, empty and partial sessions, differing settings, read-only comparison and exact duplicates when first individual matches differ. Synthetic observations only. Full regression, Windows, physical detector, Flash NOT_RUN. The project-specific rules and range plan are byte-identical to the parent. Pinned upstream standard version 1.11.9 retained, not independently reverified.

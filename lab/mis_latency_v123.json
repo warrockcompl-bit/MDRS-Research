@@ -1,0 +1,984 @@
+{
+  "archive_sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "sweeps": 1089,
+  "filter_design": [
+    {
+      "width": 49,
+      "original_energy_centroid": 24.0,
+      "asymmetric_energy_centroid": 23.991046987919425,
+      "relative_max_magnitude_error": 0.00015913464531092979,
+      "dc_residual": 1.6653345369377348e-16,
+      "ramp_residual": 6.661338147750939e-15,
+      "iir_pole": 0.8603181909036554
+    },
+    {
+      "width": 97,
+      "original_energy_centroid": 47.99999999999999,
+      "asymmetric_energy_centroid": 47.969870863501015,
+      "relative_max_magnitude_error": 0.0002820974549639701,
+      "dc_residual": 5.551115123125783e-17,
+      "ramp_residual": 1.509903313490213e-14,
+      "iir_pole": 0.9268464271030666
+    },
+    {
+      "width": 193,
+      "original_energy_centroid": 95.99999999999997,
+      "asymmetric_energy_centroid": 95.85472317433165,
+      "relative_max_magnitude_error": 0.0007626953367609232,
+      "dc_residual": 5.551115123125783e-17,
+      "ramp_residual": -4.973799150320701e-14,
+      "iir_pole": 0.9625655193530556
+    }
+  ],
+  "folds": {
+    "Coop": {
+      "thresholds": {
+        "full": 0.11920624012497269,
+        "asymmetric": 0.11930228441489917,
+        "iir_full_warmup": 0.000503035044200218,
+        "iir_half_warmup": 0.002421988895612499
+      },
+      "calibration": 56,
+      "counts": {
+        "full": {
+          "coins": [
+            71,
+            71
+          ],
+          "coins/10cm": [
+            24,
+            24
+          ],
+          "other_metal": [
+            74,
+            74
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "rock": [
+            0,
+            80
+          ],
+          "wood": [
+            1,
+            82
+          ],
+          "coins/5cm": [
+            23,
+            23
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "asymmetric": {
+          "coins": [
+            71,
+            71
+          ],
+          "coins/10cm": [
+            24,
+            24
+          ],
+          "other_metal": [
+            74,
+            74
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "rock": [
+            0,
+            80
+          ],
+          "wood": [
+            1,
+            82
+          ],
+          "coins/5cm": [
+            23,
+            23
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "iir_full_warmup": {
+          "coins": [
+            24,
+            71
+          ],
+          "coins/10cm": [
+            0,
+            24
+          ],
+          "other_metal": [
+            25,
+            74
+          ],
+          "empty": [
+            3,
+            62
+          ],
+          "rock": [
+            1,
+            80
+          ],
+          "wood": [
+            1,
+            82
+          ],
+          "coins/5cm": [
+            0,
+            23
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "iir_half_warmup": {
+          "coins": [
+            9,
+            71
+          ],
+          "coins/10cm": [
+            0,
+            24
+          ],
+          "other_metal": [
+            0,
+            74
+          ],
+          "empty": [
+            2,
+            62
+          ],
+          "rock": [
+            0,
+            80
+          ],
+          "wood": [
+            0,
+            82
+          ],
+          "coins/5cm": [
+            0,
+            23
+          ],
+          "coins/Flush": [
+            9,
+            24
+          ]
+        }
+      }
+    },
+    "Rocky": {
+      "thresholds": {
+        "full": 0.11910186635642085,
+        "asymmetric": 0.11919338173176074,
+        "iir_full_warmup": 0.00040262446096884467,
+        "iir_half_warmup": 0.0018381740225471182
+      },
+      "calibration": 62,
+      "counts": {
+        "full": {
+          "coins": [
+            80,
+            80
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "empty": [
+            0,
+            50
+          ],
+          "rock": [
+            0,
+            66
+          ],
+          "wood": [
+            1,
+            82
+          ],
+          "coins/5cm": [
+            26,
+            26
+          ],
+          "coins/Flush": [
+            28,
+            28
+          ]
+        },
+        "asymmetric": {
+          "coins": [
+            80,
+            80
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "empty": [
+            0,
+            50
+          ],
+          "rock": [
+            0,
+            66
+          ],
+          "wood": [
+            1,
+            82
+          ],
+          "coins/5cm": [
+            26,
+            26
+          ],
+          "coins/Flush": [
+            28,
+            28
+          ]
+        },
+        "iir_full_warmup": {
+          "coins": [
+            36,
+            80
+          ],
+          "coins/10cm": [
+            3,
+            26
+          ],
+          "other_metal": [
+            26,
+            72
+          ],
+          "empty": [
+            1,
+            50
+          ],
+          "rock": [
+            11,
+            66
+          ],
+          "wood": [
+            6,
+            82
+          ],
+          "coins/5cm": [
+            5,
+            26
+          ],
+          "coins/Flush": [
+            28,
+            28
+          ]
+        },
+        "iir_half_warmup": {
+          "coins": [
+            22,
+            80
+          ],
+          "coins/10cm": [
+            2,
+            26
+          ],
+          "other_metal": [
+            4,
+            72
+          ],
+          "empty": [
+            1,
+            50
+          ],
+          "rock": [
+            10,
+            66
+          ],
+          "wood": [
+            5,
+            82
+          ],
+          "coins/5cm": [
+            3,
+            26
+          ],
+          "coins/Flush": [
+            17,
+            28
+          ]
+        }
+      }
+    },
+    "UnCoop": {
+      "thresholds": {
+        "full": 0.10911156508161253,
+        "asymmetric": 0.10910493660200135,
+        "iir_full_warmup": 0.0005029732101482024,
+        "iir_half_warmup": 0.002421456452744073
+      },
+      "calibration": 56,
+      "counts": {
+        "full": {
+          "coins": [
+            74,
+            74
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "rock": [
+            10,
+            78
+          ],
+          "wood": [
+            6,
+            84
+          ],
+          "coins/5cm": [
+            24,
+            24
+          ],
+          "empty": [
+            6,
+            62
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "asymmetric": {
+          "coins": [
+            74,
+            74
+          ],
+          "coins/10cm": [
+            26,
+            26
+          ],
+          "other_metal": [
+            72,
+            72
+          ],
+          "rock": [
+            10,
+            78
+          ],
+          "wood": [
+            6,
+            84
+          ],
+          "coins/5cm": [
+            24,
+            24
+          ],
+          "empty": [
+            6,
+            62
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "iir_full_warmup": {
+          "coins": [
+            31,
+            74
+          ],
+          "coins/10cm": [
+            0,
+            26
+          ],
+          "other_metal": [
+            24,
+            72
+          ],
+          "rock": [
+            3,
+            78
+          ],
+          "wood": [
+            1,
+            84
+          ],
+          "coins/5cm": [
+            7,
+            24
+          ],
+          "empty": [
+            1,
+            62
+          ],
+          "coins/Flush": [
+            24,
+            24
+          ]
+        },
+        "iir_half_warmup": {
+          "coins": [
+            15,
+            74
+          ],
+          "coins/10cm": [
+            0,
+            26
+          ],
+          "other_metal": [
+            0,
+            72
+          ],
+          "rock": [
+            3,
+            78
+          ],
+          "wood": [
+            2,
+            84
+          ],
+          "coins/5cm": [
+            1,
+            24
+          ],
+          "empty": [
+            0,
+            62
+          ],
+          "coins/Flush": [
+            14,
+            24
+          ]
+        }
+      }
+    }
+  },
+  "pooled": {
+    "full": {
+      "coins": [
+        225,
+        225
+      ],
+      "coins/10cm": [
+        76,
+        76
+      ],
+      "other_metal": [
+        218,
+        218
+      ],
+      "empty": [
+        6,
+        174
+      ],
+      "rock": [
+        10,
+        224
+      ],
+      "wood": [
+        8,
+        248
+      ],
+      "coins/5cm": [
+        73,
+        73
+      ],
+      "coins/Flush": [
+        76,
+        76
+      ]
+    },
+    "asymmetric": {
+      "coins": [
+        225,
+        225
+      ],
+      "coins/10cm": [
+        76,
+        76
+      ],
+      "other_metal": [
+        218,
+        218
+      ],
+      "empty": [
+        6,
+        174
+      ],
+      "rock": [
+        10,
+        224
+      ],
+      "wood": [
+        8,
+        248
+      ],
+      "coins/5cm": [
+        73,
+        73
+      ],
+      "coins/Flush": [
+        76,
+        76
+      ]
+    },
+    "iir_full_warmup": {
+      "coins": [
+        91,
+        225
+      ],
+      "coins/10cm": [
+        3,
+        76
+      ],
+      "other_metal": [
+        75,
+        218
+      ],
+      "empty": [
+        5,
+        174
+      ],
+      "rock": [
+        15,
+        224
+      ],
+      "wood": [
+        8,
+        248
+      ],
+      "coins/5cm": [
+        12,
+        73
+      ],
+      "coins/Flush": [
+        76,
+        76
+      ]
+    },
+    "iir_half_warmup": {
+      "coins": [
+        46,
+        225
+      ],
+      "coins/10cm": [
+        2,
+        76
+      ],
+      "other_metal": [
+        4,
+        218
+      ],
+      "empty": [
+        3,
+        174
+      ],
+      "rock": [
+        13,
+        224
+      ],
+      "wood": [
+        7,
+        248
+      ],
+      "coins/5cm": [
+        4,
+        73
+      ],
+      "coins/Flush": [
+        40,
+        76
+      ]
+    }
+  },
+  "paired": {
+    "asymmetric": {
+      "coins": {
+        "gained": 0,
+        "lost": 0,
+        "both": 225,
+        "neither": 0
+      },
+      "coins/10cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      },
+      "other_metal": {
+        "gained": 0,
+        "lost": 0,
+        "both": 218,
+        "neither": 0
+      },
+      "empty": {
+        "gained": 0,
+        "lost": 0,
+        "both": 6,
+        "neither": 168
+      },
+      "rock": {
+        "gained": 0,
+        "lost": 0,
+        "both": 10,
+        "neither": 214
+      },
+      "wood": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 240
+      },
+      "coins/5cm": {
+        "gained": 0,
+        "lost": 0,
+        "both": 73,
+        "neither": 0
+      },
+      "coins/Flush": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      }
+    },
+    "iir_full_warmup": {
+      "coins": {
+        "gained": 0,
+        "lost": 134,
+        "both": 91,
+        "neither": 0
+      },
+      "coins/10cm": {
+        "gained": 0,
+        "lost": 73,
+        "both": 3,
+        "neither": 0
+      },
+      "other_metal": {
+        "gained": 0,
+        "lost": 143,
+        "both": 75,
+        "neither": 0
+      },
+      "empty": {
+        "gained": 4,
+        "lost": 5,
+        "both": 1,
+        "neither": 164
+      },
+      "rock": {
+        "gained": 15,
+        "lost": 10,
+        "both": 0,
+        "neither": 199
+      },
+      "wood": {
+        "gained": 8,
+        "lost": 8,
+        "both": 0,
+        "neither": 232
+      },
+      "coins/5cm": {
+        "gained": 0,
+        "lost": 61,
+        "both": 12,
+        "neither": 0
+      },
+      "coins/Flush": {
+        "gained": 0,
+        "lost": 0,
+        "both": 76,
+        "neither": 0
+      }
+    },
+    "iir_half_warmup": {
+      "coins": {
+        "gained": 0,
+        "lost": 179,
+        "both": 46,
+        "neither": 0
+      },
+      "coins/10cm": {
+        "gained": 0,
+        "lost": 74,
+        "both": 2,
+        "neither": 0
+      },
+      "other_metal": {
+        "gained": 0,
+        "lost": 214,
+        "both": 4,
+        "neither": 0
+      },
+      "empty": {
+        "gained": 3,
+        "lost": 6,
+        "both": 0,
+        "neither": 165
+      },
+      "rock": {
+        "gained": 13,
+        "lost": 10,
+        "both": 0,
+        "neither": 201
+      },
+      "wood": {
+        "gained": 7,
+        "lost": 8,
+        "both": 0,
+        "neither": 233
+      },
+      "coins/5cm": {
+        "gained": 0,
+        "lost": 69,
+        "both": 4,
+        "neither": 0
+      },
+      "coins/Flush": {
+        "gained": 0,
+        "lost": 36,
+        "both": 40,
+        "neither": 0
+      }
+    }
+  },
+  "first_alarm_delta_samples": {
+    "asymmetric": {
+      "coins": {
+        "n": 225,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": -2,
+        "max": 0,
+        "earlier": 5,
+        "later": 0,
+        "equal": 220
+      },
+      "coins/10cm": {
+        "n": 76,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": -1,
+        "max": 0,
+        "earlier": 3,
+        "later": 0,
+        "equal": 73
+      },
+      "other_metal": {
+        "n": 218,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 2,
+        "earlier": 0,
+        "later": 1,
+        "equal": 217
+      },
+      "coins/5cm": {
+        "n": 73,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": -2,
+        "max": 0,
+        "earlier": 2,
+        "later": 0,
+        "equal": 71
+      },
+      "coins/Flush": {
+        "n": 76,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "earlier": 0,
+        "later": 0,
+        "equal": 76
+      },
+      "wood": {
+        "n": 8,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "earlier": 0,
+        "later": 0,
+        "equal": 8
+      },
+      "rock": {
+        "n": 10,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "earlier": 0,
+        "later": 0,
+        "equal": 10
+      },
+      "empty": {
+        "n": 6,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "min": 0,
+        "max": 0,
+        "earlier": 0,
+        "later": 0,
+        "equal": 6
+      }
+    },
+    "iir_full_warmup": {
+      "other_metal": {
+        "n": 75,
+        "median": 48.0,
+        "p05": -252.5,
+        "p95": 193.89999999999998,
+        "min": -447,
+        "max": 368,
+        "earlier": 5,
+        "later": 70,
+        "equal": 0
+      },
+      "coins": {
+        "n": 91,
+        "median": 10.0,
+        "p05": -324.0,
+        "p95": 155.5,
+        "min": -602,
+        "max": 423,
+        "earlier": 8,
+        "later": 83,
+        "equal": 0
+      },
+      "coins/Flush": {
+        "n": 76,
+        "median": 10.0,
+        "p05": 3.0,
+        "p95": 60.0,
+        "min": -267,
+        "max": 77,
+        "earlier": 2,
+        "later": 74,
+        "equal": 0
+      },
+      "coins/10cm": {
+        "n": 3,
+        "median": -470.0,
+        "p05": -588.8,
+        "p95": -460.1,
+        "min": -602,
+        "max": -459,
+        "earlier": 3,
+        "later": 0,
+        "equal": 0
+      },
+      "coins/5cm": {
+        "n": 12,
+        "median": 100.5,
+        "p05": -413.15,
+        "p95": 411.45,
+        "min": -472,
+        "max": 423,
+        "earlier": 3,
+        "later": 9,
+        "equal": 0
+      },
+      "empty": {
+        "n": 1,
+        "median": -806.0,
+        "p05": -806.0,
+        "p95": -806.0,
+        "min": -806,
+        "max": -806,
+        "earlier": 1,
+        "later": 0,
+        "equal": 0
+      }
+    },
+    "iir_half_warmup": {
+      "coins": {
+        "n": 46,
+        "median": 55.0,
+        "p05": -492.75,
+        "p95": 251.0,
+        "min": -626,
+        "max": 333,
+        "earlier": 9,
+        "later": 37,
+        "equal": 0
+      },
+      "coins/Flush": {
+        "n": 40,
+        "median": 58.5,
+        "p05": -245.39999999999998,
+        "p95": 259.9999999999999,
+        "min": -331,
+        "max": 333,
+        "earlier": 3,
+        "later": 37,
+        "equal": 0
+      },
+      "coins/10cm": {
+        "n": 2,
+        "median": -554.5,
+        "p05": -618.85,
+        "p95": -490.15000000000003,
+        "min": -626,
+        "max": -483,
+        "earlier": 2,
+        "later": 0,
+        "equal": 0
+      },
+      "other_metal": {
+        "n": 4,
+        "median": -335.0,
+        "p05": -452.55,
+        "p95": -266.75,
+        "min": -471,
+        "max": -257,
+        "earlier": 4,
+        "later": 0,
+        "equal": 0
+      },
+      "coins/5cm": {
+        "n": 4,
+        "median": -442.5,
+        "p05": -571.65,
+        "p95": -319.3,
+        "min": -585,
+        "max": -307,
+        "earlier": 4,
+        "later": 0,
+        "equal": 0
+      }
+    }
+  },
+  "scope": "Reused data, source-only calibration, first threshold crossing anywhere, no localization or native hardware; no production changes."
+}

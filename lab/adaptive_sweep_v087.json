@@ -1,0 +1,332 @@
+{
+  "synthetic": true,
+  "rate_hz": 200,
+  "cal_seed": 87001,
+  "test_seed": 87002,
+  "cal_per_regime": 300,
+  "test_per_regime": 400,
+  "amplitudes": [
+    0.06,
+    0.12,
+    0.24
+  ],
+  "thresholds": {
+    "long_fixed": 8.353171000920677,
+    "short_fixed": 3.335730569382562,
+    "short_adaptive": 6.448930936002078
+  },
+  "short_delay_samples": 45,
+  "long_delay_samples": 108,
+  "reference_offsets": [
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110
+  ],
+  "regimes": {
+    "white": {
+      "long_fixed": {
+        "false": 0,
+        "near_blank": 0,
+        "hits": [
+          0,
+          0,
+          0
+        ],
+        "paired_gain": [
+          0,
+          0,
+          0
+        ],
+        "paired_loss": [
+          0,
+          0,
+          0
+        ]
+      },
+      "short_fixed": {
+        "false": 0,
+        "near_blank": 0,
+        "hits": [
+          0,
+          0,
+          0
+        ],
+        "paired_gain": [
+          0,
+          0,
+          0
+        ],
+        "paired_loss": [
+          0,
+          0,
+          0
+        ]
+      },
+      "short_adaptive": {
+        "false": 0,
+        "near_blank": 0,
+        "hits": [
+          2,
+          24,
+          115
+        ],
+        "paired_gain": [
+          2,
+          24,
+          115
+        ],
+        "paired_loss": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "colored": {
+      "long_fixed": {
+        "false": 0,
+        "near_blank": 0,
+        "hits": [
+          0,
+          0,
+          0
+        ],
+        "paired_gain": [
+          0,
+          0,
+          0
+        ],
+        "paired_loss": [
+          0,
+          0,
+          0
+        ]
+      },
+      "short_fixed": {
+        "false": 0,
+        "near_blank": 0,
+        "hits": [
+          0,
+          0,
+          0
+        ],
+        "paired_gain": [
+          0,
+          0,
+          0
+        ],
+        "paired_loss": [
+          0,
+          0,
+          0
+        ]
+      },
+      "short_adaptive": {
+        "false": 0,
+        "near_blank": 0,
+        "hits": [
+          0,
+          0,
+          8
+        ],
+        "paired_gain": [
+          0,
+          0,
+          8
+        ],
+        "paired_loss": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "ground_wave": {
+      "long_fixed": {
+        "false": 20,
+        "near_blank": 10,
+        "hits": [
+          10,
+          10,
+          9
+        ],
+        "paired_gain": [
+          0,
+          0,
+          0
+        ],
+        "paired_loss": [
+          0,
+          0,
+          1
+        ]
+      },
+      "short_fixed": {
+        "false": 10,
+        "near_blank": 4,
+        "hits": [
+          4,
+          5,
+          5
+        ],
+        "paired_gain": [
+          0,
+          1,
+          1
+        ],
+        "paired_loss": [
+          0,
+          0,
+          0
+        ]
+      },
+      "short_adaptive": {
+        "false": 16,
+        "near_blank": 9,
+        "hits": [
+          8,
+          9,
+          19
+        ],
+        "paired_gain": [
+          0,
+          1,
+          12
+        ],
+        "paired_loss": [
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    "ground_step": {
+      "long_fixed": {
+        "false": 59,
+        "near_blank": 33,
+        "hits": [
+          32,
+          32,
+          35
+        ],
+        "paired_gain": [
+          0,
+          1,
+          6
+        ],
+        "paired_loss": [
+          1,
+          2,
+          4
+        ]
+      },
+      "short_fixed": {
+        "false": 60,
+        "near_blank": 29,
+        "hits": [
+          31,
+          31,
+          32
+        ],
+        "paired_gain": [
+          2,
+          3,
+          4
+        ],
+        "paired_loss": [
+          0,
+          1,
+          1
+        ]
+      },
+      "short_adaptive": {
+        "false": 67,
+        "near_blank": 32,
+        "hits": [
+          29,
+          28,
+          31
+        ],
+        "paired_gain": [
+          0,
+          2,
+          6
+        ],
+        "paired_loss": [
+          3,
+          6,
+          7
+        ]
+      }
+    }
+  },
+  "pooled": {
+    "long_fixed": {
+      "false": 79,
+      "near_blank": 43,
+      "hits": [
+        42,
+        42,
+        44
+      ],
+      "paired_gain": [
+        0,
+        1,
+        6
+      ],
+      "paired_loss": [
+        1,
+        2,
+        5
+      ]
+    },
+    "short_fixed": {
+      "false": 70,
+      "near_blank": 33,
+      "hits": [
+        35,
+        36,
+        37
+      ],
+      "paired_gain": [
+        2,
+        4,
+        5
+      ],
+      "paired_loss": [
+        0,
+        1,
+        1
+      ]
+    },
+    "short_adaptive": {
+      "false": 83,
+      "near_blank": 41,
+      "hits": [
+        39,
+        61,
+        173
+      ],
+      "paired_gain": [
+        2,
+        27,
+        141
+      ],
+      "paired_loss": [
+        4,
+        7,
+        9
+      ]
+    }
+  }
+}

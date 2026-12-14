@@ -1,0 +1,3285 @@
+{
+  "schema": 1,
+  "status": "DESCRIPTIVE_VALIDATION_ONLY",
+  "grouped_leave_one_source_out": {
+    "0": {
+      "total": 56,
+      "outcomes": {
+        "unique_wrong": 4,
+        "abstain_no_candidate": 38,
+        "unique_correct": 14
+      },
+      "by_family": {
+        "aes_ctr": {
+          "unique_wrong": 1,
+          "abstain_no_candidate": 6,
+          "unique_correct": 1
+        },
+        "shake256": {
+          "abstain_no_candidate": 5,
+          "unique_wrong": 3
+        },
+        "deflate": {
+          "abstain_no_candidate": 5,
+          "unique_correct": 3
+        },
+        "xz": {
+          "abstain_no_candidate": 7,
+          "unique_correct": 1
+        },
+        "bzip2": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 5
+        },
+        "brotli": {
+          "abstain_no_candidate": 8
+        },
+        "lz4": {
+          "abstain_no_candidate": 4,
+          "unique_correct": 4
+        }
+      },
+      "cases": [
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "aes_ctr",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "ctest",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "ctest",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "ctest",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "ctest",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "shake256",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "shake256",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        }
+      ]
+    },
+    "1": {
+      "total": 56,
+      "outcomes": {
+        "ambiguous_includes_truth": 9,
+        "abstain_no_candidate": 19,
+        "unique_correct": 24,
+        "unique_wrong": 4
+      },
+      "by_family": {
+        "aes_ctr": {
+          "ambiguous_includes_truth": 4,
+          "unique_wrong": 2,
+          "abstain_no_candidate": 1,
+          "unique_correct": 1
+        },
+        "shake256": {
+          "ambiguous_includes_truth": 5,
+          "abstain_no_candidate": 2,
+          "unique_wrong": 1
+        },
+        "deflate": {
+          "abstain_no_candidate": 2,
+          "unique_correct": 6
+        },
+        "xz": {
+          "abstain_no_candidate": 3,
+          "unique_wrong": 1,
+          "unique_correct": 4
+        },
+        "bzip2": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 5
+        },
+        "brotli": {
+          "abstain_no_candidate": 4,
+          "unique_correct": 4
+        },
+        "lz4": {
+          "abstain_no_candidate": 4,
+          "unique_correct": 4
+        }
+      },
+      "cases": [
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "ctest",
+          "truth": "shake256",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "ctest",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "aes_ctr",
+          "candidates": [
+            "shake256"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "openscad",
+          "truth": "shake256",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "openscad",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "shake256",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "aes_ctr",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        }
+      ]
+    },
+    "2": {
+      "total": 56,
+      "outcomes": {
+        "ambiguous_includes_truth": 15,
+        "abstain_no_candidate": 8,
+        "unique_correct": 28,
+        "unique_wrong": 4,
+        "ambiguous_excludes_truth": 1
+      },
+      "by_family": {
+        "aes_ctr": {
+          "ambiguous_includes_truth": 6,
+          "unique_wrong": 1,
+          "ambiguous_excludes_truth": 1
+        },
+        "shake256": {
+          "ambiguous_includes_truth": 6,
+          "unique_wrong": 2
+        },
+        "deflate": {
+          "abstain_no_candidate": 2,
+          "unique_correct": 6
+        },
+        "xz": {
+          "ambiguous_includes_truth": 3,
+          "unique_correct": 4,
+          "unique_wrong": 1
+        },
+        "bzip2": {
+          "abstain_no_candidate": 2,
+          "unique_correct": 6
+        },
+        "brotli": {
+          "unique_correct": 6,
+          "abstain_no_candidate": 2
+        },
+        "lz4": {
+          "abstain_no_candidate": 2,
+          "unique_correct": 6
+        }
+      },
+      "cases": [
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "shake256",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "ctest",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "ctest",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "aes_ctr",
+          "candidates": [
+            "shake256"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "openscad",
+          "truth": "shake256",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "openscad",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "openscad",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "shake256",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "aes_ctr",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_excludes_truth"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "xz",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        }
+      ]
+    },
+    "3": {
+      "total": 56,
+      "outcomes": {
+        "ambiguous_includes_truth": 31,
+        "abstain_no_candidate": 4,
+        "unique_correct": 18,
+        "ambiguous_excludes_truth": 1,
+        "unique_wrong": 2
+      },
+      "by_family": {
+        "aes_ctr": {
+          "ambiguous_includes_truth": 7,
+          "ambiguous_excludes_truth": 1
+        },
+        "shake256": {
+          "ambiguous_includes_truth": 8
+        },
+        "deflate": {
+          "abstain_no_candidate": 2,
+          "unique_correct": 4,
+          "ambiguous_includes_truth": 2
+        },
+        "xz": {
+          "ambiguous_includes_truth": 7,
+          "unique_wrong": 1
+        },
+        "bzip2": {
+          "abstain_no_candidate": 1,
+          "ambiguous_includes_truth": 5,
+          "unique_correct": 1,
+          "unique_wrong": 1
+        },
+        "brotli": {
+          "unique_correct": 6,
+          "ambiguous_includes_truth": 2
+        },
+        "lz4": {
+          "abstain_no_candidate": 1,
+          "unique_correct": 7
+        }
+      },
+      "cases": [
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libLLVM.so.19.1",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "xz",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgdal.so.36.3.10.3",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "deflate",
+          "candidates": [
+            "brotli",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "brotli",
+          "candidates": [
+            "brotli",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libavcodec.so.61.19.101",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "ctest",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "ctest",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "ctest",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "ctest",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "ctest",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "aes_ctr",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_excludes_truth"
+        },
+        {
+          "source": "openscad",
+          "truth": "shake256",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "openscad",
+          "truth": "deflate",
+          "candidates": [
+            "bzip2",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "openscad",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "openscad",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "openscad",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "openscad",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libonnxruntime.so.1.21.0",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "xz",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "brotli",
+          "candidates": [
+            "brotli",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libQt5Gui.so.5.15.15",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "bzip2",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libgs.so.10.05",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        }
+      ]
+    }
+  },
+  "external_host_holdout": {
+    "0": {
+      "total": 28,
+      "outcomes": {
+        "ambiguous_includes_truth": 1,
+        "abstain_no_candidate": 24,
+        "unique_correct": 2,
+        "unique_wrong": 1
+      },
+      "by_family": {
+        "aes_ctr": {
+          "ambiguous_includes_truth": 1,
+          "abstain_no_candidate": 2,
+          "unique_wrong": 1
+        },
+        "shake256": {
+          "abstain_no_candidate": 4
+        },
+        "deflate": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 1
+        },
+        "xz": {
+          "abstain_no_candidate": 4
+        },
+        "bzip2": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 1
+        },
+        "brotli": {
+          "abstain_no_candidate": 4
+        },
+        "lz4": {
+          "abstain_no_candidate": 4
+        }
+      },
+      "cases": [
+        {
+          "source": "pandoc",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "pandoc",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "aes_ctr",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        }
+      ]
+    },
+    "1": {
+      "total": 28,
+      "outcomes": {
+        "ambiguous_includes_truth": 1,
+        "abstain_no_candidate": 16,
+        "unique_wrong": 4,
+        "unique_correct": 6,
+        "ambiguous_excludes_truth": 1
+      },
+      "by_family": {
+        "aes_ctr": {
+          "ambiguous_includes_truth": 1,
+          "abstain_no_candidate": 1,
+          "unique_wrong": 1,
+          "unique_correct": 1
+        },
+        "shake256": {
+          "abstain_no_candidate": 2,
+          "unique_wrong": 2
+        },
+        "deflate": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 1
+        },
+        "xz": {
+          "abstain_no_candidate": 1,
+          "unique_correct": 1,
+          "ambiguous_excludes_truth": 1,
+          "unique_wrong": 1
+        },
+        "bzip2": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 1
+        },
+        "brotli": {
+          "abstain_no_candidate": 4
+        },
+        "lz4": {
+          "abstain_no_candidate": 2,
+          "unique_correct": 2
+        }
+      },
+      "cases": [
+        {
+          "source": "pandoc",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "pandoc",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "aes_ctr",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "shake256",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "xz",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "aes_ctr",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256"
+          ],
+          "outcome": "ambiguous_excludes_truth"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "shake256",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "xz",
+          "candidates": [
+            "shake256"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        }
+      ]
+    },
+    "2": {
+      "total": 28,
+      "outcomes": {
+        "ambiguous_includes_truth": 7,
+        "unique_wrong": 3,
+        "abstain_no_candidate": 11,
+        "unique_correct": 6,
+        "ambiguous_excludes_truth": 1
+      },
+      "by_family": {
+        "aes_ctr": {
+          "ambiguous_includes_truth": 3,
+          "unique_wrong": 1
+        },
+        "shake256": {
+          "unique_wrong": 2,
+          "ambiguous_excludes_truth": 1,
+          "ambiguous_includes_truth": 1
+        },
+        "deflate": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 1
+        },
+        "xz": {
+          "abstain_no_candidate": 1,
+          "ambiguous_includes_truth": 3
+        },
+        "bzip2": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 1
+        },
+        "brotli": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 1
+        },
+        "lz4": {
+          "unique_correct": 3,
+          "abstain_no_candidate": 1
+        }
+      },
+      "cases": [
+        {
+          "source": "pandoc",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "pandoc",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "pandoc",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "aes_ctr",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "shake256",
+          "candidates": [
+            "xz"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_excludes_truth"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "shake256",
+          "candidates": [
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        }
+      ]
+    },
+    "3": {
+      "total": 28,
+      "outcomes": {
+        "ambiguous_includes_truth": 10,
+        "ambiguous_excludes_truth": 2,
+        "abstain_no_candidate": 9,
+        "unique_correct": 6,
+        "unique_wrong": 1
+      },
+      "by_family": {
+        "aes_ctr": {
+          "ambiguous_includes_truth": 4
+        },
+        "shake256": {
+          "ambiguous_excludes_truth": 2,
+          "ambiguous_includes_truth": 2
+        },
+        "deflate": {
+          "abstain_no_candidate": 3,
+          "unique_correct": 1
+        },
+        "xz": {
+          "abstain_no_candidate": 1,
+          "ambiguous_includes_truth": 3
+        },
+        "bzip2": {
+          "abstain_no_candidate": 2,
+          "ambiguous_includes_truth": 1,
+          "unique_correct": 1
+        },
+        "brotli": {
+          "abstain_no_candidate": 2,
+          "unique_correct": 1,
+          "unique_wrong": 1
+        },
+        "lz4": {
+          "unique_correct": 3,
+          "abstain_no_candidate": 1
+        }
+      },
+      "cases": [
+        {
+          "source": "pandoc",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "pandoc",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_excludes_truth"
+        },
+        {
+          "source": "pandoc",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "xz",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "pandoc",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "deflate",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2",
+            "deflate"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "brotli",
+          "candidates": [
+            "brotli"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libz3.so.4",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_excludes_truth"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "bzip2",
+          "candidates": [
+            "bzip2"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "brotli",
+          "candidates": [
+            "deflate"
+          ],
+          "outcome": "unique_wrong"
+        },
+        {
+          "source": "libdnnl.so.3.7",
+          "truth": "lz4",
+          "candidates": [
+            "lz4"
+          ],
+          "outcome": "unique_correct"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "aes_ctr",
+          "candidates": [
+            "aes_ctr",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "shake256",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "deflate",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "xz",
+          "candidates": [
+            "aes_ctr",
+            "shake256",
+            "xz"
+          ],
+          "outcome": "ambiguous_includes_truth"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "bzip2",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "brotli",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        },
+        {
+          "source": "libinkscape_base.so.1.4.0.0",
+          "truth": "lz4",
+          "candidates": [],
+          "outcome": "abstain_no_candidate"
+        }
+      ]
+    }
+  },
+  "external_sources": [
+    {
+      "name": "pandoc",
+      "prefix_sha256": "e8cf2c9f64a6f1fc00399d9ee91bfe429451485e95d972f1d41595c5add7ed06",
+      "prefix_bytes": 8388608,
+      "families": [
+        "aes_ctr",
+        "shake256",
+        "deflate",
+        "xz",
+        "bzip2",
+        "brotli",
+        "lz4"
+      ],
+      "features": {
+        "aes_ctr": {
+          "byte_chi2": 240.28738621586473,
+          "window_chi2_mean": 255.2594278283485,
+          "window_chi2_p95": 292.79999999999995,
+          "nibble_pair_chi2": 244.62158647594276,
+          "adjacent_equal_rate": 0.003891015994564769,
+          "lag1": -0.0005101516089408407,
+          "bit_one_rate": 0.5001017517169213
+        },
+        "shake256": {
+          "byte_chi2": 225.7002600780234,
+          "window_chi2_mean": 256.4596879063719,
+          "window_chi2_p95": 293.29999999999995,
+          "nibble_pair_chi2": 276.58127438231463,
+          "adjacent_equal_rate": 0.0039468922033640014,
+          "lag1": -0.002382960334277428,
+          "bit_one_rate": 0.5
+        },
+        "deflate": {
+          "byte_chi2": 23016.106631989598,
+          "window_chi2_mean": 337.2626788036411,
+          "window_chi2_p95": 415.29999999999995,
+          "nibble_pair_chi2": 11852.988296488948,
+          "adjacent_equal_rate": 0.003440196582661866,
+          "lag1": -0.03589160646256718,
+          "bit_one_rate": 0.5162075722326073
+        },
+        "xz": {
+          "byte_chi2": 19681.190507152147,
+          "window_chi2_mean": 288.38361508452533,
+          "window_chi2_p95": 338.0,
+          "nibble_pair_chi2": 239.04031209362807,
+          "adjacent_equal_rate": 0.0038516486656380365,
+          "lag1": 0.0007730484876445374,
+          "bit_one_rate": 0.4905001041328023
+        },
+        "bzip2": {
+          "byte_chi2": 709.6150845253576,
+          "window_chi2_mean": 332.88621586475944,
+          "window_chi2_p95": 310.29999999999995,
+          "nibble_pair_chi2": 505.1300390117035,
+          "adjacent_equal_rate": 0.00484726111333346,
+          "lag1": 0.00932353274364778,
+          "bit_one_rate": 0.5010978391173602
+        },
+        "brotli": {
+          "byte_chi2": 18403.526657997398,
+          "window_chi2_mean": 328.1085825747724,
+          "window_chi2_p95": 380.79999999999995,
+          "nibble_pair_chi2": 22782.920676202863,
+          "adjacent_equal_rate": 0.005397133804471366,
+          "lag1": 0.028929811925053422,
+          "bit_one_rate": 0.4936912348118498
+        },
+        "lz4": {
+          "byte_chi2": 2154423.1085825753,
+          "window_chi2_mean": 3828.6462938881664,
+          "window_chi2_p95": 5371.499999999999,
+          "nibble_pair_chi2": 694074.8049414825,
+          "adjacent_equal_rate": 0.009070994533020935,
+          "lag1": 0.13621748644337875,
+          "bit_one_rate": 0.38220278339361186
+        }
+      }
+    },
+    {
+      "name": "libz3.so.4",
+      "prefix_sha256": "6ea3dee7c2215a5a9c1189bee7d78246c9c066abd2313f14e05239940c7a2823",
+      "prefix_bytes": 8388608,
+      "families": [
+        "aes_ctr",
+        "shake256",
+        "deflate",
+        "xz",
+        "bzip2",
+        "brotli",
+        "lz4"
+      ],
+      "features": {
+        "aes_ctr": {
+          "byte_chi2": 237.41092327698308,
+          "window_chi2_mean": 255.42717815344602,
+          "window_chi2_p95": 295.5,
+          "nibble_pair_chi2": 276.22106631989595,
+          "adjacent_equal_rate": 0.0038833965115466916,
+          "lag1": 0.0017996902785131176,
+          "bit_one_rate": 0.5003903392697496
+        },
+        "shake256": {
+          "byte_chi2": 238.32509752925876,
+          "window_chi2_mean": 254.81924577373212,
+          "window_chi2_p95": 290.5,
+          "nibble_pair_chi2": 252.07542262678805,
+          "adjacent_equal_rate": 0.003849108837965344,
+          "lag1": 0.0009877452293955283,
+          "bit_one_rate": 0.500320652836476
+        },
+        "deflate": {
+          "byte_chi2": 4855.901170351106,
+          "window_chi2_mean": 287.82639791937584,
+          "window_chi2_p95": 360.79999999999995,
+          "nibble_pair_chi2": 2377.815344603381,
+          "adjacent_equal_rate": 0.0037271971096761083,
+          "lag1": -0.011272913004073449,
+          "bit_one_rate": 0.5101675522187906
+        },
+        "xz": {
+          "byte_chi2": 293.9018205461639,
+          "window_chi2_mean": 255.73276983094928,
+          "window_chi2_p95": 295.0,
+          "nibble_pair_chi2": 289.0598179453836,
+          "adjacent_equal_rate": 0.0038846664253830375,
+          "lag1": 0.0004322578597133171,
+          "bit_one_rate": 0.5000403197131015
+        },
+        "bzip2": {
+          "byte_chi2": 2756.10988296489,
+          "window_chi2_mean": 302.94863459037714,
+          "window_chi2_p95": 424.5999999999997,
+          "nibble_pair_chi2": 2907.681404421326,
+          "adjacent_equal_rate": 0.005915258649700618,
+          "lag1": 0.04973868843969952,
+          "bit_one_rate": 0.49640614840702213
+        },
+        "brotli": {
+          "byte_chi2": 2664.0032509752928,
+          "window_chi2_mean": 289.77958387516253,
+          "window_chi2_p95": 344.29999999999995,
+          "nibble_pair_chi2": 564.6358907672302,
+          "adjacent_equal_rate": 0.004040865827253621,
+          "lag1": 0.0031732551547062155,
+          "bit_one_rate": 0.501659616537305
+        },
+        "lz4": {
+          "byte_chi2": 2214064.2477243175,
+          "window_chi2_mean": 3739.4551365409625,
+          "window_chi2_p95": 5353.899999999997,
+          "nibble_pair_chi2": 1102093.7932379714,
+          "adjacent_equal_rate": 0.031023995021937763,
+          "lag1": 0.12714434429598773,
+          "bit_one_rate": 0.39991028070139795
+        }
+      }
+    },
+    {
+      "name": "libdnnl.so.3.7",
+      "prefix_sha256": "a4bd6f82a7640126d19f375a1ba40d25551766be06fa5ffbd04323fbb241777d",
+      "prefix_bytes": 8388608,
+      "families": [
+        "aes_ctr",
+        "shake256",
+        "deflate",
+        "xz",
+        "bzip2",
+        "brotli",
+        "lz4"
+      ],
+      "features": {
+        "aes_ctr": {
+          "byte_chi2": 256.3647594278284,
+          "window_chi2_mean": 255.3407022106632,
+          "window_chi2_p95": 291.5,
+          "nibble_pair_chi2": 289.50195058517556,
+          "adjacent_equal_rate": 0.0038783168562013066,
+          "lag1": -0.000257378436624071,
+          "bit_one_rate": 0.49993650438881665
+        },
+        "shake256": {
+          "byte_chi2": 285.40442132639794,
+          "window_chi2_mean": 256.1788036410923,
+          "window_chi2_p95": 295.5,
+          "nibble_pair_chi2": 297.19375812743823,
+          "adjacent_equal_rate": 0.003981179876945349,
+          "lag1": 0.0010907647391510233,
+          "bit_one_rate": 0.5001117522756827
+        },
+        "deflate": {
+          "byte_chi2": 12333.128088426529,
+          "window_chi2_mean": 421.3914174252276,
+          "window_chi2_p95": 1035.199999999999,
+          "nibble_pair_chi2": 5454.429128738622,
+          "adjacent_equal_rate": 0.0037513254725666865,
+          "lag1": -0.01609373980144524,
+          "bit_one_rate": 0.5156340481245937
+        },
+        "xz": {
+          "byte_chi2": 243.3263979193758,
+          "window_chi2_mean": 255.34980494148243,
+          "window_chi2_p95": 294.29999999999995,
+          "nibble_pair_chi2": 235.08972691807543,
+          "adjacent_equal_rate": 0.003929113409655155,
+          "lag1": -0.0010805801370573644,
+          "bit_one_rate": 0.5001315946541776
+        },
+        "bzip2": {
+          "byte_chi2": 4942.294538361509,
+          "window_chi2_mean": 330.08777633289986,
+          "window_chi2_p95": 531.2999999999993,
+          "nibble_pair_chi2": 5737.213263979194,
+          "adjacent_equal_rate": 0.0093999022166346,
+          "lag1": 0.07458164869214204,
+          "bit_one_rate": 0.49424999619026333
+        },
+        "brotli": {
+          "byte_chi2": 8764.02600780234,
+          "window_chi2_mean": 339.63068920676204,
+          "window_chi2_p95": 476.5999999999999,
+          "nibble_pair_chi2": 1171.287386215865,
+          "adjacent_equal_rate": 0.004362154027849211,
+          "lag1": 0.011377443559545472,
+          "bit_one_rate": 0.5001896931384102
+        },
+        "lz4": {
+          "byte_chi2": 2256651.040962289,
+          "window_chi2_mean": 5226.747074122237,
+          "window_chi2_p95": 11951.89999999998,
+          "nibble_pair_chi2": 1153899.0533159948,
+          "adjacent_equal_rate": 0.027958423020998026,
+          "lag1": 0.20556020070376962,
+          "bit_one_rate": 0.39919309777308193
+        }
+      }
+    },
+    {
+      "name": "libinkscape_base.so.1.4.0.0",
+      "prefix_sha256": "9a0ef391d1b13ee1eb22c08ac35c284ad3185040df25e69f21cc8d03c2c2f6ee",
+      "prefix_bytes": 8388608,
+      "families": [
+        "aes_ctr",
+        "shake256",
+        "deflate",
+        "xz",
+        "bzip2",
+        "brotli",
+        "lz4"
+      ],
+      "features": {
+        "aes_ctr": {
+          "byte_chi2": 282.8862158647594,
+          "window_chi2_mean": 256.3413524057217,
+          "window_chi2_p95": 295.0,
+          "nibble_pair_chi2": 273.9323797139142,
+          "adjacent_equal_rate": 0.003981179876945349,
+          "lag1": 0.0016311743495257764,
+          "bit_one_rate": 0.5000101592977894
+        },
+        "shake256": {
+          "byte_chi2": 252.57932379713912,
+          "window_chi2_mean": 254.77113133940182,
+          "window_chi2_p95": 293.0999999999999,
+          "nibble_pair_chi2": 256.7087126137841,
+          "adjacent_equal_rate": 0.003995148929145157,
+          "lag1": 0.004201774093501231,
+          "bit_one_rate": 0.5001549292912874
+        },
+        "deflate": {
+          "byte_chi2": 48016.589076723016,
+          "window_chi2_mean": 536.3511053315995,
+          "window_chi2_p95": 1164.1,
+          "nibble_pair_chi2": 22280.86866059818,
+          "adjacent_equal_rate": 0.003424957616625712,
+          "lag1": -0.06059405470647365,
+          "bit_one_rate": 0.5321044921875
+        },
+        "xz": {
+          "byte_chi2": 255.77958387516256,
+          "window_chi2_mean": 254.43237971391417,
+          "window_chi2_p95": 293.5999999999999,
+          "nibble_pair_chi2": 223.05851755526658,
+          "adjacent_equal_rate": 0.003938002806509578,
+          "lag1": -0.000931759142243964,
+          "bit_one_rate": 0.5001636599378251
+        },
+        "bzip2": {
+          "byte_chi2": 12993.272431729518,
+          "window_chi2_mean": 480.1358907672302,
+          "window_chi2_p95": 1252.4999999999977,
+          "nibble_pair_chi2": 8300.218465539661,
+          "adjacent_equal_rate": 0.01566946682667581,
+          "lag1": 0.07642215512118722,
+          "bit_one_rate": 0.49240814724886217
+        },
+        "brotli": {
+          "byte_chi2": 28344.331599479843,
+          "window_chi2_mean": 490.02340702210665,
+          "window_chi2_p95": 1479.5,
+          "nibble_pair_chi2": 11465.668400520155,
+          "adjacent_equal_rate": 0.0035722676216418717,
+          "lag1": -0.02852620147111011,
+          "bit_one_rate": 0.4855674475780234
+        },
+        "lz4": {
+          "byte_chi2": 5598003.0611183345,
+          "window_chi2_mean": 13364.520156046814,
+          "window_chi2_p95": 27125.8,
+          "nibble_pair_chi2": 3288278.1573472046,
+          "adjacent_equal_rate": 0.011789880056638157,
+          "lag1": 0.05021685720401887,
+          "bit_one_rate": 0.3403575882335013
+        }
+      }
+    }
+  ],
+  "target_candidates": {
+    "tormentor-tormentor_ble_rev1-1.69.0+680": {
+      "0": [
+        "xz"
+      ],
+      "1": [
+        "shake256",
+        "xz"
+      ],
+      "2": [
+        "aes_ctr",
+        "shake256",
+        "xz"
+      ],
+      "3": [
+        "aes_ctr",
+        "shake256",
+        "xz"
+      ]
+    },
+    "tormentor-tormentor_ble_rev1-1.79.0+734": {
+      "0": [
+        "xz"
+      ],
+      "1": [
+        "shake256",
+        "xz"
+      ],
+      "2": [
+        "shake256",
+        "xz"
+      ],
+      "3": [
+        "aes_ctr",
+        "shake256",
+        "xz"
+      ]
+    }
+  },
+  "external_environment": {
+    "python": "3.13.5",
+    "platform": "Linux",
+    "machine": "x86_64",
+    "zlib": "1.3.1",
+    "packages": {
+      "numpy": "2.3.5",
+      "cryptography": "46.0.4",
+      "brotli": "1.2.0",
+      "lz4": "4.4.5"
+    }
+  },
+  "target_conclusion": "ABSTAIN: no validated MCU-domain classifier",
+  "limitations": [
+    "The v197 corpus is host executable data, not MCU firmware.",
+    "Distinct hashes do not guarantee independent software origins.",
+    "Candidate envelopes are not probabilities; thresholds are fixed sensitivity checks.",
+    "Missing families in holdout are not counted as failed predictions.",
+    "No target format inference from this small corpus."
+  ],
+  "input_report_sha256": "2f921aec82f9950833c99229fe3bda53749143b309e452308e23d66b8fdaf10c"
+}

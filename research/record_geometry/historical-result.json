@@ -1,0 +1,25 @@
+{
+  "difference": 704512,
+  "full_record_pairs_checked": 576,
+  "full_record_positive_overhead_pairs": [],
+  "lengths": {
+    "CPUAPP": 967696,
+    "CPUNET": 263184
+  },
+  "models_by_page": {
+    "1024": 5,
+    "16384": 65,
+    "2048": 9,
+    "256": 2,
+    "32768": 65,
+    "4096": 17,
+    "512": 3,
+    "65536": 65,
+    "8192": 33
+  },
+  "partial_models": 264,
+  "partial_positive_overhead_models": 255,
+  "positive_overhead_full_app_models": 0,
+  "partial_inverse_crosschecks": 264,
+  "scope": "Lengths only; assumptions do not establish actual record boundaries, encryption, or decoded firmware."
+}

@@ -1,0 +1,1648 @@
+{
+  "archive_sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "sweeps": 1089,
+  "angles": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    5.0
+  ],
+  "counts": {
+    "0.0": {
+      "coins": {
+        "n": 225,
+        "nominal_alarm": 225,
+        "guaranteed_alarm": 225,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/10cm": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "other_metal": {
+        "n": 218,
+        "nominal_alarm": 218,
+        "guaranteed_alarm": 218,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "empty": {
+        "n": 174,
+        "nominal_alarm": 6,
+        "guaranteed_alarm": 6,
+        "guaranteed_quiet": 168,
+        "unresolved": 0
+      },
+      "rock": {
+        "n": 224,
+        "nominal_alarm": 10,
+        "guaranteed_alarm": 10,
+        "guaranteed_quiet": 214,
+        "unresolved": 0
+      },
+      "wood": {
+        "n": 248,
+        "nominal_alarm": 8,
+        "guaranteed_alarm": 8,
+        "guaranteed_quiet": 240,
+        "unresolved": 0
+      },
+      "coins/5cm": {
+        "n": 73,
+        "nominal_alarm": 73,
+        "guaranteed_alarm": 73,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/Flush": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      }
+    },
+    "0.1": {
+      "coins": {
+        "n": 225,
+        "nominal_alarm": 225,
+        "guaranteed_alarm": 225,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/10cm": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "other_metal": {
+        "n": 218,
+        "nominal_alarm": 218,
+        "guaranteed_alarm": 218,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "empty": {
+        "n": 174,
+        "nominal_alarm": 6,
+        "guaranteed_alarm": 6,
+        "guaranteed_quiet": 166,
+        "unresolved": 2
+      },
+      "rock": {
+        "n": 224,
+        "nominal_alarm": 10,
+        "guaranteed_alarm": 10,
+        "guaranteed_quiet": 213,
+        "unresolved": 1
+      },
+      "wood": {
+        "n": 248,
+        "nominal_alarm": 8,
+        "guaranteed_alarm": 7,
+        "guaranteed_quiet": 239,
+        "unresolved": 2
+      },
+      "coins/5cm": {
+        "n": 73,
+        "nominal_alarm": 73,
+        "guaranteed_alarm": 73,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/Flush": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      }
+    },
+    "0.25": {
+      "coins": {
+        "n": 225,
+        "nominal_alarm": 225,
+        "guaranteed_alarm": 225,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/10cm": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "other_metal": {
+        "n": 218,
+        "nominal_alarm": 218,
+        "guaranteed_alarm": 218,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "empty": {
+        "n": 174,
+        "nominal_alarm": 6,
+        "guaranteed_alarm": 6,
+        "guaranteed_quiet": 163,
+        "unresolved": 5
+      },
+      "rock": {
+        "n": 224,
+        "nominal_alarm": 10,
+        "guaranteed_alarm": 10,
+        "guaranteed_quiet": 211,
+        "unresolved": 3
+      },
+      "wood": {
+        "n": 248,
+        "nominal_alarm": 8,
+        "guaranteed_alarm": 7,
+        "guaranteed_quiet": 237,
+        "unresolved": 4
+      },
+      "coins/5cm": {
+        "n": 73,
+        "nominal_alarm": 73,
+        "guaranteed_alarm": 73,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/Flush": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      }
+    },
+    "0.5": {
+      "coins": {
+        "n": 225,
+        "nominal_alarm": 225,
+        "guaranteed_alarm": 225,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/10cm": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "other_metal": {
+        "n": 218,
+        "nominal_alarm": 218,
+        "guaranteed_alarm": 218,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "empty": {
+        "n": 174,
+        "nominal_alarm": 6,
+        "guaranteed_alarm": 4,
+        "guaranteed_quiet": 160,
+        "unresolved": 10
+      },
+      "rock": {
+        "n": 224,
+        "nominal_alarm": 10,
+        "guaranteed_alarm": 7,
+        "guaranteed_quiet": 208,
+        "unresolved": 9
+      },
+      "wood": {
+        "n": 248,
+        "nominal_alarm": 8,
+        "guaranteed_alarm": 7,
+        "guaranteed_quiet": 232,
+        "unresolved": 9
+      },
+      "coins/5cm": {
+        "n": 73,
+        "nominal_alarm": 73,
+        "guaranteed_alarm": 73,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/Flush": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      }
+    },
+    "1.0": {
+      "coins": {
+        "n": 225,
+        "nominal_alarm": 225,
+        "guaranteed_alarm": 225,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/10cm": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "other_metal": {
+        "n": 218,
+        "nominal_alarm": 218,
+        "guaranteed_alarm": 217,
+        "guaranteed_quiet": 0,
+        "unresolved": 1
+      },
+      "empty": {
+        "n": 174,
+        "nominal_alarm": 6,
+        "guaranteed_alarm": 3,
+        "guaranteed_quiet": 147,
+        "unresolved": 24
+      },
+      "rock": {
+        "n": 224,
+        "nominal_alarm": 10,
+        "guaranteed_alarm": 5,
+        "guaranteed_quiet": 185,
+        "unresolved": 34
+      },
+      "wood": {
+        "n": 248,
+        "nominal_alarm": 8,
+        "guaranteed_alarm": 7,
+        "guaranteed_quiet": 212,
+        "unresolved": 29
+      },
+      "coins/5cm": {
+        "n": 73,
+        "nominal_alarm": 73,
+        "guaranteed_alarm": 73,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/Flush": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      }
+    },
+    "2.0": {
+      "coins": {
+        "n": 225,
+        "nominal_alarm": 225,
+        "guaranteed_alarm": 225,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/10cm": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "other_metal": {
+        "n": 218,
+        "nominal_alarm": 218,
+        "guaranteed_alarm": 215,
+        "guaranteed_quiet": 0,
+        "unresolved": 3
+      },
+      "empty": {
+        "n": 174,
+        "nominal_alarm": 6,
+        "guaranteed_alarm": 3,
+        "guaranteed_quiet": 105,
+        "unresolved": 66
+      },
+      "rock": {
+        "n": 224,
+        "nominal_alarm": 10,
+        "guaranteed_alarm": 4,
+        "guaranteed_quiet": 126,
+        "unresolved": 94
+      },
+      "wood": {
+        "n": 248,
+        "nominal_alarm": 8,
+        "guaranteed_alarm": 7,
+        "guaranteed_quiet": 162,
+        "unresolved": 79
+      },
+      "coins/5cm": {
+        "n": 73,
+        "nominal_alarm": 73,
+        "guaranteed_alarm": 73,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/Flush": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      }
+    },
+    "5.0": {
+      "coins": {
+        "n": 225,
+        "nominal_alarm": 225,
+        "guaranteed_alarm": 225,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/10cm": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "other_metal": {
+        "n": 218,
+        "nominal_alarm": 218,
+        "guaranteed_alarm": 212,
+        "guaranteed_quiet": 0,
+        "unresolved": 6
+      },
+      "empty": {
+        "n": 174,
+        "nominal_alarm": 6,
+        "guaranteed_alarm": 2,
+        "guaranteed_quiet": 61,
+        "unresolved": 111
+      },
+      "rock": {
+        "n": 224,
+        "nominal_alarm": 10,
+        "guaranteed_alarm": 3,
+        "guaranteed_quiet": 81,
+        "unresolved": 140
+      },
+      "wood": {
+        "n": 248,
+        "nominal_alarm": 8,
+        "guaranteed_alarm": 5,
+        "guaranteed_quiet": 82,
+        "unresolved": 161
+      },
+      "coins/5cm": {
+        "n": 73,
+        "nominal_alarm": 73,
+        "guaranteed_alarm": 73,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      },
+      "coins/Flush": {
+        "n": 76,
+        "nominal_alarm": 76,
+        "guaranteed_alarm": 76,
+        "guaranteed_quiet": 0,
+        "unresolved": 0
+      }
+    }
+  },
+  "folds": {
+    "Coop": {
+      "0.0": {
+        "coins": {
+          "n": 71,
+          "nominal_alarm": 71,
+          "guaranteed_alarm": 71,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 62,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 80,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 80,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 23,
+          "nominal_alarm": 23,
+          "guaranteed_alarm": 23,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.1": {
+        "coins": {
+          "n": 71,
+          "nominal_alarm": 71,
+          "guaranteed_alarm": 71,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 62,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 80,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 80,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 23,
+          "nominal_alarm": 23,
+          "guaranteed_alarm": 23,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.25": {
+        "coins": {
+          "n": 71,
+          "nominal_alarm": 71,
+          "guaranteed_alarm": 71,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 62,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 80,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 80,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 23,
+          "nominal_alarm": 23,
+          "guaranteed_alarm": 23,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.5": {
+        "coins": {
+          "n": 71,
+          "nominal_alarm": 71,
+          "guaranteed_alarm": 71,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 62,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 80,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 80,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 23,
+          "nominal_alarm": 23,
+          "guaranteed_alarm": 23,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "1.0": {
+        "coins": {
+          "n": 71,
+          "nominal_alarm": 71,
+          "guaranteed_alarm": 71,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 62,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 80,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 80,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 23,
+          "nominal_alarm": 23,
+          "guaranteed_alarm": 23,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "2.0": {
+        "coins": {
+          "n": 71,
+          "nominal_alarm": 71,
+          "guaranteed_alarm": 71,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 61,
+          "unresolved": 1
+        },
+        "rock": {
+          "n": 80,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 80,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 23,
+          "nominal_alarm": 23,
+          "guaranteed_alarm": 23,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "5.0": {
+        "coins": {
+          "n": 71,
+          "nominal_alarm": 71,
+          "guaranteed_alarm": 71,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 59,
+          "unresolved": 3
+        },
+        "rock": {
+          "n": 80,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 80,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 23,
+          "nominal_alarm": 23,
+          "guaranteed_alarm": 23,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      }
+    },
+    "Rocky": {
+      "0.0": {
+        "coins": {
+          "n": 80,
+          "nominal_alarm": 80,
+          "guaranteed_alarm": 80,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 50,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 50,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 66,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 66,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 28,
+          "nominal_alarm": 28,
+          "guaranteed_alarm": 28,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.1": {
+        "coins": {
+          "n": 80,
+          "nominal_alarm": 80,
+          "guaranteed_alarm": 80,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 50,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 50,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 66,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 66,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 28,
+          "nominal_alarm": 28,
+          "guaranteed_alarm": 28,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.25": {
+        "coins": {
+          "n": 80,
+          "nominal_alarm": 80,
+          "guaranteed_alarm": 80,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 50,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 50,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 66,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 65,
+          "unresolved": 1
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 28,
+          "nominal_alarm": 28,
+          "guaranteed_alarm": 28,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.5": {
+        "coins": {
+          "n": 80,
+          "nominal_alarm": 80,
+          "guaranteed_alarm": 80,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 50,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 50,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 66,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 65,
+          "unresolved": 1
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 81,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 28,
+          "nominal_alarm": 28,
+          "guaranteed_alarm": 28,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "1.0": {
+        "coins": {
+          "n": 80,
+          "nominal_alarm": 80,
+          "guaranteed_alarm": 80,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 50,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 48,
+          "unresolved": 2
+        },
+        "rock": {
+          "n": 66,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 58,
+          "unresolved": 8
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 78,
+          "unresolved": 3
+        },
+        "coins/5cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 28,
+          "nominal_alarm": 28,
+          "guaranteed_alarm": 28,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "2.0": {
+        "coins": {
+          "n": 80,
+          "nominal_alarm": 80,
+          "guaranteed_alarm": 80,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 50,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 36,
+          "unresolved": 14
+        },
+        "rock": {
+          "n": 66,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 38,
+          "unresolved": 28
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 67,
+          "unresolved": 14
+        },
+        "coins/5cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 28,
+          "nominal_alarm": 28,
+          "guaranteed_alarm": 28,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "5.0": {
+        "coins": {
+          "n": 80,
+          "nominal_alarm": 80,
+          "guaranteed_alarm": 80,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 50,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 1,
+          "unresolved": 49
+        },
+        "rock": {
+          "n": 66,
+          "nominal_alarm": 0,
+          "guaranteed_alarm": 0,
+          "guaranteed_quiet": 1,
+          "unresolved": 65
+        },
+        "wood": {
+          "n": 82,
+          "nominal_alarm": 1,
+          "guaranteed_alarm": 1,
+          "guaranteed_quiet": 1,
+          "unresolved": 80
+        },
+        "coins/5cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 28,
+          "nominal_alarm": 28,
+          "guaranteed_alarm": 28,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      }
+    },
+    "UnCoop": {
+      "0.0": {
+        "coins": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 78,
+          "nominal_alarm": 10,
+          "guaranteed_alarm": 10,
+          "guaranteed_quiet": 68,
+          "unresolved": 0
+        },
+        "wood": {
+          "n": 84,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 6,
+          "guaranteed_quiet": 78,
+          "unresolved": 0
+        },
+        "coins/5cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 6,
+          "guaranteed_quiet": 56,
+          "unresolved": 0
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.1": {
+        "coins": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 78,
+          "nominal_alarm": 10,
+          "guaranteed_alarm": 10,
+          "guaranteed_quiet": 67,
+          "unresolved": 1
+        },
+        "wood": {
+          "n": 84,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 5,
+          "guaranteed_quiet": 77,
+          "unresolved": 2
+        },
+        "coins/5cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 6,
+          "guaranteed_quiet": 54,
+          "unresolved": 2
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.25": {
+        "coins": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 78,
+          "nominal_alarm": 10,
+          "guaranteed_alarm": 10,
+          "guaranteed_quiet": 66,
+          "unresolved": 2
+        },
+        "wood": {
+          "n": 84,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 5,
+          "guaranteed_quiet": 75,
+          "unresolved": 4
+        },
+        "coins/5cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 6,
+          "guaranteed_quiet": 51,
+          "unresolved": 5
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "0.5": {
+        "coins": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 72,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "rock": {
+          "n": 78,
+          "nominal_alarm": 10,
+          "guaranteed_alarm": 7,
+          "guaranteed_quiet": 63,
+          "unresolved": 8
+        },
+        "wood": {
+          "n": 84,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 5,
+          "guaranteed_quiet": 70,
+          "unresolved": 9
+        },
+        "coins/5cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 4,
+          "guaranteed_quiet": 48,
+          "unresolved": 10
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "1.0": {
+        "coins": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 71,
+          "guaranteed_quiet": 0,
+          "unresolved": 1
+        },
+        "rock": {
+          "n": 78,
+          "nominal_alarm": 10,
+          "guaranteed_alarm": 5,
+          "guaranteed_quiet": 47,
+          "unresolved": 26
+        },
+        "wood": {
+          "n": 84,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 5,
+          "guaranteed_quiet": 53,
+          "unresolved": 26
+        },
+        "coins/5cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 3,
+          "guaranteed_quiet": 37,
+          "unresolved": 22
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "2.0": {
+        "coins": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 69,
+          "guaranteed_quiet": 0,
+          "unresolved": 3
+        },
+        "rock": {
+          "n": 78,
+          "nominal_alarm": 10,
+          "guaranteed_alarm": 4,
+          "guaranteed_quiet": 8,
+          "unresolved": 66
+        },
+        "wood": {
+          "n": 84,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 5,
+          "guaranteed_quiet": 14,
+          "unresolved": 65
+        },
+        "coins/5cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 3,
+          "guaranteed_quiet": 8,
+          "unresolved": 51
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      },
+      "5.0": {
+        "coins": {
+          "n": 74,
+          "nominal_alarm": 74,
+          "guaranteed_alarm": 74,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "coins/10cm": {
+          "n": 26,
+          "nominal_alarm": 26,
+          "guaranteed_alarm": 26,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "other_metal": {
+          "n": 72,
+          "nominal_alarm": 72,
+          "guaranteed_alarm": 66,
+          "guaranteed_quiet": 0,
+          "unresolved": 6
+        },
+        "rock": {
+          "n": 78,
+          "nominal_alarm": 10,
+          "guaranteed_alarm": 3,
+          "guaranteed_quiet": 0,
+          "unresolved": 75
+        },
+        "wood": {
+          "n": 84,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 3,
+          "guaranteed_quiet": 0,
+          "unresolved": 81
+        },
+        "coins/5cm": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        },
+        "empty": {
+          "n": 62,
+          "nominal_alarm": 6,
+          "guaranteed_alarm": 2,
+          "guaranteed_quiet": 1,
+          "unresolved": 59
+        },
+        "coins/Flush": {
+          "n": 24,
+          "nominal_alarm": 24,
+          "guaranteed_alarm": 24,
+          "guaranteed_quiet": 0,
+          "unresolved": 0
+        }
+      }
+    }
+  },
+  "scope": "Constant common phase rotation of measured MIS2019 I/Q; exact quiet guarantee and sufficient fixed-witness alarm guarantee; unresolved does not imply missed detection. Reused data, no device phase tolerances or localization."
+}

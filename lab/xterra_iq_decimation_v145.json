@@ -1,0 +1,581 @@
+{
+  "scope": "synthetic PCM24; assumed rates 120/480 Hz; no factory qualification",
+  "passband_min_db": -0.016925036992723855,
+  "stopband_max_db": -64.74159358703334,
+  "group_delay_ms": 50,
+  "rows": [
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 2,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.01999086471771716,
+        "alias_projection": 0.01999086459896302,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 0.019994310833713273,
+        "alias_projection": 0.0199943108337128,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 10,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.01977225250563744,
+        "alias_projection": 0.019772248815211092,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 0.01995336556134161,
+        "alias_projection": 0.019953365561340714,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 15,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.01948983278763486,
+        "alias_projection": 0.0194898234311477,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 0.01997158391004039,
+        "alias_projection": 0.01997158391003435,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 30,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.018006341775812024,
+        "alias_projection": 0.0180062915459798,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 0.014741207625969723,
+        "alias_projection": 0.014741207625968767,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 55,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.013771587839139872,
+        "alias_projection": 0.013771352335319807,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 1.5139969389877745e-05,
+        "alias_projection": 1.5139958074609553e-05,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 65,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.011653279444853362,
+        "alias_projection": 0.01165291743833335,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 2.4357909259410918e-06,
+        "alias_projection": 2.435706351214351e-06,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 75,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.009411765620186184,
+        "alias_projection": 0.009411241292856408,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 3.8784699379393256e-06,
+        "alias_projection": 3.878413135542072e-06,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 95,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.004897415197403386,
+        "alias_projection": 0.0048963910926022435,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 5.566519311916666e-06,
+        "alias_projection": 5.566487527334221e-06,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 115,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.0008720084156154108,
+        "alias_projection": 0.0008682737114724168,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 4.705068951940121e-06,
+        "alias_projection": 4.705045924215458e-06,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 125,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.0007991067212209347,
+        "alias_projection": 0.0007965403100570265,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 4.170912098944981e-06,
+        "alias_projection": 4.170896086788014e-06,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 175,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.004328098063136087,
+        "alias_projection": 0.004327844592815951,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 1.8907101067492642e-06,
+        "alias_projection": 1.8907009713431064e-06,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 235,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.00043294428111600514,
+        "alias_projection": 0.0004255164742710028,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 1.1688370985843318e-07,
+        "alias_projection": 1.128922801082213e-07,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 475,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.00022610708695410027,
+        "alias_projection": 0.00021117596398620043,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 0.00023153833595167278,
+        "alias_projection": 0.00023153833362063282,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 485,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.0002154593899506824,
+        "alias_projection": 0.00020433193308060484,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 0.0001852012171505406,
+        "alias_projection": 0.0001852012115159341,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "pulse_sigma_s": 0.01,
+      "kind": "pulse",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "peak": 0.017909947265175065,
+        "outputs": 240
+      },
+      "filtered": {
+        "peak": 0.01896982843099929,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "pulse_sigma_s": 0.025,
+      "kind": "pulse",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "peak": 0.019636087341090624,
+        "outputs": 240
+      },
+      "filtered": {
+        "peak": 0.01995712314716176,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "pulse_sigma_s": 0.05,
+      "kind": "pulse",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "peak": 0.01990788363949134,
+        "outputs": 240
+      },
+      "filtered": {
+        "peak": 0.019984216322336067,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "pulse_sigma_s": 0.1,
+      "kind": "pulse",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "peak": 0.019976908367188524,
+        "outputs": 240
+      },
+      "filtered": {
+        "peak": 0.019995395115552938,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 96000,
+      "carrier": 15000,
+      "modulation_hz": 10,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.01977232232701054,
+        "alias_projection": 0.0197723207953546,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 0.019953269467885695,
+        "alias_projection": 0.019953269467884695,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 96000,
+      "carrier": 15000,
+      "modulation_hz": 65,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.01165247781714627,
+        "alias_projection": 0.011652439583617882,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 2.4355330834711295e-06,
+        "alias_projection": 2.43551860782967e-06,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 96000,
+      "carrier": 15000,
+      "modulation_hz": 115,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.0008670952778447997,
+        "alias_projection": 0.0008670863472384645,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 4.705005167566844e-06,
+        "alias_projection": 4.705000264062339e-06,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 96000,
+      "carrier": 15000,
+      "modulation_hz": 475,
+      "kind": "tone",
+      "signal_gate": 0,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "standard": {
+        "rms": 0.0002099714446431061,
+        "alias_projection": 0.00020993398302094092,
+        "outputs": 240
+      },
+      "filtered": {
+        "rms": 0.00021215868297186697,
+        "alias_projection": 0.00021215868290596024,
+        "outputs": 228
+      }
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "modulation_hz": 115,
+      "kind": "tone",
+      "signal_gate": 0.005,
+      "blocks": [
+        240,
+        960
+      ],
+      "invalid": [
+        240,
+        960
+      ],
+      "standard": null,
+      "filtered": null
+    }
+  ],
+  "qualification": {
+    "gcc_tests": 32,
+    "gcc_subtests": 3,
+    "clang_tests": 8,
+    "clang_subtests": 3,
+    "arm_default_text_bytes": 5528,
+    "arm_optional_standalone_text_bytes": 744,
+    "state_bytes_host": 808,
+    "synthetic_input_frames_unique_across_cases": 2592000,
+    "default_pipeline_unchanged": true,
+    "arm_combined_text_bytes": 6280,
+    "arm_named_undefined_symbols": 0,
+    "synthetic_raw_frames_per_two_paths": 5184000
+  }
+}

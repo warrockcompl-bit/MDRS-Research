@@ -1,0 +1,636 @@
+{
+  "schema": 1,
+  "reference_sha256": "7d8990b9844d481b9fea9058a9778893a17a269197187509697ffe5203540f73",
+  "captures": [
+    {
+      "capture_sha256": "8d53a8e4a5ccf4cf08afdba3fdebac2917df67137932c0f4d99815ddcea51e70",
+      "capture_bytes": 10957004,
+      "packets": 128904,
+      "descriptor_phases": [
+        {
+          "packet": 8,
+          "pid": "1320"
+        },
+        {
+          "packet": 87254,
+          "pid": "1321"
+        },
+        {
+          "packet": 124018,
+          "pid": "1320"
+        }
+      ],
+      "phases": [
+        {
+          "pid": "1320",
+          "hid_out": 31435,
+          "hid_in": 2634,
+          "crc_valid_out": 2363,
+          "crc_valid_in": 2639,
+          "extended_out": 1817,
+          "extended_in": 0
+        },
+        {
+          "pid": "1321",
+          "hid_out": 13098,
+          "hid_in": 781,
+          "crc_valid_out": 794,
+          "crc_valid_in": 781,
+          "extended_out": 769,
+          "extended_in": 0
+        },
+        {
+          "pid": "1320",
+          "hid_out": 29,
+          "hid_in": 70,
+          "crc_valid_out": 29,
+          "crc_valid_in": 70,
+          "extended_out": 0,
+          "extended_in": 0
+        }
+      ],
+      "components": [
+        {
+          "phase": 0,
+          "component": "TMTRGLA1",
+          "file_id": "2b49",
+          "bytes": 967696,
+          "sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+          "reference_matches": [
+            "tormentor-BT-CPUAPP-3.3.4",
+            "tormentor-BT-CPUAPP-3.3.4"
+          ],
+          "unique_chunks": 946,
+          "duplicate_chunks": 615,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 946,
+          "all_chunk_ends_acknowledged": true
+        },
+        {
+          "phase": 0,
+          "component": "TMTRGLN1",
+          "file_id": "2b4a",
+          "bytes": 263184,
+          "sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+          "reference_matches": [
+            "tormentor-BT-CPUNET-3.3.4",
+            "tormentor-BT-CPUNET-3.3.4"
+          ],
+          "unique_chunks": 258,
+          "duplicate_chunks": 0,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 258,
+          "all_chunk_ends_acknowledged": true
+        },
+        {
+          "phase": 1,
+          "component": "TMTRCP01",
+          "file_id": "2af8",
+          "bytes": 787456,
+          "sha256": "073e755b817ce32e0e4e336820c6387e322a1f6d41d02a223ea89a25478fb14e",
+          "reference_matches": [
+            "tormentor-tormentor_ble_rev1-1.69.0+680"
+          ],
+          "unique_chunks": 769,
+          "duplicate_chunks": 0,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 769,
+          "all_chunk_ends_acknowledged": true
+        }
+      ],
+      "final_version_response_data": [
+        "01450002a8"
+      ],
+      "all_reference_matches": true,
+      "raw_payload_exported": false,
+      "component_validity": [
+        {
+          "pid": "1320",
+          "counts": {
+            "direct:requests": 1,
+            "direct:single_pending_request": 1,
+            "wrapped:other:81:83:4": 136,
+            "wrapped:other:81:c3:6": 1,
+            "wrapped:requests": 2,
+            "wrapped:single_pending_request": 2,
+            "wrapped:unpaired": 1
+          },
+          "unanswered_request_counts": {},
+          "status_observations": [
+            {
+              "packet": 1699,
+              "route": "direct",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 1735,
+              "route": "wrapped",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 84047,
+              "route": "wrapped",
+              "relation": "unpaired",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 86495,
+              "route": "wrapped",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            }
+          ],
+          "wrapped_transfer_anchors": {
+            "2b49": {
+              "first_put": {
+                "packet": 2097,
+                "offset": 0,
+                "length": 1024
+              },
+              "last_put": {
+                "packet": 68977,
+                "offset": 967680,
+                "length": 16
+              },
+              "first_ack": {
+                "packet": 2099,
+                "offset": 1024,
+                "length": 0
+              },
+              "last_ack": {
+                "packet": 68989,
+                "offset": 0,
+                "length": 0
+              },
+              "first_terminal_put": {
+                "packet": 68985,
+                "offset": 967696,
+                "length": 0
+              },
+              "last_terminal_put": {
+                "packet": 68985,
+                "offset": 967696,
+                "length": 0
+              }
+            },
+            "2b4a": {
+              "first_put": {
+                "packet": 69023,
+                "offset": 0,
+                "length": 1024
+              },
+              "last_put": {
+                "packet": 78333,
+                "offset": 263168,
+                "length": 16
+              },
+              "first_ack": {
+                "packet": 69025,
+                "offset": 1024,
+                "length": 0
+              },
+              "last_ack": {
+                "packet": 78339,
+                "offset": 0,
+                "length": 0
+              },
+              "first_terminal_put": {
+                "packet": 78337,
+                "offset": 263184,
+                "length": 0
+              },
+              "last_terminal_put": {
+                "packet": 78337,
+                "offset": 263184,
+                "length": 0
+              }
+            }
+          },
+          "cryptographic_authorization_established": false
+        },
+        {
+          "pid": "1321",
+          "counts": {},
+          "unanswered_request_counts": {},
+          "status_observations": [],
+          "wrapped_transfer_anchors": {},
+          "cryptographic_authorization_established": false
+        },
+        {
+          "pid": "1320",
+          "counts": {
+            "direct:ambiguous_overlap": 2,
+            "direct:requests": 4,
+            "direct:single_pending_request": 2,
+            "wrapped:other:81:83:4": 21,
+            "wrapped:requests": 1,
+            "wrapped:single_pending_request": 1
+          },
+          "unanswered_request_counts": {},
+          "status_observations": [
+            {
+              "packet": 124895,
+              "route": "direct",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 124931,
+              "route": "wrapped",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 125807,
+              "route": "direct",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 125815,
+              "route": "direct",
+              "relation": "ambiguous_overlap",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 125817,
+              "route": "direct",
+              "relation": "ambiguous_overlap",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            }
+          ],
+          "wrapped_transfer_anchors": {},
+          "cryptographic_authorization_established": false
+        }
+      ]
+    },
+    {
+      "capture_sha256": "6d8deb2aaa2bbc1392349058a246f9f6de8298bcf283df5dc2cbbfd1a096c3a0",
+      "capture_bytes": 9725272,
+      "packets": 107194,
+      "descriptor_phases": [
+        {
+          "packet": 8,
+          "pid": "1320"
+        },
+        {
+          "packet": 77378,
+          "pid": "1321"
+        },
+        {
+          "packet": 105260,
+          "pid": "1320"
+        }
+      ],
+      "phases": [
+        {
+          "pid": "1320",
+          "hid_out": 34083,
+          "hid_in": 2919,
+          "crc_valid_out": 2643,
+          "crc_valid_in": 2923,
+          "extended_out": 1965,
+          "extended_in": 0
+        },
+        {
+          "pid": "1321",
+          "hid_out": 13098,
+          "hid_in": 781,
+          "crc_valid_out": 794,
+          "crc_valid_in": 781,
+          "extended_out": 769,
+          "extended_in": 0
+        },
+        {
+          "pid": "1320",
+          "hid_out": 28,
+          "hid_in": 56,
+          "crc_valid_out": 28,
+          "crc_valid_in": 56,
+          "extended_out": 0,
+          "extended_in": 0
+        }
+      ],
+      "components": [
+        {
+          "phase": 0,
+          "component": "TMTRGLA1",
+          "file_id": "2b49",
+          "bytes": 967696,
+          "sha256": "041511bca00c7839b98d85eb603518a18d7b1b5f74848a33217bf8fdcb231765",
+          "reference_matches": [
+            "tormentor-BT-CPUAPP-3.3.4",
+            "tormentor-BT-CPUAPP-3.3.4"
+          ],
+          "unique_chunks": 946,
+          "duplicate_chunks": 442,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 946,
+          "all_chunk_ends_acknowledged": true
+        },
+        {
+          "phase": 0,
+          "component": "TMTRGLN1",
+          "file_id": "2b4a",
+          "bytes": 263184,
+          "sha256": "167e109da02e749315b45590e9696ad06a64a6ae1fa1eea6ec3c54d6a78b9835",
+          "reference_matches": [
+            "tormentor-BT-CPUNET-3.3.4",
+            "tormentor-BT-CPUNET-3.3.4"
+          ],
+          "unique_chunks": 258,
+          "duplicate_chunks": 321,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 258,
+          "all_chunk_ends_acknowledged": true
+        },
+        {
+          "phase": 1,
+          "component": "TMTRCP01",
+          "file_id": "2af8",
+          "bytes": 787456,
+          "sha256": "ff2814d0d145021706b169f9130c2104831775dbcbfc5b0d8a6425edde5f0015",
+          "reference_matches": [
+            "tormentor-tormentor_ble_rev1-1.79.0+734"
+          ],
+          "unique_chunks": 769,
+          "duplicate_chunks": 0,
+          "empty_chunks": 1,
+          "acknowledged_end_offsets": 769,
+          "all_chunk_ends_acknowledged": true
+        }
+      ],
+      "final_version_response_data": [
+        "014f0002de"
+      ],
+      "all_reference_matches": true,
+      "raw_payload_exported": false,
+      "component_validity": [
+        {
+          "pid": "1320",
+          "counts": {
+            "direct:requests": 2,
+            "direct:single_pending_request": 2,
+            "wrapped:other:81:83:4": 138,
+            "wrapped:other:81:c3:6": 1,
+            "wrapped:requests": 3,
+            "wrapped:single_pending_request": 3,
+            "wrapped:unpaired": 2
+          },
+          "unanswered_request_counts": {},
+          "status_observations": [
+            {
+              "packet": 1355,
+              "route": "direct",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 1391,
+              "route": "wrapped",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 2035,
+              "route": "direct",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 2121,
+              "route": "wrapped",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 77193,
+              "route": "wrapped",
+              "relation": "unpaired",
+              "status": false,
+              "valid_flags": 1,
+              "valid_mask": 3,
+              "flags_equal_mask": false,
+              "missing_mask_bits": 2
+            },
+            {
+              "packet": 77199,
+              "route": "wrapped",
+              "relation": "unpaired",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 77283,
+              "route": "wrapped",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            }
+          ],
+          "wrapped_transfer_anchors": {
+            "2b49": {
+              "first_put": {
+                "packet": 2307,
+                "offset": 0,
+                "length": 1024
+              },
+              "last_put": {
+                "packet": 55223,
+                "offset": 967680,
+                "length": 16
+              },
+              "first_ack": {
+                "packet": 2309,
+                "offset": 1024,
+                "length": 0
+              },
+              "last_ack": {
+                "packet": 55235,
+                "offset": 0,
+                "length": 0
+              },
+              "first_terminal_put": {
+                "packet": 55233,
+                "offset": 967696,
+                "length": 0
+              },
+              "last_terminal_put": {
+                "packet": 55233,
+                "offset": 967696,
+                "length": 0
+              }
+            },
+            "2b4a": {
+              "first_put": {
+                "packet": 55269,
+                "offset": 0,
+                "length": 1024
+              },
+              "last_put": {
+                "packet": 77169,
+                "offset": 263168,
+                "length": 16
+              },
+              "first_ack": {
+                "packet": 55294,
+                "offset": 1024,
+                "length": 0
+              },
+              "last_ack": {
+                "packet": 77181,
+                "offset": 0,
+                "length": 0
+              },
+              "first_terminal_put": {
+                "packet": 77179,
+                "offset": 263184,
+                "length": 0
+              },
+              "last_terminal_put": {
+                "packet": 77179,
+                "offset": 263184,
+                "length": 0
+              }
+            }
+          },
+          "cryptographic_authorization_established": false
+        },
+        {
+          "pid": "1321",
+          "counts": {},
+          "unanswered_request_counts": {},
+          "status_observations": [],
+          "wrapped_transfer_anchors": {},
+          "cryptographic_authorization_established": false
+        },
+        {
+          "pid": "1320",
+          "counts": {
+            "direct:ambiguous_overlap": 2,
+            "direct:requests": 4,
+            "direct:single_pending_request": 2,
+            "wrapped:other:81:83:4": 14,
+            "wrapped:requests": 1,
+            "wrapped:single_pending_request": 1
+          },
+          "unanswered_request_counts": {},
+          "status_observations": [
+            {
+              "packet": 105689,
+              "route": "direct",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 105725,
+              "route": "wrapped",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 3,
+              "valid_mask": 3,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 105765,
+              "route": "direct",
+              "relation": "single_pending_request",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 105775,
+              "route": "direct",
+              "relation": "ambiguous_overlap",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            },
+            {
+              "packet": 105777,
+              "route": "direct",
+              "relation": "ambiguous_overlap",
+              "status": true,
+              "valid_flags": 7,
+              "valid_mask": 7,
+              "flags_equal_mask": true,
+              "missing_mask_bits": 0
+            }
+          ],
+          "wrapped_transfer_anchors": {},
+          "cryptographic_authorization_established": false
+        }
+      ]
+    }
+  ]
+}

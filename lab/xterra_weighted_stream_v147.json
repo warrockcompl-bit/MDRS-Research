@@ -1,0 +1,291 @@
+{
+  "scope": "synthetic host replay, not device measurement",
+  "replay": [
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "mod": 475,
+      "frames": 96000,
+      "output": 227,
+      "invalid": 0,
+      "rms": 2.4618821068149382e-08,
+      "max_delta": 1.2292174606382695e-15
+    },
+    {
+      "fs": 48000,
+      "carrier": 5000,
+      "mod": 485,
+      "frames": 96000,
+      "output": 227,
+      "invalid": 0,
+      "rms": 2.5572449111350928e-08,
+      "max_delta": 1.2444198557457274e-15
+    },
+    {
+      "fs": 48000,
+      "carrier": 5123.4,
+      "mod": 10,
+      "frames": 96000,
+      "output": 227,
+      "invalid": 0,
+      "rms": 0.019924721410492993,
+      "max_delta": 1.678126203258132e-15
+    },
+    {
+      "fs": 96000,
+      "carrier": 14987.3,
+      "mod": 485,
+      "frames": 192000,
+      "output": 227,
+      "invalid": 0,
+      "rms": 2.250902027847752e-08,
+      "max_delta": 1.853935805001569e-15
+    },
+    {
+      "fs": 96000,
+      "carrier": 15000,
+      "mod": 475,
+      "frames": 192000,
+      "output": 227,
+      "invalid": 0,
+      "rms": 2.392484195671765e-08,
+      "max_delta": 3.5298620200521202e-15
+    }
+  ],
+  "benchmark": {
+    "gcc": {
+      "rows": [
+        {
+          "fs": 48000,
+          "path": "short",
+          "cpu_s": 0.036755,
+          "outputs": 13680,
+          "invalid": 0,
+          "sum": 273.600001
+        },
+        {
+          "fs": 48000,
+          "path": "weighted",
+          "cpu_s": 0.105694,
+          "outputs": 13620,
+          "invalid": 0,
+          "sum": 272.400002
+        },
+        {
+          "fs": 48000,
+          "path": "weighted",
+          "cpu_s": 0.108475,
+          "outputs": 13620,
+          "invalid": 0,
+          "sum": 272.400002
+        },
+        {
+          "fs": 48000,
+          "path": "short",
+          "cpu_s": 0.036593,
+          "outputs": 13680,
+          "invalid": 0,
+          "sum": 273.600001
+        },
+        {
+          "fs": 48000,
+          "path": "short",
+          "cpu_s": 0.03998,
+          "outputs": 13680,
+          "invalid": 0,
+          "sum": 273.600001
+        },
+        {
+          "fs": 48000,
+          "path": "weighted",
+          "cpu_s": 0.108429,
+          "outputs": 13620,
+          "invalid": 0,
+          "sum": 272.400002
+        },
+        {
+          "fs": 96000,
+          "path": "short",
+          "cpu_s": 0.036457,
+          "outputs": 6480,
+          "invalid": 0,
+          "sum": 129.600001
+        },
+        {
+          "fs": 96000,
+          "path": "weighted",
+          "cpu_s": 0.107784,
+          "outputs": 6420,
+          "invalid": 0,
+          "sum": 128.400001
+        },
+        {
+          "fs": 96000,
+          "path": "weighted",
+          "cpu_s": 0.105163,
+          "outputs": 6420,
+          "invalid": 0,
+          "sum": 128.400001
+        },
+        {
+          "fs": 96000,
+          "path": "short",
+          "cpu_s": 0.034333,
+          "outputs": 6480,
+          "invalid": 0,
+          "sum": 129.600001
+        },
+        {
+          "fs": 96000,
+          "path": "short",
+          "cpu_s": 0.036293,
+          "outputs": 6480,
+          "invalid": 0,
+          "sum": 129.600001
+        },
+        {
+          "fs": 96000,
+          "path": "weighted",
+          "cpu_s": 0.114394,
+          "outputs": 6420,
+          "invalid": 0,
+          "sum": 128.400001
+        }
+      ],
+      "median_cpu_ratios": {
+        "48000": 2.950047612569718,
+        "96000": 2.969828892623922
+      }
+    },
+    "clang": {
+      "rows": [
+        {
+          "fs": 48000,
+          "path": "short",
+          "cpu_s": 0.04155,
+          "outputs": 13680,
+          "invalid": 0,
+          "sum": 273.600001
+        },
+        {
+          "fs": 48000,
+          "path": "weighted",
+          "cpu_s": 0.088565,
+          "outputs": 13620,
+          "invalid": 0,
+          "sum": 272.400002
+        },
+        {
+          "fs": 48000,
+          "path": "weighted",
+          "cpu_s": 0.089323,
+          "outputs": 13620,
+          "invalid": 0,
+          "sum": 272.400002
+        },
+        {
+          "fs": 48000,
+          "path": "short",
+          "cpu_s": 0.041813,
+          "outputs": 13680,
+          "invalid": 0,
+          "sum": 273.600001
+        },
+        {
+          "fs": 48000,
+          "path": "short",
+          "cpu_s": 0.043851,
+          "outputs": 13680,
+          "invalid": 0,
+          "sum": 273.600001
+        },
+        {
+          "fs": 48000,
+          "path": "weighted",
+          "cpu_s": 0.089718,
+          "outputs": 13620,
+          "invalid": 0,
+          "sum": 272.400002
+        },
+        {
+          "fs": 96000,
+          "path": "short",
+          "cpu_s": 0.038313,
+          "outputs": 6480,
+          "invalid": 0,
+          "sum": 129.600001
+        },
+        {
+          "fs": 96000,
+          "path": "weighted",
+          "cpu_s": 0.087779,
+          "outputs": 6420,
+          "invalid": 0,
+          "sum": 128.400001
+        },
+        {
+          "fs": 96000,
+          "path": "weighted",
+          "cpu_s": 0.087631,
+          "outputs": 6420,
+          "invalid": 0,
+          "sum": 128.400001
+        },
+        {
+          "fs": 96000,
+          "path": "short",
+          "cpu_s": 0.038855,
+          "outputs": 6480,
+          "invalid": 0,
+          "sum": 129.600001
+        },
+        {
+          "fs": 96000,
+          "path": "short",
+          "cpu_s": 0.041731,
+          "outputs": 6480,
+          "invalid": 0,
+          "sum": 129.600001
+        },
+        {
+          "fs": 96000,
+          "path": "weighted",
+          "cpu_s": 0.086229,
+          "outputs": 6420,
+          "invalid": 0,
+          "sum": 128.400001
+        }
+      ],
+      "median_cpu_ratios": {
+        "48000": 2.1362494917848514,
+        "96000": 2.2553339338566465
+      }
+    }
+  },
+  "benchmark_frames": 138240000,
+  "host_state_bytes": {
+    "standard": 200,
+    "weighted": 416,
+    "decimator": 808,
+    "integrated_weighted_chain": 1232
+  },
+  "arm_text_bytes": {
+    "weighted": 2352,
+    "decimator": 744,
+    "wrapper": 318,
+    "combined": 3414
+  },
+  "tests": {
+    "gcc": {
+      "passed": 15,
+      "subtests": 16
+    },
+    "clang": {
+      "passed": 8,
+      "subtests": 7
+    },
+    "ubsan_benchmark": "PASS",
+    "arm_relocatable": "PASS",
+    "unresolved_symbols": 0
+  }
+}

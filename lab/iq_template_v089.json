@@ -1,0 +1,61 @@
+{
+  "evidence": "manufactured_linear_algebra_fixture_not_measured",
+  "rows": [
+    {
+      "spacing_sigma": 0.25,
+      "condition": 9.228889673336996,
+      "max_error_ignoring_ground": 40.17648350153472,
+      "max_error_joint_fit": 2.9057317281871776e-15,
+      "error_gains": [
+        6.2475053701533,
+        6.247505370153302
+      ],
+      "phase_bounds_deg_at_error_l2_0_1": [
+        33.97242664784608,
+        46.98836515630286
+      ]
+    },
+    {
+      "spacing_sigma": 0.5,
+      "condition": 4.582736098519189,
+      "max_error_ignoring_ground": 26.960773086761264,
+      "max_error_joint_fit": 1.2325475812854657e-15,
+      "error_gains": [
+        3.223250172205103,
+        3.223250172205102
+      ],
+      "phase_bounds_deg_at_error_l2_0_1": [
+        16.75598303935037,
+        22.163624294468992
+      ]
+    },
+    {
+      "spacing_sigma": 1,
+      "condition": 2.230619930393522,
+      "max_error_ignoring_ground": 22.521499002007673,
+      "max_error_joint_fit": 1.2225062931717347e-15,
+      "error_gains": [
+        1.8236005480678599,
+        1.8236005480678605
+      ],
+      "phase_bounds_deg_at_error_l2_0_1": [
+        9.387329837189393,
+        12.32380462891924
+      ]
+    },
+    {
+      "spacing_sigma": 2,
+      "condition": 1.0195433938085403,
+      "max_error_ignoring_ground": 25.628198912719775,
+      "max_error_joint_fit": 6.661338147750939e-16,
+      "error_gains": [
+        1.4435728354252975,
+        1.4435728354252977
+      ],
+      "phase_bounds_deg_at_error_l2_0_1": [
+        7.4185747153752315,
+        9.727206835523782
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "synthetic_only": true,
+  "rate_carrier_block_cases": 48,
+  "max_abs_iq_error_full_scale": 2.160631218384168e-08,
+  "reference_offset_1hz": [
+    {
+      "t_block_start_s": 0.0,
+      "phase_deg": -1.4949702734294925
+    },
+    {
+      "t_block_start_s": 0.1,
+      "phase_deg": -37.493299664426424
+    },
+    {
+      "t_block_start_s": 0.25,
+      "phase_deg": -91.49753066972016
+    }
+  ],
+  "adc_candidate_rates": [
+    {
+      "fs_hz": 48000,
+      "block_samples_at_120hz": 400,
+      "packed_stereo_bytes_per_second": 288000,
+      "raw_bank_fir_mac_per_second": 8208000
+    },
+    {
+      "fs_hz": 96000,
+      "block_samples_at_120hz": 800,
+      "packed_stereo_bytes_per_second": 576000,
+      "raw_bank_fir_mac_per_second": 16416000
+    },
+    {
+      "fs_hz": 192000,
+      "block_samples_at_120hz": 1600,
+      "packed_stereo_bytes_per_second": 1152000,
+      "raw_bank_fir_mac_per_second": 32832000
+    }
+  ],
+  "dsp_bank_mac_per_second_at_120hz": 20520,
+  "firmware_access": "BLOCKED",
+  "measured_device_compatibility": false
+}

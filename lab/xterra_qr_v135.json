@@ -1,0 +1,454 @@
+{
+  "scope": "synthetic host CPU; no device or firmware",
+  "benchmarks": {
+    "gcc": {
+      "scaled": [
+        {
+          "n": 32,
+          "blocks": 65536,
+          "stream_a": 0.015274,
+          "qr_b": 0.116505,
+          "qr_b2": 0.116219,
+          "stream_a2": 0.014003,
+          "ratio": 7.949038
+        },
+        {
+          "n": 400,
+          "blocks": 5243,
+          "stream_a": 0.014852,
+          "qr_b": 0.128619,
+          "qr_b2": 0.135858,
+          "stream_a2": 0.011963,
+          "ratio": 9.863024
+        },
+        {
+          "n": 1600,
+          "blocks": 1311,
+          "stream_a": 0.015466,
+          "qr_b": 0.125457,
+          "qr_b2": 0.127531,
+          "stream_a2": 0.020434,
+          "ratio": 7.047019
+        },
+        {
+          "n": 65536,
+          "blocks": 32,
+          "stream_a": 0.013959,
+          "qr_b": 0.124102,
+          "qr_b2": 0.128703,
+          "stream_a2": 0.01249,
+          "ratio": 9.558206
+        },
+        {
+          "n": 32,
+          "blocks": 65536,
+          "stream_a": 0.013864,
+          "qr_b": 0.12173,
+          "qr_b2": 0.114815,
+          "stream_a2": 0.014076,
+          "ratio": 8.466178
+        },
+        {
+          "n": 400,
+          "blocks": 5243,
+          "stream_a": 0.012514,
+          "qr_b": 0.121386,
+          "qr_b2": 0.11772,
+          "stream_a2": 0.012723,
+          "ratio": 9.474422
+        },
+        {
+          "n": 1600,
+          "blocks": 1311,
+          "stream_a": 0.011794,
+          "qr_b": 0.124688,
+          "qr_b2": 0.120989,
+          "stream_a2": 0.012412,
+          "ratio": 10.149426
+        },
+        {
+          "n": 65536,
+          "blocks": 32,
+          "stream_a": 0.013246,
+          "qr_b": 0.132702,
+          "qr_b2": 0.140634,
+          "stream_a2": 0.011604,
+          "ratio": 10.999437
+        }
+      ],
+      "fast": [
+        {
+          "n": 32,
+          "blocks": 65536,
+          "stream_a": 0.013925,
+          "qr_b": 0.087112,
+          "qr_b2": 0.093569,
+          "stream_a2": 0.015335,
+          "ratio": 6.175017
+        },
+        {
+          "n": 400,
+          "blocks": 5243,
+          "stream_a": 0.012848,
+          "qr_b": 0.087414,
+          "qr_b2": 0.08786,
+          "stream_a2": 0.01299,
+          "ratio": 6.783575
+        },
+        {
+          "n": 1600,
+          "blocks": 1311,
+          "stream_a": 0.012409,
+          "qr_b": 0.088779,
+          "qr_b2": 0.089205,
+          "stream_a2": 0.012146,
+          "ratio": 7.248381
+        },
+        {
+          "n": 65536,
+          "blocks": 32,
+          "stream_a": 0.012889,
+          "qr_b": 0.091276,
+          "qr_b2": 0.089196,
+          "stream_a2": 0.013145,
+          "ratio": 6.932166
+        },
+        {
+          "n": 32,
+          "blocks": 65536,
+          "stream_a": 0.013882,
+          "qr_b": 0.079915,
+          "qr_b2": 0.083061,
+          "stream_a2": 0.014462,
+          "ratio": 5.749929
+        },
+        {
+          "n": 400,
+          "blocks": 5243,
+          "stream_a": 0.012515,
+          "qr_b": 0.085757,
+          "qr_b2": 0.089279,
+          "stream_a2": 0.012292,
+          "ratio": 7.055912
+        },
+        {
+          "n": 1600,
+          "blocks": 1311,
+          "stream_a": 0.012321,
+          "qr_b": 0.085211,
+          "qr_b2": 0.086436,
+          "stream_a2": 0.012371,
+          "ratio": 6.951523
+        },
+        {
+          "n": 65536,
+          "blocks": 32,
+          "stream_a": 0.012477,
+          "qr_b": 0.086362,
+          "qr_b2": 0.085717,
+          "stream_a2": 0.013336,
+          "ratio": 6.66637
+        }
+      ],
+      "frames_per_variant": 67112832
+    },
+    "clang": {
+      "scaled": [
+        {
+          "n": 32,
+          "blocks": 65536,
+          "stream_a": 0.014154,
+          "qr_b": 0.093577,
+          "qr_b2": 0.091638,
+          "stream_a2": 0.013438,
+          "ratio": 6.712634
+        },
+        {
+          "n": 400,
+          "blocks": 5243,
+          "stream_a": 0.012006,
+          "qr_b": 0.102716,
+          "qr_b2": 0.1024,
+          "stream_a2": 0.012629,
+          "ratio": 8.326203
+        },
+        {
+          "n": 1600,
+          "blocks": 1311,
+          "stream_a": 0.012945,
+          "qr_b": 0.103183,
+          "qr_b2": 0.105048,
+          "stream_a2": 0.012705,
+          "ratio": 8.118168
+        },
+        {
+          "n": 65536,
+          "blocks": 32,
+          "stream_a": 0.012833,
+          "qr_b": 0.10073,
+          "qr_b2": 0.100811,
+          "stream_a2": 0.013751,
+          "ratio": 7.581289
+        },
+        {
+          "n": 32,
+          "blocks": 65536,
+          "stream_a": 0.013361,
+          "qr_b": 0.124252,
+          "qr_b2": 0.103543,
+          "stream_a2": 0.013662,
+          "ratio": 8.429671
+        },
+        {
+          "n": 400,
+          "blocks": 5243,
+          "stream_a": 0.013504,
+          "qr_b": 0.103725,
+          "qr_b2": 0.104543,
+          "stream_a2": 0.012133,
+          "ratio": 8.123727
+        },
+        {
+          "n": 1600,
+          "blocks": 1311,
+          "stream_a": 0.012888,
+          "qr_b": 0.093523,
+          "qr_b2": 0.104872,
+          "stream_a2": 0.012978,
+          "ratio": 7.670107
+        },
+        {
+          "n": 65536,
+          "blocks": 32,
+          "stream_a": 0.013932,
+          "qr_b": 0.108296,
+          "qr_b2": 0.106506,
+          "stream_a2": 0.012608,
+          "ratio": 8.093519
+        }
+      ],
+      "fast": [
+        {
+          "n": 32,
+          "blocks": 65536,
+          "stream_a": 0.020072,
+          "qr_b": 0.079519,
+          "qr_b2": 0.083172,
+          "stream_a2": 0.013492,
+          "ratio": 4.847187
+        },
+        {
+          "n": 400,
+          "blocks": 5243,
+          "stream_a": 0.014039,
+          "qr_b": 0.083416,
+          "qr_b2": 0.084146,
+          "stream_a2": 0.012652,
+          "ratio": 6.277846
+        },
+        {
+          "n": 1600,
+          "blocks": 1311,
+          "stream_a": 0.0121,
+          "qr_b": 0.082901,
+          "qr_b2": 0.081773,
+          "stream_a2": 0.012619,
+          "ratio": 6.661839
+        },
+        {
+          "n": 65536,
+          "blocks": 32,
+          "stream_a": 0.012816,
+          "qr_b": 0.085385,
+          "qr_b2": 0.082498,
+          "stream_a2": 0.01293,
+          "ratio": 6.520741
+        },
+        {
+          "n": 32,
+          "blocks": 65536,
+          "stream_a": 0.014175,
+          "qr_b": 0.081924,
+          "qr_b2": 0.083199,
+          "stream_a2": 0.01409,
+          "ratio": 5.84196
+        },
+        {
+          "n": 400,
+          "blocks": 5243,
+          "stream_a": 0.012923,
+          "qr_b": 0.087283,
+          "qr_b2": 0.086358,
+          "stream_a2": 0.013232,
+          "ratio": 6.638922
+        },
+        {
+          "n": 1600,
+          "blocks": 1311,
+          "stream_a": 0.013331,
+          "qr_b": 0.082858,
+          "qr_b2": 0.082883,
+          "stream_a2": 0.01369,
+          "ratio": 6.133785
+        },
+        {
+          "n": 65536,
+          "blocks": 32,
+          "stream_a": 0.015686,
+          "qr_b": 0.084494,
+          "qr_b2": 0.082605,
+          "stream_a2": 0.013438,
+          "ratio": 5.737502
+        }
+      ],
+      "frames_per_variant": 67112832
+    }
+  },
+  "arm": {
+    "default": {
+      "status": "PASS",
+      "scope": "relocatable object only, not executable firmware or hardware test",
+      "compiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)",
+      "sources": [
+        "mis_stream",
+        "mis_input",
+        "xterra_ref_stream",
+        "xterra_ref_pipeline",
+        "xterra_pcm_ingress"
+      ],
+      "flags": [
+        "--target=arm-none-eabi",
+        "-mcpu=cortex-m7",
+        "-mfloat-abi=hard",
+        "-mfpu=fpv5-d16",
+        "-std=c99",
+        "-Os",
+        "-DMIS_EMBEDDED",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "text_bytes_size_tool": 5408,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "undefined_symbols": []
+    },
+    "buffered": {
+      "status": "PASS",
+      "scope": "relocatable object only, not executable firmware or hardware test",
+      "compiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)",
+      "sources": [
+        "mis_stream",
+        "mis_input",
+        "xterra_ref_stream",
+        "xterra_ref_pipeline",
+        "xterra_pcm_ingress"
+      ],
+      "flags": [
+        "--target=arm-none-eabi",
+        "-mcpu=cortex-m7",
+        "-mfloat-abi=hard",
+        "-mfpu=fpv5-d16",
+        "-std=c99",
+        "-Os",
+        "-DMIS_EMBEDDED",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-DXR_BUFFERED_REFINEMENT"
+      ],
+      "text_bytes_size_tool": 7112,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "undefined_symbols": []
+    },
+    "qr": {
+      "status": "PASS",
+      "scope": "relocatable object only, not executable firmware or hardware test",
+      "compiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)",
+      "sources": [
+        "mis_stream",
+        "mis_input",
+        "xterra_ref_stream",
+        "xterra_ref_pipeline",
+        "xterra_pcm_ingress",
+        "xterra_qr_stream"
+      ],
+      "flags": [
+        "--target=arm-none-eabi",
+        "-mcpu=cortex-m7",
+        "-mfloat-abi=hard",
+        "-mfpu=fpv5-d16",
+        "-std=c99",
+        "-Os",
+        "-DMIS_EMBEDDED",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fno-math-errno"
+      ],
+      "text_bytes_size_tool": 7260,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "undefined_symbols": []
+    },
+    "combined": {
+      "status": "PASS",
+      "scope": "relocatable object only, not executable firmware or hardware test",
+      "compiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)",
+      "sources": [
+        "mis_stream",
+        "mis_input",
+        "xterra_ref_stream",
+        "xterra_ref_pipeline",
+        "xterra_pcm_ingress",
+        "xterra_qr_stream"
+      ],
+      "flags": [
+        "--target=arm-none-eabi",
+        "-mcpu=cortex-m7",
+        "-mfloat-abi=hard",
+        "-mfpu=fpv5-d16",
+        "-std=c99",
+        "-Os",
+        "-DMIS_EMBEDDED",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-DXR_BUFFERED_REFINEMENT",
+        "-fno-math-errno"
+      ],
+      "text_bytes_size_tool": 8964,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "undefined_symbols": []
+    }
+  },
+  "tests": {
+    "gcc": "4 tests, 150 subtests PASS",
+    "clang": "4 tests, 150 subtests PASS",
+    "ubsan": "PASS, benchmark workload"
+  },
+  "host_state_bytes": {
+    "stream": 200,
+    "qr": 256
+  },
+  "external_sample_buffer_bytes": 0,
+  "arm_state_bytes_compile_assert": {
+    "stream": 200,
+    "qr": 256
+  },
+  "arm_qr_stack_usage_compiler_report": "xterra_qr_stream.c:10:xq_reset\t16\tstatic\nxterra_qr_stream.c:5:clear\t0\tstatic\nxterra_qr_stream.c:11:xq_init\t232\tstatic\nxterra_qr_stream.c:76:xq_push\t160\tstatic\n"
+}

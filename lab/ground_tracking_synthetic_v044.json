@@ -1,0 +1,74 @@
+{
+  "model": "first_order_ema_pre_update_residual",
+  "synthetic": true,
+  "sample_rate_hz": 200,
+  "ground_slope_units_per_s": 0.2,
+  "ground_duration_s": 30,
+  "target_amplitude_units": 1.0,
+  "rows": [
+    {
+      "tau_s": 0.2,
+      "target_dwell_s": 0.1,
+      "mean_target_retention_pct": 79.682,
+      "last_target_retention_pct": 62.189,
+      "ground_ramp_end_residual": 0.040502
+    },
+    {
+      "tau_s": 0.2,
+      "target_dwell_s": 0.5,
+      "mean_target_retention_pct": 37.177,
+      "last_target_retention_pct": 8.416,
+      "ground_ramp_end_residual": 0.040502
+    },
+    {
+      "tau_s": 0.2,
+      "target_dwell_s": 1.0,
+      "mean_target_retention_pct": 20.115,
+      "last_target_retention_pct": 0.691,
+      "ground_ramp_end_residual": 0.040502
+    },
+    {
+      "tau_s": 1.0,
+      "target_dwell_s": 0.1,
+      "mean_target_retention_pct": 95.401,
+      "last_target_retention_pct": 90.937,
+      "ground_ramp_end_residual": 0.2005
+    },
+    {
+      "tau_s": 1.0,
+      "target_dwell_s": 0.5,
+      "mean_target_retention_pct": 78.891,
+      "last_target_retention_pct": 60.957,
+      "ground_ramp_end_residual": 0.2005
+    },
+    {
+      "tau_s": 1.0,
+      "target_dwell_s": 1.0,
+      "mean_target_retention_pct": 63.37,
+      "last_target_retention_pct": 36.972,
+      "ground_ramp_end_residual": 0.2005
+    },
+    {
+      "tau_s": 5.0,
+      "target_dwell_s": 0.1,
+      "mean_target_retention_pct": 99.056,
+      "last_target_retention_pct": 98.118,
+      "ground_ramp_end_residual": 0.998018
+    },
+    {
+      "tau_s": 5.0,
+      "target_dwell_s": 0.5,
+      "mean_target_retention_pct": 95.21,
+      "last_target_retention_pct": 90.574,
+      "ground_ramp_end_residual": 0.998018
+    },
+    {
+      "tau_s": 5.0,
+      "target_dwell_s": 1.0,
+      "mean_target_retention_pct": 90.68,
+      "last_target_retention_pct": 81.955,
+      "ground_ramp_end_residual": 0.998018
+    }
+  ],
+  "limitations": "Separate idealized noiseless linear tests; no vendor DSP, depth, VDI or device prediction."
+}

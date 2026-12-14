@@ -1,0 +1,90 @@
+{
+  "evidence": "analytic_idealized_not_device_measurement",
+  "spacing": [
+    {
+      "distance_over_sigma": 0,
+      "correlation": 1.0,
+      "gram_condition": null,
+      "noise_std_gain": null
+    },
+    {
+      "distance_over_sigma": 0.25,
+      "correlation": 0.9844964370054085,
+      "gram_condition": 128.00260415607036,
+      "noise_std_gain": 5.701105517729182
+    },
+    {
+      "distance_over_sigma": 0.5,
+      "correlation": 0.9394130628134758,
+      "gram_condition": 32.010415988561334,
+      "noise_std_gain": 2.9172613792736914
+    },
+    {
+      "distance_over_sigma": 1,
+      "correlation": 0.7788007830714049,
+      "gram_condition": 8.041623328375598,
+      "noise_std_gain": 1.5942064115216694
+    },
+    {
+      "distance_over_sigma": 1.5,
+      "correlation": 0.569782824730923,
+      "gram_condition": 3.6488148660013655,
+      "noise_std_gain": 1.2168480240936141
+    },
+    {
+      "distance_over_sigma": 2,
+      "correlation": 0.36787944117144233,
+      "gram_condition": 2.163953413738653,
+      "noise_std_gain": 1.0754151025300258
+    },
+    {
+      "distance_over_sigma": 3,
+      "correlation": 0.10539922456186433,
+      "gram_condition": 1.235634100608161,
+      "noise_std_gain": 1.0056012095768807
+    },
+    {
+      "distance_over_sigma": 4,
+      "correlation": 0.01831563888873418,
+      "gram_condition": 1.0373147207275482,
+      "noise_std_gain": 1.0001677735264425
+    }
+  ],
+  "phase": [
+    {
+      "error_over_amplitude": 0,
+      "max_error_deg": 0.0
+    },
+    {
+      "error_over_amplitude": 0.1,
+      "max_error_deg": 5.739170477266787
+    },
+    {
+      "error_over_amplitude": 0.2,
+      "max_error_deg": 11.536959032815489
+    },
+    {
+      "error_over_amplitude": 0.5,
+      "max_error_deg": 30.000000000000004
+    },
+    {
+      "error_over_amplitude": 0.8,
+      "max_error_deg": 53.13010235415599
+    },
+    {
+      "error_over_amplitude": 1,
+      "max_error_deg": null
+    },
+    {
+      "error_over_amplitude": 2,
+      "max_error_deg": null
+    }
+  ],
+  "assumptions": [
+    "equal known Gaussian envelopes and centers",
+    "continuous normalized templates",
+    "independent equal-variance noise",
+    "no unknown ground term",
+    "phase bound requires a deterministic magnitude bound on residual error"
+  ]
+}

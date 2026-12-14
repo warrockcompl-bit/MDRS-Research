@@ -1,0 +1,2151 @@
+{
+  "archive_sha256": "5cf780a4fa26417d3dbef89502516c1047e27a44418365aa7bbd304d8a8cb958",
+  "sweeps": 1089,
+  "scenario_count": 21,
+  "evaluations": 22869,
+  "baseline_matches_v092": true,
+  "scenarios": [
+    {
+      "angle_deg": -5.0,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          108,
+          174
+        ],
+        "rock": [
+          142,
+          224
+        ],
+        "wood": [
+          166,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          47,
+          50
+        ],
+        "Rocky/rock": [
+          64,
+          66
+        ],
+        "Rocky/wood": [
+          81,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          78,
+          78
+        ],
+        "UnCoop/wood": [
+          84,
+          84
+        ],
+        "UnCoop/empty": [
+          61,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": -2.0,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          58,
+          174
+        ],
+        "rock": [
+          86,
+          224
+        ],
+        "wood": [
+          76,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          12,
+          50
+        ],
+        "Rocky/rock": [
+          25,
+          66
+        ],
+        "Rocky/wood": [
+          12,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          61,
+          78
+        ],
+        "UnCoop/wood": [
+          63,
+          84
+        ],
+        "UnCoop/empty": [
+          46,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": -1.0,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          20,
+          174
+        ],
+        "rock": [
+          32,
+          224
+        ],
+        "wood": [
+          32,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          1,
+          50
+        ],
+        "Rocky/rock": [
+          8,
+          66
+        ],
+        "Rocky/wood": [
+          4,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          24,
+          78
+        ],
+        "UnCoop/wood": [
+          27,
+          84
+        ],
+        "UnCoop/empty": [
+          19,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": -0.5,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          12,
+          174
+        ],
+        "rock": [
+          12,
+          224
+        ],
+        "wood": [
+          14,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          1,
+          66
+        ],
+        "Rocky/wood": [
+          1,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          11,
+          78
+        ],
+        "UnCoop/wood": [
+          12,
+          84
+        ],
+        "UnCoop/empty": [
+          12,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": -0.25,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          9,
+          174
+        ],
+        "rock": [
+          12,
+          224
+        ],
+        "wood": [
+          11,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          1,
+          66
+        ],
+        "Rocky/wood": [
+          1,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          11,
+          78
+        ],
+        "UnCoop/wood": [
+          9,
+          84
+        ],
+        "UnCoop/empty": [
+          9,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": -0.1,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          7,
+          174
+        ],
+        "rock": [
+          10,
+          224
+        ],
+        "wood": [
+          9,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          1,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          10,
+          78
+        ],
+        "UnCoop/wood": [
+          7,
+          84
+        ],
+        "UnCoop/empty": [
+          7,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 0.0,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          6,
+          174
+        ],
+        "rock": [
+          10,
+          224
+        ],
+        "wood": [
+          8,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          1,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          10,
+          78
+        ],
+        "UnCoop/wood": [
+          6,
+          84
+        ],
+        "UnCoop/empty": [
+          6,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 0.1,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          7,
+          174
+        ],
+        "rock": [
+          11,
+          224
+        ],
+        "wood": [
+          7,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          1,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          11,
+          78
+        ],
+        "UnCoop/wood": [
+          5,
+          84
+        ],
+        "UnCoop/empty": [
+          7,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 0.25,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          9,
+          174
+        ],
+        "rock": [
+          12,
+          224
+        ],
+        "wood": [
+          7,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          1,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          12,
+          78
+        ],
+        "UnCoop/wood": [
+          5,
+          84
+        ],
+        "UnCoop/empty": [
+          9,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 0.5,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          8,
+          174
+        ],
+        "rock": [
+          12,
+          224
+        ],
+        "wood": [
+          9,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          1,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          12,
+          78
+        ],
+        "UnCoop/wood": [
+          7,
+          84
+        ],
+        "UnCoop/empty": [
+          8,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 1.0,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          14,
+          174
+        ],
+        "rock": [
+          17,
+          224
+        ],
+        "wood": [
+          12,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          1,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          1,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          17,
+          78
+        ],
+        "UnCoop/wood": [
+          10,
+          84
+        ],
+        "UnCoop/empty": [
+          13,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 2.0,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          39,
+          174
+        ],
+        "rock": [
+          42,
+          224
+        ],
+        "wood": [
+          37,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          1,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          2,
+          50
+        ],
+        "Rocky/rock": [
+          5,
+          66
+        ],
+        "Rocky/wood": [
+          4,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          37,
+          78
+        ],
+        "UnCoop/wood": [
+          32,
+          84
+        ],
+        "UnCoop/empty": [
+          36,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 5.0,
+      "gain": 1.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          111,
+          174
+        ],
+        "rock": [
+          139,
+          224
+        ],
+        "wood": [
+          152,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          3,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          47,
+          50
+        ],
+        "Rocky/rock": [
+          61,
+          66
+        ],
+        "Rocky/wood": [
+          69,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          78,
+          78
+        ],
+        "UnCoop/wood": [
+          82,
+          84
+        ],
+        "UnCoop/empty": [
+          61,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 0.0,
+      "gain": 0.5,
+      "pooled": {
+        "coins": [
+          224,
+          225
+        ],
+        "other_metal": [
+          190,
+          218
+        ],
+        "empty": [
+          0,
+          174
+        ],
+        "rock": [
+          0,
+          224
+        ],
+        "wood": [
+          0,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          59,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          0,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          70,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          0,
+          82
+        ],
+        "UnCoop/coins": [
+          73,
+          74
+        ],
+        "UnCoop/other_metal": [
+          61,
+          72
+        ],
+        "UnCoop/rock": [
+          0,
+          78
+        ],
+        "UnCoop/wood": [
+          0,
+          84
+        ],
+        "UnCoop/empty": [
+          0,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          75,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 0.0,
+      "gain": 0.8,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          216,
+          218
+        ],
+        "empty": [
+          0,
+          174
+        ],
+        "rock": [
+          1,
+          224
+        ],
+        "wood": [
+          0,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          73,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          0,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          0,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          71,
+          72
+        ],
+        "UnCoop/rock": [
+          1,
+          78
+        ],
+        "UnCoop/wood": [
+          0,
+          84
+        ],
+        "UnCoop/empty": [
+          0,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 0.0,
+      "gain": 1.2,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          29,
+          174
+        ],
+        "rock": [
+          52,
+          224
+        ],
+        "wood": [
+          38,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          2,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          3,
+          50
+        ],
+        "Rocky/rock": [
+          14,
+          66
+        ],
+        "Rocky/wood": [
+          8,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          38,
+          78
+        ],
+        "UnCoop/wood": [
+          29,
+          84
+        ],
+        "UnCoop/empty": [
+          24,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 0.0,
+      "gain": 2.0,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          157,
+          174
+        ],
+        "rock": [
+          207,
+          224
+        ],
+        "wood": [
+          227,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          51,
+          62
+        ],
+        "Coop/rock": [
+          71,
+          80
+        ],
+        "Coop/wood": [
+          75,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          50,
+          50
+        ],
+        "Rocky/rock": [
+          66,
+          66
+        ],
+        "Rocky/wood": [
+          79,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          70,
+          78
+        ],
+        "UnCoop/wood": [
+          73,
+          84
+        ],
+        "UnCoop/empty": [
+          56,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": -1.0,
+      "gain": 0.8,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          217,
+          218
+        ],
+        "empty": [
+          5,
+          174
+        ],
+        "rock": [
+          3,
+          224
+        ],
+        "wood": [
+          3,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          73,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          0,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          0,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          3,
+          78
+        ],
+        "UnCoop/wood": [
+          3,
+          84
+        ],
+        "UnCoop/empty": [
+          5,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": -1.0,
+      "gain": 1.2,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          56,
+          174
+        ],
+        "rock": [
+          84,
+          224
+        ],
+        "wood": [
+          75,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          1,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          14,
+          50
+        ],
+        "Rocky/rock": [
+          25,
+          66
+        ],
+        "Rocky/wood": [
+          14,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          59,
+          78
+        ],
+        "UnCoop/wood": [
+          60,
+          84
+        ],
+        "UnCoop/empty": [
+          41,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 1.0,
+      "gain": 0.8,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          213,
+          218
+        ],
+        "empty": [
+          1,
+          174
+        ],
+        "rock": [
+          2,
+          224
+        ],
+        "wood": [
+          0,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          73,
+          74
+        ],
+        "Coop/empty": [
+          0,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          0,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          0,
+          50
+        ],
+        "Rocky/rock": [
+          0,
+          66
+        ],
+        "Rocky/wood": [
+          0,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          68,
+          72
+        ],
+        "UnCoop/rock": [
+          2,
+          78
+        ],
+        "UnCoop/wood": [
+          0,
+          84
+        ],
+        "UnCoop/empty": [
+          1,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    },
+    {
+      "angle_deg": 1.0,
+      "gain": 1.2,
+      "pooled": {
+        "coins": [
+          225,
+          225
+        ],
+        "other_metal": [
+          218,
+          218
+        ],
+        "empty": [
+          42,
+          174
+        ],
+        "rock": [
+          54,
+          224
+        ],
+        "wood": [
+          44,
+          248
+        ]
+      },
+      "by_soil": {
+        "Coop/coins": [
+          71,
+          71
+        ],
+        "Coop/other_metal": [
+          74,
+          74
+        ],
+        "Coop/empty": [
+          2,
+          62
+        ],
+        "Coop/rock": [
+          0,
+          80
+        ],
+        "Coop/wood": [
+          1,
+          82
+        ],
+        "Rocky/coins": [
+          80,
+          80
+        ],
+        "Rocky/other_metal": [
+          72,
+          72
+        ],
+        "Rocky/empty": [
+          4,
+          50
+        ],
+        "Rocky/rock": [
+          10,
+          66
+        ],
+        "Rocky/wood": [
+          6,
+          82
+        ],
+        "UnCoop/coins": [
+          74,
+          74
+        ],
+        "UnCoop/other_metal": [
+          72,
+          72
+        ],
+        "UnCoop/rock": [
+          44,
+          78
+        ],
+        "UnCoop/wood": [
+          37,
+          84
+        ],
+        "UnCoop/empty": [
+          36,
+          62
+        ]
+      },
+      "coin_by_depth": {
+        "10cm": [
+          76,
+          76
+        ],
+        "5cm": [
+          73,
+          73
+        ],
+        "Flush": [
+          76,
+          76
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 2,
+  "baseline": "A_recovery_2",
+  "candidate": "B_recovery_3",
+  "strata": [
+    {
+      "scenario": "blank_control",
+      "truth": "blank",
+      "trial_ids": [
+        "blank_control-001",
+        "blank_control-002",
+        "blank_control-003",
+        "blank_control-004"
+      ],
+      "limit": 0.05
+    },
+    {
+      "scenario": "iron_only",
+      "truth": "ferrous",
+      "trial_ids": [
+        "iron_only-001",
+        "iron_only-002",
+        "iron_only-003",
+        "iron_only-004"
+      ],
+      "limit": 0.05
+    },
+    {
+      "scenario": "coin_alone_near_limit",
+      "truth": "nonferrous",
+      "trial_ids": [
+        "coin_alone_near_limit-001",
+        "coin_alone_near_limit-002",
+        "coin_alone_near_limit-003",
+        "coin_alone_near_limit-004"
+      ],
+      "limit": 0.05,
+      "min_signal": 0.9,
+      "min_dig_candidate": 0.8
+    },
+    {
+      "scenario": "coin_near_iron_wider_gap",
+      "truth": "nonferrous",
+      "trial_ids": [
+        "coin_near_iron_wider_gap-001",
+        "coin_near_iron_wider_gap-002",
+        "coin_near_iron_wider_gap-003",
+        "coin_near_iron_wider_gap-004"
+      ],
+      "limit": 0.05,
+      "min_signal": 0.9,
+      "min_dig_candidate": 0.8,
+      "improvement": {
+        "dig_candidate": 0.05
+      }
+    },
+    {
+      "scenario": "coin_near_iron_tighter_gap",
+      "truth": "nonferrous",
+      "trial_ids": [
+        "coin_near_iron_tighter_gap-001",
+        "coin_near_iron_tighter_gap-002",
+        "coin_near_iron_tighter_gap-003",
+        "coin_near_iron_tighter_gap-004"
+      ],
+      "limit": 0.05,
+      "min_signal": 0.9,
+      "min_dig_candidate": 0.8,
+      "improvement": {
+        "dig_candidate": 0.05
+      }
+    }
+  ]
+}
