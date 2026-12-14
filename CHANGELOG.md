@@ -2,6 +2,8 @@
 
 ## Unreleased — post-publication documentation audit
 
+- Added a searchable technical FAQ and direct entry points for independent evidence, cross-platform replication and community questions.
+
 - Verified the original release tag, exact Git tree, public repository metadata and license; added independently completed offline test results with explicit limits.
 - Added verified offline examples, clearer release download and clone instructions, and corrected the documented scope of the historical test runner.
 - Added community guidelines, issue navigation and the release date in the citation metadata. No changes to the laboratory source, published release tag or device firmware.

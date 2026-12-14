@@ -1,6 +1,6 @@
 # MDRS Research — Minelab X-Terra Pro firmware & metal detector DSP
 
-[Polski](README.pl.md) · [Download v0.1.0](https://github.com/warrockcompl-bit/MDRS-Research/releases/tag/v0.1.0) · [Research findings](research/STATUS.md) · [Reproduce the experiments](docs/REPRODUCE.md) · [How to contribute](CONTRIBUTING.md) · [Citation](CITATION.cff)
+[Polski](README.pl.md) · [Download v0.1.0](https://github.com/warrockcompl-bit/MDRS-Research/releases/tag/v0.1.0) · [Research findings](research/STATUS.md) · [FAQ](docs/FAQ.md) · [Reproduce the experiments](docs/REPRODUCE.md) · [How to contribute](CONTRIBUTING.md) · [Citation](CITATION.cff)
 
 **Independent, unofficial, open research on metal detectors:** firmware update package analysis, VLF electromagnetic induction, digital signal processing (DSP), I/Q demodulation, ground tracking, target identification and repeatable field measurements. The primary device is the **Minelab X-Terra Pro**; EQUINOX, CTX 3030, GPZ and Nokta Simplex are comparison sources, not assumed-compatible platforms.
 
@@ -67,6 +67,10 @@ Public research edition **0.1.0** is a curated snapshot of checkpoint v0.225 and
 Publication-package verification: **708 selected tests + 263 additional subtests passed** across the smoke (243), native (60), geometry (5), extended offline (391), and chronology (9) suites on Linux x86-64, Python 3.13.5. The original three unchanged suites retain their verified results; the two new suites were run separately. The full selected suite was attempted but not completed within the execution budget; Windows and physical detector tests were not run for this edition. See [validation](docs/VALIDATION.md) and the [independent post-publication audit](docs/PUBLICATION_AUDIT.md) for additional results and exact release identifiers.
 
 ## Contribute and cite
+
+- [Start here: research collaboration and evidence needed](https://github.com/warrockcompl-bit/MDRS-Research/issues/1)
+- [Good first issue: reproduce a synthetic example on Windows or macOS](https://github.com/warrockcompl-bit/MDRS-Research/issues/2)
+- [Questions and discussions](https://github.com/warrockcompl-bit/MDRS-Research/discussions)
 
 We particularly welcome specialists in STM32 embedded systems, passive USB/HID analysis, electromagnetic induction, VLF metal detector DSP and reproducible research. Use an issue with precise model/revision, input provenance, method and evidence. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Use the [citation file](CITATION.cff) when referencing this project.
 

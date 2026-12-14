@@ -10,3 +10,9 @@
 | P3 | How portable are original C99 reference kernels? | Compiler/architecture tests with synthetic vectors and documented timing. |
 
 Please do not send proprietary firmware, confidential service information, raw unredacted USB captures, credentials or serial numbers. Do not repeat an already closed hypothesis without a new discriminating input. A negative result with good controls is valuable. See [contribution guidance](../CONTRIBUTING.md).
+
+## Collaboration entry points
+
+- [Issue #1: coordination and independent research evidence](https://github.com/warrockcompl-bit/MDRS-Research/issues/1).
+- [Issue #2: beginner-friendly cross-platform reproduction](https://github.com/warrockcompl-bit/MDRS-Research/issues/2).
+- [FAQ and documentation map](../docs/FAQ.md).
